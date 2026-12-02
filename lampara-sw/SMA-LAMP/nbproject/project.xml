@@ -6,7 +6,7 @@
             <name>SMA_LAMP</name>
             <creation-uuid>c51a9dff-2359-4b3f-9583-365fe11be2e3</creation-uuid>
             <make-project-type>0</make-project-type>
-            <sourceEncoding>ISO-8859-1</sourceEncoding>
+            <sourceEncoding>UTF-8</sourceEncoding>
             <make-dep-projects/>
             <sourceRootList>
                 <sourceRootElem>src</sourceRootElem>
@@ -16,6 +16,42 @@
             <confList>
                 <confElem>
                     <name>default</name>
+                    <type>2</type>
+                </confElem>
+                <confElem>
+                    <name>Test_Blink</name>
+                    <type>2</type>
+                </confElem>
+                <confElem>
+                    <name>Test_Timer</name>
+                    <type>2</type>
+                </confElem>
+                <confElem>
+                    <name>Test_UART</name>
+                    <type>2</type>
+                </confElem>
+                <confElem>
+                    <name>Test_PWM</name>
+                    <type>2</type>
+                </confElem>
+                <confElem>
+                    <name>Test_SPI</name>
+                    <type>2</type>
+                </confElem>
+                <confElem>
+                    <name>Test_ADC</name>
+                    <type>2</type>
+                </confElem>
+                <confElem>
+                    <name>Test_I2C</name>
+                    <type>2</type>
+                </confElem>
+                <confElem>
+                    <name>Test_EEPROM</name>
+                    <type>2</type>
+                </confElem>
+                <confElem>
+                    <name>Test_Protocol</name>
                     <type>2</type>
                 </confElem>
             </confList>

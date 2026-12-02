@@ -1,0 +1,3 @@
+// Trama 0x04 ventilador 50 % (PROTO_LONG_SOLO_DATOS): AA LONGITUD(01) CMD DATO CRC(00 00)
+wait 100 ms
+AA 01 04 32 00 00

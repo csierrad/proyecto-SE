@@ -5827,6 +5827,10 @@
           <element xmi:type="uml:Operation" href="lampara-design.uml#_4_yGwOUJEfGZ-4GjtjkOzg"/>
           <layoutConstraint xmi:type="notation:Location" xmi:id="_-_iCseUJEfGZ-4GjtjkOzg" x="-10" y="1"/>
         </children>
+        <children xmi:type="notation:Shape" xmi:id="_9wXA0O6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_Wa1ZKunZZmHgSm3U7kRK8h"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_9wXA0e6AEfG5u432iC8eEA" x="-10" y="-9"/>
+        </children>
         <styles xmi:type="notation:TitleStyle" xmi:id="_Y48Ni-UGEfGZ-4GjtjkOzg"/>
         <styles xmi:type="notation:SortingStyle" xmi:id="_Y48NjOUGEfGZ-4GjtjkOzg"/>
         <styles xmi:type="notation:FilteringStyle" xmi:id="_Y48NjeUGEfGZ-4GjtjkOzg"/>
@@ -5917,29 +5921,29 @@
       <element xmi:type="uml:Class" href="lampara-design.uml#_opTH4OUGEfGZ-4GjtjkOzg"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_opZOgeUGEfGZ-4GjtjkOzg" x="160" y="340" width="241" height="201"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_BwOzI-aTEfGXRecgzliB6w" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_BwOzJOaTEfGXRecgzliB6w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_BwOzJuaTEfGXRecgzliB6w" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_7x_2sO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_7x_2se6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_7x_2s-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_27Qj4OUBEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BwOzJeaTEfGXRecgzliB6w" x="540" y="120"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7x_2su6AEfG5u432iC8eEA" x="540" y="120"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_BwSdg-aTEfGXRecgzliB6w" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_BwSdhOaTEfGXRecgzliB6w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_BwSdhuaTEfGXRecgzliB6w" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_7yFWQO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_7yFWQe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_7yFWQ-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_Y4sV4OUGEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BwSdheaTEfGXRecgzliB6w" x="620" y="340"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7yFWQu6AEfG5u432iC8eEA" x="620" y="340"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_BwXWAOaTEfGXRecgzliB6w" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_BwXWAeaTEfGXRecgzliB6w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_BwXWA-aTEfGXRecgzliB6w" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_7yKOwO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_7yKOwe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_7yKOw-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_opTH4OUGEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BwXWAuaTEfGXRecgzliB6w" x="360" y="340"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7yKOwu6AEfG5u432iC8eEA" x="360" y="340"/>
     </children>
     <styles xmi:type="notation:StringValueStyle" xmi:id="_V_LLEeUGEfGZ-4GjtjkOzg" name="diagram_compatibility_version" stringValue="1.4.0"/>
     <styles xmi:type="notation:DiagramStyle" xmi:id="_V_LLEuUGEfGZ-4GjtjkOzg"/>
@@ -6009,35 +6013,35 @@
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_wNDXwOUHEfGZ-4GjtjkOzg" id="(0.4968944099378882,1.0)"/>
       <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_wNDXweUHEfGZ-4GjtjkOzg" id="(0.4979253112033195,0.0)"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_BwOzJ-aTEfGXRecgzliB6w" type="StereotypeCommentLink" source="_W8sjQOUGEfGZ-4GjtjkOzg" target="_BwOzI-aTEfGXRecgzliB6w">
-      <styles xmi:type="notation:FontStyle" xmi:id="_BwOzKOaTEfGXRecgzliB6w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_BwOzLOaTEfGXRecgzliB6w" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_7x_2tO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_W8sjQOUGEfGZ-4GjtjkOzg" target="_7x_2sO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_7x_2te6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_7x_2ue6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_27Qj4OUBEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_BwOzKeaTEfGXRecgzliB6w" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BwOzKuaTEfGXRecgzliB6w"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BwOzK-aTEfGXRecgzliB6w"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7x_2tu6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7x_2t-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7x_2uO6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_BwSdh-aTEfGXRecgzliB6w" type="StereotypeCommentLink" source="_Y48NgOUGEfGZ-4GjtjkOzg" target="_BwSdg-aTEfGXRecgzliB6w">
-      <styles xmi:type="notation:FontStyle" xmi:id="_BwSdiOaTEfGXRecgzliB6w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_BwSdjOaTEfGXRecgzliB6w" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_7yFWRO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_Y48NgOUGEfGZ-4GjtjkOzg" target="_7yFWQO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_7yFWRe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_7yF9Uu6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_Y4sV4OUGEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_BwSdieaTEfGXRecgzliB6w" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BwSdiuaTEfGXRecgzliB6w"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BwSdi-aTEfGXRecgzliB6w"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7yFWRu6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7yF9UO6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7yF9Ue6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_BwXWBOaTEfGXRecgzliB6w" type="StereotypeCommentLink" source="_opZOgOUGEfGZ-4GjtjkOzg" target="_BwXWAOaTEfGXRecgzliB6w">
-      <styles xmi:type="notation:FontStyle" xmi:id="_BwXWBeaTEfGXRecgzliB6w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_BwXWCeaTEfGXRecgzliB6w" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_7yKOxO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_opZOgOUGEfGZ-4GjtjkOzg" target="_7yKOwO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_7yKOxe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_7yKOye6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_opTH4OUGEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_BwXWBuaTEfGXRecgzliB6w" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BwXWB-aTEfGXRecgzliB6w"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BwXWCOaTEfGXRecgzliB6w"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7yKOxu6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7yKOx-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7yKOyO6AEfG5u432iC8eEA"/>
     </edges>
   </notation:Diagram>
   <notation:Diagram xmi:id="_C5qrEOUMEfGZ-4GjtjkOzg" type="PapyrusUMLClassDiagram" name="Capa_Servicios" measurementUnit="Pixel">
@@ -6234,6 +6238,30 @@
           <element xmi:type="uml:Operation" href="lampara-design.uml#_qYxyYOUPEfGZ-4GjtjkOzg"/>
           <layoutConstraint xmi:type="notation:Location" xmi:id="_xhKKX-UPEfGZ-4GjtjkOzg" x="-10" y="21"/>
         </children>
+        <children xmi:type="notation:Shape" xmi:id="_y8kuIO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#__knsgQePnScnqnfLjQ_8uB"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_y8kuIe6AEfG5u432iC8eEA" x="-10" y="-9"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_y8l8QO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_3HluwJ1R7xsmja4MNd7jyx"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_y8l8Qe6AEfG5u432iC8eEA" x="-10" y="1"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_y8nKYO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_nZCXFAe63atguggzQLIFWY"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_y8nKYe6AEfG5u432iC8eEA" x="-10" y="11"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_y8nxcO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_RtxZ7rIIu-pEZlhCTdjomY"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_y8nxce6AEfG5u432iC8eEA" x="-10" y="21"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_y8oYgO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_oDy3FcgzuRNugJS7wx50gk"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_y8oYge6AEfG5u432iC8eEA" x="-10" y="31"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_y8oYgu6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_61O3MAINygSwKrCh8Ic7XI"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_y8o_kO6AEfG5u432iC8eEA" x="-10" y="41"/>
+        </children>
         <styles xmi:type="notation:TitleStyle" xmi:id="_RPuKq-UMEfGZ-4GjtjkOzg"/>
         <styles xmi:type="notation:SortingStyle" xmi:id="_RPuKrOUMEfGZ-4GjtjkOzg"/>
         <styles xmi:type="notation:FilteringStyle" xmi:id="_RPuKreUMEfGZ-4GjtjkOzg"/>
@@ -6265,7 +6293,7 @@
       <children xmi:type="notation:Compartment" xmi:id="_RPwm7OUMEfGZ-4GjtjkOzg" type="Flow Properties"/>
       <children xmi:type="notation:Compartment" xmi:id="_RPwm7eUMEfGZ-4GjtjkOzg" type="Parameters"/>
       <element xmi:type="uml:Class" href="lampara-design.uml#_RPoEAOUMEfGZ-4GjtjkOzg"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RPuKoeUMEfGZ-4GjtjkOzg" x="500" y="320" width="501" height="241"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RPuKoeUMEfGZ-4GjtjkOzg" x="500" y="320" width="501" height="341"/>
     </children>
     <children xmi:type="notation:Shape" xmi:id="_TWhfEOUMEfGZ-4GjtjkOzg" type="Class_Shape">
       <children xmi:type="notation:DecorationNode" xmi:id="_TWhfEuUMEfGZ-4GjtjkOzg" type="Class_NameLabel"/>
@@ -6311,6 +6339,10 @@
           <element xmi:type="uml:Operation" href="lampara-design.uml#_Hp0_sOUSEfGZ-4GjtjkOzg"/>
           <layoutConstraint xmi:type="notation:Location" xmi:id="_Lx5BQ-USEfGZ-4GjtjkOzg" x="-10" y="21"/>
         </children>
+        <children xmi:type="notation:Shape" xmi:id="_3nsZcO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_6GkuBHR-D_RmtXn259EwdD"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_3nsZce6AEfG5u432iC8eEA" x="-10" y="-9"/>
+        </children>
         <styles xmi:type="notation:TitleStyle" xmi:id="_TWhfG-UMEfGZ-4GjtjkOzg"/>
         <styles xmi:type="notation:SortingStyle" xmi:id="_TWhfHOUMEfGZ-4GjtjkOzg"/>
         <styles xmi:type="notation:FilteringStyle" xmi:id="_TWhfHeUMEfGZ-4GjtjkOzg"/>
@@ -6342,47 +6374,47 @@
       <children xmi:type="notation:Compartment" xmi:id="_TWj7WOUMEfGZ-4GjtjkOzg" type="Flow Properties"/>
       <children xmi:type="notation:Compartment" xmi:id="_TWj7WeUMEfGZ-4GjtjkOzg" type="Parameters"/>
       <element xmi:type="uml:Class" href="lampara-design.uml#_TWb_gOUMEfGZ-4GjtjkOzg"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TWhfEeUMEfGZ-4GjtjkOzg" x="1020" y="320" width="421" height="241"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TWhfEeUMEfGZ-4GjtjkOzg" x="1020" y="320" width="421" height="341"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_DV9a0OaTEfGXRecgzliB6w" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_DV9a0eaTEfGXRecgzliB6w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_DV9a0-aTEfGXRecgzliB6w" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_xIIVAO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_xIIVAe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_xII8EO6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_6_hqkOUBEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DV9a0uaTEfGXRecgzliB6w" x="620" y="118"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xIIVAu6AEfG5u432iC8eEA" x="620" y="118"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_DWCTUOaTEfGXRecgzliB6w" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_DWCTUeaTEfGXRecgzliB6w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_DWCTU-aTEfGXRecgzliB6w" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_xIWXcO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_xIWXce6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_xIWXc-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_F9PJwOUMEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DWCTUuaTEfGXRecgzliB6w" x="260" y="320"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xIWXcu6AEfG5u432iC8eEA" x="260" y="320"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_DWEvk-aTEfGXRecgzliB6w" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_DWEvlOaTEfGXRecgzliB6w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_DWEvluaTEfGXRecgzliB6w" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_xIbP8O6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_xIbP8e6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_xIbP8-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_JAYxsOUMEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DWEvleaTEfGXRecgzliB6w" x="480" y="320"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xIbP8u6AEfG5u432iC8eEA" x="480" y="320"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_DWHL0OaTEfGXRecgzliB6w" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_DWHL0eaTEfGXRecgzliB6w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_DWHL0-aTEfGXRecgzliB6w" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_xIgvgO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_xIgvge6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_xIgvg-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_RPoEAOUMEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DWHL0uaTEfGXRecgzliB6w" x="700" y="320"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xIgvgu6AEfG5u432iC8eEA" x="700" y="320"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_DWJoE-aTEfGXRecgzliB6w" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_DWJoFOaTEfGXRecgzliB6w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_DWJoFuaTEfGXRecgzliB6w" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_xIloAO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_xIloAe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_xIloA-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_TWb_gOUMEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DWJoFeaTEfGXRecgzliB6w" x="1220" y="320"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xIloAu6AEfG5u432iC8eEA" x="1220" y="320"/>
     </children>
     <styles xmi:type="notation:StringValueStyle" xmi:id="_C5qrEeUMEfGZ-4GjtjkOzg" name="diagram_compatibility_version" stringValue="1.4.0"/>
     <styles xmi:type="notation:DiagramStyle" xmi:id="_C5qrEuUMEfGZ-4GjtjkOzg"/>
@@ -6481,7 +6513,7 @@
       <element xmi:type="uml:Association" href="lampara-design.uml#_a1E7UOUMEfGZ-4GjtjkOzg"/>
       <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_a1a5kuUMEfGZ-4GjtjkOzg" points="[480, 217, -643984, -643984]$[480, 280, -643984, -643984]$[751, 280, -643984, -643984]$[751, 320, -643984, -643984]"/>
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_a1i1YOUMEfGZ-4GjtjkOzg" id="(0.49586776859504134,0.98)"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_a1i1YeUMEfGZ-4GjtjkOzg" id="(0.499001996007984,0.0)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_a1i1YeUMEfGZ-4GjtjkOzg" id="(0.500998003992016,0.0)"/>
     </edges>
     <edges xmi:type="notation:Connector" xmi:id="_bVzp0OUMEfGZ-4GjtjkOzg" type="Association_Edge" source="_E6R38OUMEfGZ-4GjtjkOzg" target="_TWhfEOUMEfGZ-4GjtjkOzg" routing="Tree">
       <children xmi:type="notation:DecorationNode" xmi:id="_bVzp0-UMEfGZ-4GjtjkOzg" type="Association_StereotypeLabel">
@@ -6512,57 +6544,57 @@
       <element xmi:type="uml:Association" href="lampara-design.uml#_bVjLIOUMEfGZ-4GjtjkOzg"/>
       <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_bVzp0uUMEfGZ-4GjtjkOzg" points="[480, 217, -643984, -643984]$[480, 280, -643984, -643984]$[1231, 280, -643984, -643984]$[1231, 320, -643984, -643984]"/>
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_bV-o8OUMEfGZ-4GjtjkOzg" id="(0.49586776859504134,0.98)"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_bV-o8eUMEfGZ-4GjtjkOzg" id="(0.498812351543943,0.0)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_bV-o8eUMEfGZ-4GjtjkOzg" id="(0.501187648456057,0.0)"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_DV9a1OaTEfGXRecgzliB6w" type="StereotypeCommentLink" source="_E6R38OUMEfGZ-4GjtjkOzg" target="_DV9a0OaTEfGXRecgzliB6w">
-      <styles xmi:type="notation:FontStyle" xmi:id="_DV9a1eaTEfGXRecgzliB6w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_DV9a2eaTEfGXRecgzliB6w" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_xII8Ee6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_E6R38OUMEfGZ-4GjtjkOzg" target="_xIIVAO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_xII8Eu6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_xII8Fu6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_6_hqkOUBEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_DV9a1uaTEfGXRecgzliB6w" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_DV9a1-aTEfGXRecgzliB6w"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_DV9a2OaTEfGXRecgzliB6w"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_xII8E-6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xII8FO6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xII8Fe6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_DWCTVOaTEfGXRecgzliB6w" type="StereotypeCommentLink" source="_F9UpUOUMEfGZ-4GjtjkOzg" target="_DWCTUOaTEfGXRecgzliB6w">
-      <styles xmi:type="notation:FontStyle" xmi:id="_DWCTVeaTEfGXRecgzliB6w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_DWCTWeaTEfGXRecgzliB6w" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_xIWXdO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_F9UpUOUMEfGZ-4GjtjkOzg" target="_xIWXcO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_xIWXde6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_xIWXee6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_F9PJwOUMEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_DWCTVuaTEfGXRecgzliB6w" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_DWCTV-aTEfGXRecgzliB6w"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_DWCTWOaTEfGXRecgzliB6w"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_xIWXdu6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xIWXd-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xIWXeO6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_DWEvl-aTEfGXRecgzliB6w" type="StereotypeCommentLink" source="_JAdqMOUMEfGZ-4GjtjkOzg" target="_DWEvk-aTEfGXRecgzliB6w">
-      <styles xmi:type="notation:FontStyle" xmi:id="_DWEvmOaTEfGXRecgzliB6w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_DWEvnOaTEfGXRecgzliB6w" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_xIbP9O6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_JAdqMOUMEfGZ-4GjtjkOzg" target="_xIbP8O6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_xIbP9e6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_xIbP-e6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_JAYxsOUMEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_DWEvmeaTEfGXRecgzliB6w" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_DWEvmuaTEfGXRecgzliB6w"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_DWEvm-aTEfGXRecgzliB6w"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_xIbP9u6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xIbP9-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xIbP-O6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_DWHL1OaTEfGXRecgzliB6w" type="StereotypeCommentLink" source="_RPuKoOUMEfGZ-4GjtjkOzg" target="_DWHL0OaTEfGXRecgzliB6w">
-      <styles xmi:type="notation:FontStyle" xmi:id="_DWHL1eaTEfGXRecgzliB6w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_DWHL2eaTEfGXRecgzliB6w" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_xIgvhO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_RPuKoOUMEfGZ-4GjtjkOzg" target="_xIgvgO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_xIgvhe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_xIgvie6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_RPoEAOUMEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_DWHL1uaTEfGXRecgzliB6w" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_DWHL1-aTEfGXRecgzliB6w"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_DWHL2OaTEfGXRecgzliB6w"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_xIgvhu6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xIgvh-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xIgviO6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_DWJoF-aTEfGXRecgzliB6w" type="StereotypeCommentLink" source="_TWhfEOUMEfGZ-4GjtjkOzg" target="_DWJoE-aTEfGXRecgzliB6w">
-      <styles xmi:type="notation:FontStyle" xmi:id="_DWJoGOaTEfGXRecgzliB6w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_DWJoHOaTEfGXRecgzliB6w" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_xIloBO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_TWhfEOUMEfGZ-4GjtjkOzg" target="_xIloAO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_xImPEO6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_xImPFO6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_TWb_gOUMEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_DWJoGeaTEfGXRecgzliB6w" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_DWJoGuaTEfGXRecgzliB6w"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_DWJoG-aTEfGXRecgzliB6w"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_xImPEe6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xImPEu6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xImPE-6AEfG5u432iC8eEA"/>
     </edges>
   </notation:Diagram>
   <notation:Diagram xmi:id="_MrzPUOUTEfGZ-4GjtjkOzg" type="PapyrusUMLClassDiagram" name="Servicios_Sensores" measurementUnit="Pixel">
@@ -6643,6 +6675,14 @@
           <element xmi:type="uml:Operation" href="lampara-design.uml#_wI6BIOUTEfGZ-4GjtjkOzg"/>
           <layoutConstraint xmi:type="notation:Location" xmi:id="_9NWSZ-UUEfGZ-4GjtjkOzg" x="-10" y="1"/>
         </children>
+        <children xmi:type="notation:Shape" xmi:id="_dZUoEO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_Y6tfZoGSl4PhmH3EEMWnBm"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_dZUoEe6AEfG5u432iC8eEA" x="-10" y="-9"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_dZV2MO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_LizuJEUHVIaCPKGTXjkxOO"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_dZV2Me6AEfG5u432iC8eEA" x="-10" y="1"/>
+        </children>
         <styles xmi:type="notation:TitleStyle" xmi:id="_SkNNK-UTEfGZ-4GjtjkOzg"/>
         <styles xmi:type="notation:SortingStyle" xmi:id="_SkNNLOUTEfGZ-4GjtjkOzg"/>
         <styles xmi:type="notation:FilteringStyle" xmi:id="_SkNNLeUTEfGZ-4GjtjkOzg"/>
@@ -6674,7 +6714,7 @@
       <children xmi:type="notation:Compartment" xmi:id="_SkPpZeUTEfGZ-4GjtjkOzg" type="Flow Properties"/>
       <children xmi:type="notation:Compartment" xmi:id="_SkPpZuUTEfGZ-4GjtjkOzg" type="Parameters"/>
       <element xmi:type="uml:Class" href="lampara-design.uml#_SkIUoOUTEfGZ-4GjtjkOzg"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_SkNNIeUTEfGZ-4GjtjkOzg" x="20" y="280" width="281" height="181"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_SkNNIeUTEfGZ-4GjtjkOzg" x="20" y="280" width="281" height="201"/>
     </children>
     <children xmi:type="notation:Shape" xmi:id="_3PGAsOUTEfGZ-4GjtjkOzg" type="Class_Shape">
       <children xmi:type="notation:DecorationNode" xmi:id="_3PGAsuUTEfGZ-4GjtjkOzg" type="Class_NameLabel"/>
@@ -6695,6 +6735,14 @@
         <children xmi:type="notation:Shape" xmi:id="_9NWSauUUEfGZ-4GjtjkOzg" type="Operation_ClassOperationLabel">
           <element xmi:type="uml:Operation" href="lampara-design.uml#_9GfR4OUTEfGZ-4GjtjkOzg"/>
           <layoutConstraint xmi:type="notation:Location" xmi:id="_9NWSa-UUEfGZ-4GjtjkOzg" x="-10" y="11"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_hJ1FQO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_wwekneR8LdA87LGokpVS07"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_hJ1FQe6AEfG5u432iC8eEA" x="-10" y="-9"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_hJ2TYO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_zvGfSbpubamIBxjae0Chw8"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_hJ2TYe6AEfG5u432iC8eEA" x="-10" y="1"/>
         </children>
         <styles xmi:type="notation:TitleStyle" xmi:id="_3PGAu-UTEfGZ-4GjtjkOzg"/>
         <styles xmi:type="notation:SortingStyle" xmi:id="_3PGAvOUTEfGZ-4GjtjkOzg"/>
@@ -6727,7 +6775,7 @@
       <children xmi:type="notation:Compartment" xmi:id="_3PIc_-UTEfGZ-4GjtjkOzg" type="Flow Properties"/>
       <children xmi:type="notation:Compartment" xmi:id="_3PIdAOUTEfGZ-4GjtjkOzg" type="Parameters"/>
       <element xmi:type="uml:Class" href="lampara-design.uml#_3O7BkOUTEfGZ-4GjtjkOzg"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_3PGAseUTEfGZ-4GjtjkOzg" x="320" y="280" width="201" height="181"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_3PGAseUTEfGZ-4GjtjkOzg" x="320" y="280" width="201" height="201"/>
     </children>
     <children xmi:type="notation:Shape" xmi:id="_F8x9IOUUEfGZ-4GjtjkOzg" type="Class_Shape">
       <children xmi:type="notation:DecorationNode" xmi:id="_F8x9IuUUEfGZ-4GjtjkOzg" type="Class_NameLabel"/>
@@ -6748,6 +6796,14 @@
         <children xmi:type="notation:Shape" xmi:id="_9NWSbuUUEfGZ-4GjtjkOzg" type="Operation_ClassOperationLabel">
           <element xmi:type="uml:Operation" href="lampara-design.uml#_PWVtgOUUEfGZ-4GjtjkOzg"/>
           <layoutConstraint xmi:type="notation:Location" xmi:id="_9NWSb-UUEfGZ-4GjtjkOzg" x="-10" y="21"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_kKQwYO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_Q2ypI_7FBxOj2IUhXol645"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_kKQwYe6AEfG5u432iC8eEA" x="-10" y="-9"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_kKR-gO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_xwE72byBZnaxmfRlrUoCIe"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_kKR-ge6AEfG5u432iC8eEA" x="-10" y="1"/>
         </children>
         <styles xmi:type="notation:TitleStyle" xmi:id="_F8x9K-UUEfGZ-4GjtjkOzg"/>
         <styles xmi:type="notation:SortingStyle" xmi:id="_F8x9LOUUEfGZ-4GjtjkOzg"/>
@@ -6780,7 +6836,7 @@
       <children xmi:type="notation:Compartment" xmi:id="_F81AdOUUEfGZ-4GjtjkOzg" type="Flow Properties"/>
       <children xmi:type="notation:Compartment" xmi:id="_F81AdeUUEfGZ-4GjtjkOzg" type="Parameters"/>
       <element xmi:type="uml:Class" href="lampara-design.uml#_F8nlEOUUEfGZ-4GjtjkOzg"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8x9IeUUEfGZ-4GjtjkOzg" x="540" y="280" width="181" height="181"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F8x9IeUUEfGZ-4GjtjkOzg" x="540" y="280" width="181" height="201"/>
     </children>
     <children xmi:type="notation:Shape" xmi:id="_UO4w0OUUEfGZ-4GjtjkOzg" type="Class_Shape">
       <children xmi:type="notation:DecorationNode" xmi:id="_UO4w0uUUEfGZ-4GjtjkOzg" type="Class_NameLabel"/>
@@ -6805,6 +6861,18 @@
         <children xmi:type="notation:Shape" xmi:id="_9NWSdOUUEfGZ-4GjtjkOzg" type="Operation_ClassOperationLabel">
           <element xmi:type="uml:Operation" href="lampara-design.uml#_cE0yUOUUEfGZ-4GjtjkOzg"/>
           <layoutConstraint xmi:type="notation:Location" xmi:id="_9NWSdeUUEfGZ-4GjtjkOzg" x="-10" y="41"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_iIaNYO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_QupkoFNMKtO_aqMraoJOfB"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_iIaNYe6AEfG5u432iC8eEA" x="-10" y="-9"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_iIa0cO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_Eh4SIQMlQOUHKREo9D5a9R"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_iIa0ce6AEfG5u432iC8eEA" x="-10" y="1"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_iIbbgO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_Tz_rqSHtlYpkb2B8OXo_wv"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_iIbbge6AEfG5u432iC8eEA" x="-10" y="11"/>
         </children>
         <styles xmi:type="notation:TitleStyle" xmi:id="_UO4w2-UUEfGZ-4GjtjkOzg"/>
         <styles xmi:type="notation:SortingStyle" xmi:id="_UO4w3OUUEfGZ-4GjtjkOzg"/>
@@ -6837,7 +6905,7 @@
       <children xmi:type="notation:Compartment" xmi:id="_UO6mD-UUEfGZ-4GjtjkOzg" type="Flow Properties"/>
       <children xmi:type="notation:Compartment" xmi:id="_UO6mEOUUEfGZ-4GjtjkOzg" type="Parameters"/>
       <element xmi:type="uml:Class" href="lampara-design.uml#_UOzRQOUUEfGZ-4GjtjkOzg"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UO4w0eUUEfGZ-4GjtjkOzg" x="740" y="280" width="201" height="181"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UO4w0eUUEfGZ-4GjtjkOzg" x="740" y="280" width="201" height="201"/>
     </children>
     <children xmi:type="notation:Shape" xmi:id="_gCMm0OUUEfGZ-4GjtjkOzg" type="Class_Shape">
       <children xmi:type="notation:DecorationNode" xmi:id="_gCMm0uUUEfGZ-4GjtjkOzg" type="Class_NameLabel"/>
@@ -6902,55 +6970,55 @@
       <children xmi:type="notation:Compartment" xmi:id="_gCPDH-UUEfGZ-4GjtjkOzg" type="Flow Properties"/>
       <children xmi:type="notation:Compartment" xmi:id="_gCPDIOUUEfGZ-4GjtjkOzg" type="Parameters"/>
       <element xmi:type="uml:Class" href="lampara-design.uml#_gCGgMOUUEfGZ-4GjtjkOzg"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gCMm0eUUEfGZ-4GjtjkOzg" x="960" y="280" height="180"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gCMm0eUUEfGZ-4GjtjkOzg" x="960" y="280" height="201"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_G8rjkOXHEfGVfKuTIsW46w" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_G8rjkeXHEfGVfKuTIsW46w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_G8rjk-XHEfGVfKuTIsW46w" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_ZhgB8O6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_ZhgB8e6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ZhgB8-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_F9PJwOUMEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_G8rjkuXHEfGVfKuTIsW46w" x="740" y="80"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZhgB8u6AEfG5u432iC8eEA" x="740" y="80"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_G8xqMOXHEfGVfKuTIsW46w" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_G8xqMeXHEfGVfKuTIsW46w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_G8xqM-XHEfGVfKuTIsW46w" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_ZhxHsO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_ZhxHse6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ZhxuwO6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_SkIUoOUTEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_G8xqMuXHEfGVfKuTIsW46w" x="220" y="280"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZhxHsu6AEfG5u432iC8eEA" x="220" y="280"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_G80tgOXHEfGVfKuTIsW46w" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_G80tgeXHEfGVfKuTIsW46w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_G80tg-XHEfGVfKuTIsW46w" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_Zh31YO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_Zh31Ye6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_Zh4ccO6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_3O7BkOUTEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_G80tguXHEfGVfKuTIsW46w" x="520" y="280"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Zh31Yu6AEfG5u432iC8eEA" x="520" y="280"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_G83w0OXHEfGVfKuTIsW46w" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_G83w0eXHEfGVfKuTIsW46w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_G83w0-XHEfGVfKuTIsW46w" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_Zh8t4O6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_Zh8t4e6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_Zh8t4-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_F8nlEOUUEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_G83w0uXHEfGVfKuTIsW46w" x="740" y="280"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Zh8t4u6AEfG5u432iC8eEA" x="740" y="280"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_G86NE-XHEfGVfKuTIsW46w" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_G86NFOXHEfGVfKuTIsW46w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_G86NFuXHEfGVfKuTIsW46w" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_ZiBmYO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_ZiBmYe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ZiCNcO6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_UOzRQOUUEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_G86NFeXHEfGVfKuTIsW46w" x="940" y="280"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZiBmYu6AEfG5u432iC8eEA" x="940" y="280"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_G88pU-XHEfGVfKuTIsW46w" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_G88pVOXHEfGVfKuTIsW46w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_G88pVuXHEfGVfKuTIsW46w" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_ZiHF8O6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_ZiHF8e6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ZiHF8-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_gCGgMOUUEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_G88pVeXHEfGVfKuTIsW46w" x="1160" y="280"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZiHF8u6AEfG5u432iC8eEA" x="1160" y="280"/>
     </children>
     <styles xmi:type="notation:StringValueStyle" xmi:id="_MrzPUeUTEfGZ-4GjtjkOzg" name="diagram_compatibility_version" stringValue="1.4.0"/>
     <styles xmi:type="notation:DiagramStyle" xmi:id="_MrzPUuUTEfGZ-4GjtjkOzg"/>
@@ -7111,67 +7179,67 @@
       <element xmi:type="uml:Association" href="lampara-design.uml#_LuVPkOUVEfGZ-4GjtjkOzg"/>
       <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_LugOsuUVEfGZ-4GjtjkOzg" points="[620, 180, -643984, -643984]$[620, 248, -643984, -643984]$[1089, 248, -643984, -643984]$[1089, 280, -643984, -643984]"/>
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_LuqmwOUVEfGZ-4GjtjkOzg" id="(0.4968944099378882,1.0)"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_LuqmweUVEfGZ-4GjtjkOzg" id="(0.4980694980694981,0.0)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_LuqmweUVEfGZ-4GjtjkOzg" id="(0.591743119266055,0.0)"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_G8rjlOXHEfGVfKuTIsW46w" type="StereotypeCommentLink" source="_Qbvr0OUTEfGZ-4GjtjkOzg" target="_G8rjkOXHEfGVfKuTIsW46w">
-      <styles xmi:type="notation:FontStyle" xmi:id="_G8rjleXHEfGVfKuTIsW46w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_G8rjmeXHEfGVfKuTIsW46w" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_ZhgB9O6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_Qbvr0OUTEfGZ-4GjtjkOzg" target="_ZhgB8O6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_ZhgB9e6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ZhgpAO6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_F9PJwOUMEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_G8rjluXHEfGVfKuTIsW46w" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_G8rjl-XHEfGVfKuTIsW46w"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_G8rjmOXHEfGVfKuTIsW46w"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ZhgB9u6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ZhgB9-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ZhgB-O6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_G8xqNOXHEfGVfKuTIsW46w" type="StereotypeCommentLink" source="_SkNNIOUTEfGZ-4GjtjkOzg" target="_G8xqMOXHEfGVfKuTIsW46w">
-      <styles xmi:type="notation:FontStyle" xmi:id="_G8xqNeXHEfGVfKuTIsW46w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_G8xqOeXHEfGVfKuTIsW46w" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_Zhxuwe6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_SkNNIOUTEfGZ-4GjtjkOzg" target="_ZhxHsO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_Zhxuwu6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_Zhxuxu6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_SkIUoOUTEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_G8xqNuXHEfGVfKuTIsW46w" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_G8xqN-XHEfGVfKuTIsW46w"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_G8xqOOXHEfGVfKuTIsW46w"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Zhxuw-6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ZhxuxO6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Zhxuxe6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_G80thOXHEfGVfKuTIsW46w" type="StereotypeCommentLink" source="_3PGAsOUTEfGZ-4GjtjkOzg" target="_G80tgOXHEfGVfKuTIsW46w">
-      <styles xmi:type="notation:FontStyle" xmi:id="_G80theXHEfGVfKuTIsW46w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_G80tieXHEfGVfKuTIsW46w" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_Zh4cce6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_3PGAsOUTEfGZ-4GjtjkOzg" target="_Zh31YO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_Zh4ccu6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_Zh4cdu6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_3O7BkOUTEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_G80thuXHEfGVfKuTIsW46w" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_G80th-XHEfGVfKuTIsW46w"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_G80tiOXHEfGVfKuTIsW46w"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Zh4cc-6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Zh4cdO6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Zh4cde6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_G83w1OXHEfGVfKuTIsW46w" type="StereotypeCommentLink" source="_F8x9IOUUEfGZ-4GjtjkOzg" target="_G83w0OXHEfGVfKuTIsW46w">
-      <styles xmi:type="notation:FontStyle" xmi:id="_G83w1eXHEfGVfKuTIsW46w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_G83w2eXHEfGVfKuTIsW46w" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_Zh8t5O6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_F8x9IOUUEfGZ-4GjtjkOzg" target="_Zh8t4O6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_Zh8t5e6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_Zh8t6e6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_F8nlEOUUEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_G83w1uXHEfGVfKuTIsW46w" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_G83w1-XHEfGVfKuTIsW46w"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_G83w2OXHEfGVfKuTIsW46w"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Zh8t5u6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Zh8t5-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Zh8t6O6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_G86NF-XHEfGVfKuTIsW46w" type="StereotypeCommentLink" source="_UO4w0OUUEfGZ-4GjtjkOzg" target="_G86NE-XHEfGVfKuTIsW46w">
-      <styles xmi:type="notation:FontStyle" xmi:id="_G86NGOXHEfGVfKuTIsW46w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_G86NHOXHEfGVfKuTIsW46w" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_ZiCNce6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_UO4w0OUUEfGZ-4GjtjkOzg" target="_ZiBmYO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_ZiCNcu6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ZiCNdu6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_UOzRQOUUEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_G86NGeXHEfGVfKuTIsW46w" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_G86NGuXHEfGVfKuTIsW46w"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_G86NG-XHEfGVfKuTIsW46w"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ZiCNc-6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ZiCNdO6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ZiCNde6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_G88pV-XHEfGVfKuTIsW46w" type="StereotypeCommentLink" source="_gCMm0OUUEfGZ-4GjtjkOzg" target="_G88pU-XHEfGVfKuTIsW46w">
-      <styles xmi:type="notation:FontStyle" xmi:id="_G88pWOXHEfGVfKuTIsW46w"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_G88pXOXHEfGVfKuTIsW46w" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_ZiHF9O6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_gCMm0OUUEfGZ-4GjtjkOzg" target="_ZiHF8O6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_ZiHF9e6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ZiHF-e6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_gCGgMOUUEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_G88pWeXHEfGVfKuTIsW46w" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_G88pWuXHEfGVfKuTIsW46w"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_G88pW-XHEfGVfKuTIsW46w"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ZiHF9u6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ZiHF9-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ZiHF-O6AEfG5u432iC8eEA"/>
     </edges>
   </notation:Diagram>
   <notation:Diagram xmi:id="_Ct4GQOUWEfGZ-4GjtjkOzg" type="PapyrusUMLClassDiagram" name="Servicios_Actuadores" measurementUnit="Pixel">
@@ -7533,6 +7601,14 @@
           <element xmi:type="uml:Operation" href="lampara-design.uml#_srPkMOXTEfGVfKuTIsW46w"/>
           <layoutConstraint xmi:type="notation:Location" xmi:id="_HaoQmuXXEfGVfKuTIsW46w" x="-10" y="21"/>
         </children>
+        <children xmi:type="notation:Shape" xmi:id="_MLhfUO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_O83ZVD6uFH3mNd2LhP8ivn"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_MLhfUe6AEfG5u432iC8eEA" x="-10" y="-9"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_MLlwwO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_YxrMgnP7gSVYBupdn2C3oH"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_MLlwwe6AEfG5u432iC8eEA" x="-10" y="1"/>
+        </children>
         <styles xmi:type="notation:TitleStyle" xmi:id="_gqlOu-XTEfGVfKuTIsW46w"/>
         <styles xmi:type="notation:SortingStyle" xmi:id="_gqlOvOXTEfGVfKuTIsW46w"/>
         <styles xmi:type="notation:FilteringStyle" xmi:id="_gqlOveXTEfGVfKuTIsW46w"/>
@@ -7564,7 +7640,7 @@
       <children xmi:type="notation:Compartment" xmi:id="_gqnq_-XTEfGVfKuTIsW46w" type="Flow Properties"/>
       <children xmi:type="notation:Compartment" xmi:id="_gqnrAOXTEfGVfKuTIsW46w" type="Parameters"/>
       <element xmi:type="uml:Class" href="lampara-design.uml#_gqcr0OXTEfGVfKuTIsW46w"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gqlOseXTEfGVfKuTIsW46w" x="40" y="280"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gqlOseXTEfGVfKuTIsW46w" x="40" y="280" height="181"/>
     </children>
     <children xmi:type="notation:Shape" xmi:id="_wcavwOXTEfGVfKuTIsW46w" type="Class_Shape">
       <children xmi:type="notation:DecorationNode" xmi:id="_wcavwuXTEfGVfKuTIsW46w" type="Class_NameLabel"/>
@@ -7617,6 +7693,30 @@
         <children xmi:type="notation:Shape" xmi:id="_Hao3yOXXEfGVfKuTIsW46w" type="Operation_ClassOperationLabel">
           <element xmi:type="uml:Operation" href="lampara-design.uml#_7kXfIOXUEfGVfKuTIsW46w"/>
           <layoutConstraint xmi:type="notation:Location" xmi:id="_Hao3yeXXEfGVfKuTIsW46w" x="-10" y="181"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_QEq7IO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_vd8Qzk_k9vbm_q1iXNcT90"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_QEq7Ie6AEfG5u432iC8eEA" x="-10" y="-9"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_QEsJQO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_4Bgda0qYHbzkTIoKFr6Sml"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_QEsJQe6AEfG5u432iC8eEA" x="-10" y="1"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_QEswUO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_VFUjFmoOAKuT7E9IDIh5a_"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_QEswUe6AEfG5u432iC8eEA" x="-10" y="11"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_QEtXYO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_nVPl-4uJZ2MphqKLmo99JE"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_QEtXYe6AEfG5u432iC8eEA" x="-10" y="21"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_QEt-cO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_CxSji67WuMENlLC5AHNUyX"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_QEt-ce6AEfG5u432iC8eEA" x="-10" y="31"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_QEt-cu6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_jLp-a11xHOUwOiamiiJhB9"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_QEt-c-6AEfG5u432iC8eEA" x="-10" y="41"/>
         </children>
         <styles xmi:type="notation:TitleStyle" xmi:id="_wcavy-XTEfGVfKuTIsW46w"/>
         <styles xmi:type="notation:SortingStyle" xmi:id="_wcavzOXTEfGVfKuTIsW46w"/>
@@ -7740,6 +7840,38 @@
           <element xmi:type="uml:Operation" href="lampara-design.uml#_xeC58OXVEfGVfKuTIsW46w"/>
           <layoutConstraint xmi:type="notation:Location" xmi:id="_Hao3o-XXEfGVfKuTIsW46w" x="-10" y="51"/>
         </children>
+        <children xmi:type="notation:Shape" xmi:id="_S9tk0O6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_55Bf9CxIYXRbEdrD5Bebi8"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_S9tk0e6AEfG5u432iC8eEA" x="-10" y="-9"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_S9uy8O6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_SHdkmM7OV31Jj-874XF8qt"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_S9uy8e6AEfG5u432iC8eEA" x="-10" y="1"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_S9wBEO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_Hm3SeJ46spzoqySrApx5Li"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_S9wBEe6AEfG5u432iC8eEA" x="-10" y="11"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_S9xPMO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_1ZZDh59W9PwM0G-HVvPoLe"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_S9xPMe6AEfG5u432iC8eEA" x="-10" y="21"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_S9x2QO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_YaWfkUwrLUdVsszLj83dPG"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_S9x2Qe6AEfG5u432iC8eEA" x="-10" y="31"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_S9zrcO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_Xy_kzb8MyE27kcFt1tu4h_"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_S9zrce6AEfG5u432iC8eEA" x="-10" y="41"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_S90SgO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_56rFu9sQxgJZXqi-qc_mhR"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_S90Sge6AEfG5u432iC8eEA" x="-10" y="51"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_S905kO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_OX9D-AvoCOcbSWl46KPnPK"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_S905ke6AEfG5u432iC8eEA" x="-10" y="61"/>
+        </children>
         <styles xmi:type="notation:TitleStyle" xmi:id="_bALly-XVEfGVfKuTIsW46w"/>
         <styles xmi:type="notation:SortingStyle" xmi:id="_bALlzOXVEfGVfKuTIsW46w"/>
         <styles xmi:type="notation:FilteringStyle" xmi:id="_bALlzeXVEfGVfKuTIsW46w"/>
@@ -7854,6 +7986,10 @@
           <element xmi:type="uml:Operation" href="lampara-design.uml#_cQ5xUOXWEfGVfKuTIsW46w"/>
           <layoutConstraint xmi:type="notation:Location" xmi:id="_Hao3r-XXEfGVfKuTIsW46w" x="-10" y="101"/>
         </children>
+        <children xmi:type="notation:Shape" xmi:id="_UfAYcO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_TN2se7n3PWE-pEFmbALyya"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_UfAYce6AEfG5u432iC8eEA" x="-10" y="-9"/>
+        </children>
         <styles xmi:type="notation:TitleStyle" xmi:id="_U3ALmeXWEfGVfKuTIsW46w"/>
         <styles xmi:type="notation:SortingStyle" xmi:id="_U3ALmuXWEfGVfKuTIsW46w"/>
         <styles xmi:type="notation:FilteringStyle" xmi:id="_U3ALm-XWEfGVfKuTIsW46w"/>
@@ -7911,6 +8047,14 @@
           <element xmi:type="uml:Operation" href="lampara-design.uml#_4OT3YOXWEfGVfKuTIsW46w"/>
           <layoutConstraint xmi:type="notation:Location" xmi:id="_HaoQlOXXEfGVfKuTIsW46w" x="-10" y="1"/>
         </children>
+        <children xmi:type="notation:Shape" xmi:id="_VucAAO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_AkeJ04BaPyxBDEjLq0HiIP"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_VucAAe6AEfG5u432iC8eEA" x="-10" y="-9"/>
+        </children>
+        <children xmi:type="notation:Shape" xmi:id="_VucnEO6AEfG5u432iC8eEA" type="Operation_ClassOperationLabel">
+          <element xmi:type="uml:Operation" href="lampara-design.uml#_mlZIxO81WpR-NUJWq7gr5V"/>
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_VucnEe6AEfG5u432iC8eEA" x="-10" y="1"/>
+        </children>
         <styles xmi:type="notation:TitleStyle" xmi:id="_g4ckO-XWEfGVfKuTIsW46w"/>
         <styles xmi:type="notation:SortingStyle" xmi:id="_g4ckPOXWEfGVfKuTIsW46w"/>
         <styles xmi:type="notation:FilteringStyle" xmi:id="_g4ckPeXWEfGVfKuTIsW46w"/>
@@ -7944,69 +8088,69 @@
       <element xmi:type="uml:Class" href="lampara-design.uml#_g4Q-AOXWEfGVfKuTIsW46w"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_g4ckMeXWEfGVfKuTIsW46w" x="620" y="280"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_ujT10OkEEfGdu-xZvioO7A" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_ujT10ekEEfGdu-xZvioO7A"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ujT10-kEEfGdu-xZvioO7A" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_B8F24O6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_B8F24e6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_B8F24-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_9Pe7AOUBEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ujT10ukEEfGdu-xZvioO7A" x="620" y="100"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_B8F24u6AEfG5u432iC8eEA" x="620" y="100"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_ujZ8cOkEEfGdu-xZvioO7A" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_ujZ8cekEEfGdu-xZvioO7A"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ujZ8c-kEEfGdu-xZvioO7A" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_B8gtoO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_B8gtoe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_B8gto-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_gqcr0OXTEfGVfKuTIsW46w"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ujZ8cukEEfGdu-xZvioO7A" x="240" y="280"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_B8gtou6AEfG5u432iC8eEA" x="240" y="280"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_ujdm0OkEEfGdu-xZvioO7A" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_ujdm0ekEEfGdu-xZvioO7A"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ujdm0-kEEfGdu-xZvioO7A" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_B8xzYO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_B8xzYe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_B8yacO6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_wcUCEOXTEfGVfKuTIsW46w"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ujdm0ukEEfGdu-xZvioO7A" x="240" y="540"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_B8xzYu6AEfG5u432iC8eEA" x="240" y="540"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_ujhRMOkEEfGdu-xZvioO7A" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_ujhRMekEEfGdu-xZvioO7A"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ujhRM-kEEfGdu-xZvioO7A" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_B9HKkO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_B9HKke6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_B9HKk-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_-i668OXUEfGVfKuTIsW46w"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ujhRMukEEfGdu-xZvioO7A" x="1200" y="280"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_B9HKku6AEfG5u432iC8eEA" x="1200" y="280"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_ujjtcOkEEfGdu-xZvioO7A" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_ujjtcekEEfGdu-xZvioO7A"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ujjtc-kEEfGdu-xZvioO7A" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_B9VNAO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_B9VNAe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_B9V0EO6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_bAGGMOXVEfGVfKuTIsW46w"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ujjtcukEEfGdu-xZvioO7A" x="640" y="540"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_B9VNAu6AEfG5u432iC8eEA" x="640" y="540"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_ujmJsOkEEfGdu-xZvioO7A" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_ujmJsekEEfGdu-xZvioO7A"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ujmJs-kEEfGdu-xZvioO7A" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_B9haQO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_B9haQe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_B9haQ-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_CUJUYOXWEfGVfKuTIsW46w"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ujmJsukEEfGdu-xZvioO7A" x="1160" y="540"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_B9haQu6AEfG5u432iC8eEA" x="1160" y="540"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_ujol8OkEEfGdu-xZvioO7A" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_ujol8ekEEfGdu-xZvioO7A"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ujol8-kEEfGdu-xZvioO7A" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_B9qkMO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_B9qkMe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_B9qkM-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_U21McOXWEfGVfKuTIsW46w"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ujol8ukEEfGdu-xZvioO7A" x="480" y="280"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_B9qkMu6AEfG5u432iC8eEA" x="480" y="280"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_ujqbJekEEfGdu-xZvioO7A" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_ujqbJukEEfGdu-xZvioO7A"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ujqbKOkEEfGdu-xZvioO7A" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_B9ygAO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_B9ygAe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_B9ygA-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_g4Q-AOXWEfGVfKuTIsW46w"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ujqbJ-kEEfGdu-xZvioO7A" x="820" y="280"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_B9ygAu6AEfG5u432iC8eEA" x="820" y="280"/>
     </children>
     <styles xmi:type="notation:StringValueStyle" xmi:id="_BECN0eXKEfGVfKuTIsW46w" name="diagram_compatibility_version" stringValue="1.4.0"/>
     <styles xmi:type="notation:DiagramStyle" xmi:id="_BECN0uXKEfGVfKuTIsW46w"/>
@@ -8043,7 +8187,7 @@
       <element xmi:type="uml:Association" href="lampara-design.uml#_cIWx8OXZEfGVfKuTIsW46w"/>
       <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_cIn3suXZEfGVfKuTIsW46w" points="[560, 200, -643984, -643984]$[560, 240, -643984, -643984]$[108, 240, -643984, -643984]$[108, 280, -643984, -643984]"/>
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_cI0sAOXZEfGVfKuTIsW46w" id="(0.498220640569395,1.0)"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_cI0sAeXZEfGVfKuTIsW46w" id="(0.38636363636363635,0.0)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_cI0sAeXZEfGVfKuTIsW46w" id="(0.37777777777777777,0.0)"/>
     </edges>
     <edges xmi:type="notation:Connector" xmi:id="_c_l78OXZEfGVfKuTIsW46w" type="Association_Edge" source="_eTnXUOXTEfGVfKuTIsW46w" target="_U2_kgOXWEfGVfKuTIsW46w" routing="Tree">
       <children xmi:type="notation:DecorationNode" xmi:id="_c_l78-XZEfGVfKuTIsW46w" type="Association_StereotypeLabel">
@@ -8231,85 +8375,85 @@
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_sqmcQOXZEfGVfKuTIsW46w" id="(0.498220640569395,1.0)"/>
       <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_sqmcQeXZEfGVfKuTIsW46w" id="(0.6851282051282052,0.0)"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_ujT11OkEEfGdu-xZvioO7A" type="StereotypeCommentLink" source="_eTnXUOXTEfGVfKuTIsW46w" target="_ujT10OkEEfGdu-xZvioO7A">
-      <styles xmi:type="notation:FontStyle" xmi:id="_ujT11ekEEfGdu-xZvioO7A"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ujT12ekEEfGdu-xZvioO7A" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_B8F25O6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_eTnXUOXTEfGVfKuTIsW46w" target="_B8F24O6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_B8F25e6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_B8Gd8u6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_9Pe7AOUBEfGZ-4GjtjkOzg"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ujT11ukEEfGdu-xZvioO7A" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ujT11-kEEfGdu-xZvioO7A"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ujT12OkEEfGdu-xZvioO7A"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_B8F25u6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B8Gd8O6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B8Gd8e6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_ujZ8dOkEEfGdu-xZvioO7A" type="StereotypeCommentLink" source="_gqlOsOXTEfGVfKuTIsW46w" target="_ujZ8cOkEEfGdu-xZvioO7A">
-      <styles xmi:type="notation:FontStyle" xmi:id="_ujZ8dekEEfGdu-xZvioO7A"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ujZ8eekEEfGdu-xZvioO7A" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_B8gtpO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_gqlOsOXTEfGVfKuTIsW46w" target="_B8gtoO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_B8gtpe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_B8hUsO6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_gqcr0OXTEfGVfKuTIsW46w"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ujZ8dukEEfGdu-xZvioO7A" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ujZ8d-kEEfGdu-xZvioO7A"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ujZ8eOkEEfGdu-xZvioO7A"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_B8gtpu6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B8gtp-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B8gtqO6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_ujdm1OkEEfGdu-xZvioO7A" type="StereotypeCommentLink" source="_wcavwOXTEfGVfKuTIsW46w" target="_ujdm0OkEEfGdu-xZvioO7A">
-      <styles xmi:type="notation:FontStyle" xmi:id="_ujdm1ekEEfGdu-xZvioO7A"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ujdm2ekEEfGdu-xZvioO7A" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_B8zBgO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_wcavwOXTEfGVfKuTIsW46w" target="_B8xzYO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_B8zBge6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_B8zBhe6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_wcUCEOXTEfGVfKuTIsW46w"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ujdm1ukEEfGdu-xZvioO7A" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ujdm1-kEEfGdu-xZvioO7A"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ujdm2OkEEfGdu-xZvioO7A"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_B8zBgu6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B8zBg-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B8zBhO6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_ujhRNOkEEfGdu-xZvioO7A" type="StereotypeCommentLink" source="_-jHIMOXUEfGVfKuTIsW46w" target="_ujhRMOkEEfGdu-xZvioO7A">
-      <styles xmi:type="notation:FontStyle" xmi:id="_ujhRNekEEfGdu-xZvioO7A"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ujhROekEEfGdu-xZvioO7A" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_B9HKlO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_-jHIMOXUEfGVfKuTIsW46w" target="_B9HKkO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_B9HKle6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_B9HKme6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_-i668OXUEfGVfKuTIsW46w"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ujhRNukEEfGdu-xZvioO7A" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ujhRN-kEEfGdu-xZvioO7A"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ujhROOkEEfGdu-xZvioO7A"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_B9HKlu6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B9HKl-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B9HKmO6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_ujjtdOkEEfGdu-xZvioO7A" type="StereotypeCommentLink" source="_bALlwOXVEfGVfKuTIsW46w" target="_ujjtcOkEEfGdu-xZvioO7A">
-      <styles xmi:type="notation:FontStyle" xmi:id="_ujjtdekEEfGdu-xZvioO7A"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ujjteekEEfGdu-xZvioO7A" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_B9V0Ee6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_bALlwOXVEfGVfKuTIsW46w" target="_B9VNAO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_B9V0Eu6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_B9V0Fu6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_bAGGMOXVEfGVfKuTIsW46w"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ujjtdukEEfGdu-xZvioO7A" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ujjtd-kEEfGdu-xZvioO7A"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ujjteOkEEfGdu-xZvioO7A"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_B9V0E-6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B9V0FO6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B9V0Fe6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_ujmJtOkEEfGdu-xZvioO7A" type="StereotypeCommentLink" source="_CUPbAOXWEfGVfKuTIsW46w" target="_ujmJsOkEEfGdu-xZvioO7A">
-      <styles xmi:type="notation:FontStyle" xmi:id="_ujmJtekEEfGdu-xZvioO7A"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ujmJuekEEfGdu-xZvioO7A" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_B9haRO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_CUPbAOXWEfGVfKuTIsW46w" target="_B9haQO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_B9haRe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_B9haSe6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_CUJUYOXWEfGVfKuTIsW46w"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ujmJtukEEfGdu-xZvioO7A" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ujmJt-kEEfGdu-xZvioO7A"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ujmJuOkEEfGdu-xZvioO7A"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_B9haRu6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B9haR-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B9haSO6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_ujol9OkEEfGdu-xZvioO7A" type="StereotypeCommentLink" source="_U2_kgOXWEfGVfKuTIsW46w" target="_ujol8OkEEfGdu-xZvioO7A">
-      <styles xmi:type="notation:FontStyle" xmi:id="_ujol9ekEEfGdu-xZvioO7A"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ujol-ekEEfGdu-xZvioO7A" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_B9qkNO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_U2_kgOXWEfGVfKuTIsW46w" target="_B9qkMO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_B9qkNe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_B9qkOe6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_U21McOXWEfGVfKuTIsW46w"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ujol9ukEEfGdu-xZvioO7A" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ujol9-kEEfGdu-xZvioO7A"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ujol-OkEEfGdu-xZvioO7A"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_B9qkNu6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B9qkN-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B9qkOO6AEfG5u432iC8eEA"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_ujqbKekEEfGdu-xZvioO7A" type="StereotypeCommentLink" source="_g4ckMOXWEfGVfKuTIsW46w" target="_ujqbJekEEfGdu-xZvioO7A">
-      <styles xmi:type="notation:FontStyle" xmi:id="_ujqbKukEEfGdu-xZvioO7A"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ujqbLukEEfGdu-xZvioO7A" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_B9ygBO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_g4ckMOXWEfGVfKuTIsW46w" target="_B9ygAO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_B9ygBe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_B9zHEO6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_g4Q-AOXWEfGVfKuTIsW46w"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ujqbK-kEEfGdu-xZvioO7A" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ujqbLOkEEfGdu-xZvioO7A"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ujqbLekEEfGdu-xZvioO7A"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_B9ygBu6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B9ygB-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_B9ygCO6AEfG5u432iC8eEA"/>
     </edges>
   </notation:Diagram>
   <notation:Diagram xmi:id="_zicJsOXMEfGVfKuTIsW46w" type="CompositeStructure" name="SMA_LAMP_SW_IBD" measurementUnit="Pixel">
@@ -14826,14 +14970,6 @@
       <element xmi:type="uml:Class" href="lampara-design.uml#_wytnQOQPEfGXTo79EyU_Qw"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Bx_50evaEfGgNYxonTvVzw" x="60" y="280" width="261" height="181"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_ByEyU-vaEfGgNYxonTvVzw" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_ByEyVOvaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ByEyVuvaEfGgNYxonTvVzw" name="BASE_ELEMENT">
-        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_wytnQOQPEfGXTo79EyU_Qw"/>
-      </styles>
-      <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ByEyVevaEfGgNYxonTvVzw" x="200"/>
-    </children>
     <children xmi:type="notation:Shape" xmi:id="_ByJDwOvaEfGgNYxonTvVzw" type="Class_Shape">
       <children xmi:type="notation:DecorationNode" xmi:id="_ByJDwuvaEfGgNYxonTvVzw" type="Class_NameLabel"/>
       <children xmi:type="notation:DecorationNode" xmi:id="_ByJDw-vaEfGgNYxonTvVzw" type="Class_FloatingNameLabel">
@@ -14859,14 +14995,6 @@
       </children>
       <element xmi:type="uml:Class" href="lampara-design.uml#_5WRjwOQPEfGXTo79EyU_Qw"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ByJDwevaEfGgNYxonTvVzw" x="380" y="280" width="261" height="181"/>
-    </children>
-    <children xmi:type="notation:Shape" xmi:id="_ByLgA-vaEfGgNYxonTvVzw" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_ByLgBOvaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ByLgBuvaEfGgNYxonTvVzw" name="BASE_ELEMENT">
-        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_5WRjwOQPEfGXTo79EyU_Qw"/>
-      </styles>
-      <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ByLgBevaEfGgNYxonTvVzw" x="200"/>
     </children>
     <children xmi:type="notation:Shape" xmi:id="_ByRmoOvaEfGgNYxonTvVzw" type="Class_Shape">
       <children xmi:type="notation:DecorationNode" xmi:id="_ByRmouvaEfGgNYxonTvVzw" type="Class_NameLabel"/>
@@ -14894,14 +15022,6 @@
       <element xmi:type="uml:Class" href="lampara-design.uml#__2ehYOQPEfGXTo79EyU_Qw"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ByRmoevaEfGgNYxonTvVzw" x="700" y="280" width="261" height="181"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_ByTb0-vaEfGgNYxonTvVzw" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_ByTb1OvaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ByTb1uvaEfGgNYxonTvVzw" name="BASE_ELEMENT">
-        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#__2ehYOQPEfGXTo79EyU_Qw"/>
-      </styles>
-      <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ByTb1evaEfGgNYxonTvVzw" x="200"/>
-    </children>
     <children xmi:type="notation:Shape" xmi:id="_ByZicOvaEfGgNYxonTvVzw" type="Class_Shape">
       <children xmi:type="notation:DecorationNode" xmi:id="_ByZicuvaEfGgNYxonTvVzw" type="Class_NameLabel"/>
       <children xmi:type="notation:DecorationNode" xmi:id="_ByZic-vaEfGgNYxonTvVzw" type="Class_FloatingNameLabel">
@@ -14927,14 +15047,6 @@
       </children>
       <element xmi:type="uml:Class" href="lampara-design.uml#_IGt5QOQQEfGXTo79EyU_Qw"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ByZicevaEfGgNYxonTvVzw" x="1020" y="280" width="261" height="181"/>
-    </children>
-    <children xmi:type="notation:Shape" xmi:id="_Byb-s-vaEfGgNYxonTvVzw" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_Byb-tOvaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_Byb-tuvaEfGgNYxonTvVzw" name="BASE_ELEMENT">
-        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_IGt5QOQQEfGXTo79EyU_Qw"/>
-      </styles>
-      <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Byb-tevaEfGgNYxonTvVzw" x="200"/>
     </children>
     <children xmi:type="notation:Shape" xmi:id="_Rz_WwOvaEfGgNYxonTvVzw" type="Class_Shape">
       <children xmi:type="notation:DecorationNode" xmi:id="_Rz_90OvaEfGgNYxonTvVzw" type="Class_NameLabel"/>
@@ -14962,45 +15074,77 @@
       <element xmi:type="uml:Class" href="lampara-design.uml#_e5s38OQHEfGXTo79EyU_Qw"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Rz_WwevaEfGgNYxonTvVzw" x="620" y="40" width="121"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_R0GEcOvaEfGgNYxonTvVzw" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_R0GEcevaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_R0GEc-vaEfGgNYxonTvVzw" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_aPHV4-6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_aPHV5O6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aPH88O6AEfG5u432iC8eEA" name="BASE_ELEMENT">
+        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_wytnQOQPEfGXTo79EyU_Qw"/>
+      </styles>
+      <element xsi:nil="true"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aPHV5e6AEfG5u432iC8eEA" x="260" y="280"/>
+    </children>
+    <children xmi:type="notation:Shape" xmi:id="_aPctEO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_aPctEe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aPctE-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
+        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_5WRjwOQPEfGXTo79EyU_Qw"/>
+      </styles>
+      <element xsi:nil="true"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aPctEu6AEfG5u432iC8eEA" x="580" y="280"/>
+    </children>
+    <children xmi:type="notation:Shape" xmi:id="_aPr9oO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_aPr9oe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aPr9o-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
+        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#__2ehYOQPEfGXTo79EyU_Qw"/>
+      </styles>
+      <element xsi:nil="true"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aPr9ou6AEfG5u432iC8eEA" x="900" y="280"/>
+    </children>
+    <children xmi:type="notation:Shape" xmi:id="_aP71QO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_aP71Qe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aP71Q-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
+        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_IGt5QOQQEfGXTo79EyU_Qw"/>
+      </styles>
+      <element xsi:nil="true"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aP71Qu6AEfG5u432iC8eEA" x="1220" y="280"/>
+    </children>
+    <children xmi:type="notation:Shape" xmi:id="_aQLF0O6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_aQLF0e6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aQLF0-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_e5s38OQHEfGXTo79EyU_Qw"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_R0GEcuvaEfGgNYxonTvVzw" x="200"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aQLF0u6AEfG5u432iC8eEA" x="820" y="40"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_UIFgU-vaEfGgNYxonTvVzw" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_UIFgVOvaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_UIFgVuvaEfGgNYxonTvVzw" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_aQOJIO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_aQOJIe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aQOJI-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Abstraction" href="lampara-design.uml#_UH6hMOvaEfGgNYxonTvVzw"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UIFgVevaEfGgNYxonTvVzw" x="820" y="-60"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aQOJIu6AEfG5u432iC8eEA" x="820" y="-60"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_VAcEo-vaEfGgNYxonTvVzw" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_VAcEpOvaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_VAcEpuvaEfGgNYxonTvVzw" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_aQSakO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_aQSake6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aQSak-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Abstraction" href="lampara-design.uml#_VANbIOvaEfGgNYxonTvVzw"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VAcEpevaEfGgNYxonTvVzw" x="820" y="-60"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aQSaku6AEfG5u432iC8eEA" x="820" y="-60"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_VjIiA-vaEfGgNYxonTvVzw" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_VjIiBOvaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_VjIiBuvaEfGgNYxonTvVzw" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_aQVd4O6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_aQVd4e6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aQVd4-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Abstraction" href="lampara-design.uml#_Vi3cQOvaEfGgNYxonTvVzw"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VjIiBevaEfGgNYxonTvVzw" x="820" y="-60"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aQVd4u6AEfG5u432iC8eEA" x="820" y="-60"/>
     </children>
-    <children xmi:type="notation:Shape" xmi:id="_WQIK4-vaEfGgNYxonTvVzw" type="StereotypeComment">
-      <styles xmi:type="notation:TitleStyle" xmi:id="_WQIK5OvaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_WQIK5uvaEfGgNYxonTvVzw" name="BASE_ELEMENT">
+    <children xmi:type="notation:Shape" xmi:id="_aQYhMO6AEfG5u432iC8eEA" type="StereotypeComment">
+      <styles xmi:type="notation:TitleStyle" xmi:id="_aQYhMe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aQYhM-6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Abstraction" href="lampara-design.uml#_WP46UOvaEfGgNYxonTvVzw"/>
       </styles>
       <element xsi:nil="true"/>
-      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WQIK5evaEfGgNYxonTvVzw" x="820" y="-60"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aQYhMu6AEfG5u432iC8eEA" x="820" y="-60"/>
     </children>
     <styles xmi:type="notation:StringValueStyle" xmi:id="__3k0gevZEfGgNYxonTvVzw" name="diagram_compatibility_version" stringValue="1.4.0"/>
     <styles xmi:type="notation:DiagramStyle" xmi:id="__3k0guvZEfGgNYxonTvVzw"/>
@@ -15008,56 +15152,6 @@
       <owner xmi:type="uml:Package" href="lampara-design.uml#_RRx_0OtREfGvhMOP8E0kJQ"/>
     </styles>
     <element xmi:type="uml:Package" href="lampara-design.uml#_RRx_0OtREfGvhMOP8E0kJQ"/>
-    <edges xmi:type="notation:Connector" xmi:id="_ByEyV-vaEfGgNYxonTvVzw" type="StereotypeCommentLink" source="_Bx_50OvaEfGgNYxonTvVzw" target="_ByEyU-vaEfGgNYxonTvVzw">
-      <styles xmi:type="notation:FontStyle" xmi:id="_ByEyWOvaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ByEyXOvaEfGgNYxonTvVzw" name="BASE_ELEMENT">
-        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_wytnQOQPEfGXTo79EyU_Qw"/>
-      </styles>
-      <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ByEyWevaEfGgNYxonTvVzw" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ByEyWuvaEfGgNYxonTvVzw"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ByEyW-vaEfGgNYxonTvVzw"/>
-    </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_ByLgB-vaEfGgNYxonTvVzw" type="StereotypeCommentLink" source="_ByJDwOvaEfGgNYxonTvVzw" target="_ByLgA-vaEfGgNYxonTvVzw">
-      <styles xmi:type="notation:FontStyle" xmi:id="_ByLgCOvaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ByLgDOvaEfGgNYxonTvVzw" name="BASE_ELEMENT">
-        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_5WRjwOQPEfGXTo79EyU_Qw"/>
-      </styles>
-      <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ByLgCevaEfGgNYxonTvVzw" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ByLgCuvaEfGgNYxonTvVzw"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ByLgC-vaEfGgNYxonTvVzw"/>
-    </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_ByTb1-vaEfGgNYxonTvVzw" type="StereotypeCommentLink" source="_ByRmoOvaEfGgNYxonTvVzw" target="_ByTb0-vaEfGgNYxonTvVzw">
-      <styles xmi:type="notation:FontStyle" xmi:id="_ByTb2OvaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_ByUC4uvaEfGgNYxonTvVzw" name="BASE_ELEMENT">
-        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#__2ehYOQPEfGXTo79EyU_Qw"/>
-      </styles>
-      <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ByTb2evaEfGgNYxonTvVzw" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ByUC4OvaEfGgNYxonTvVzw"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ByUC4evaEfGgNYxonTvVzw"/>
-    </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_Byb-t-vaEfGgNYxonTvVzw" type="StereotypeCommentLink" source="_ByZicOvaEfGgNYxonTvVzw" target="_Byb-s-vaEfGgNYxonTvVzw">
-      <styles xmi:type="notation:FontStyle" xmi:id="_Byb-uOvaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_Byb-vOvaEfGgNYxonTvVzw" name="BASE_ELEMENT">
-        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_IGt5QOQQEfGXTo79EyU_Qw"/>
-      </styles>
-      <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Byb-uevaEfGgNYxonTvVzw" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Byb-uuvaEfGgNYxonTvVzw"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Byb-u-vaEfGgNYxonTvVzw"/>
-    </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_R0GEdOvaEfGgNYxonTvVzw" type="StereotypeCommentLink" source="_Rz_WwOvaEfGgNYxonTvVzw" target="_R0GEcOvaEfGgNYxonTvVzw">
-      <styles xmi:type="notation:FontStyle" xmi:id="_R0GEdevaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_R0GEeevaEfGgNYxonTvVzw" name="BASE_ELEMENT">
-        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_e5s38OQHEfGXTo79EyU_Qw"/>
-      </styles>
-      <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_R0GEduvaEfGgNYxonTvVzw" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_R0GEd-vaEfGgNYxonTvVzw"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_R0GEeOvaEfGgNYxonTvVzw"/>
-    </edges>
     <edges xmi:type="notation:Connector" xmi:id="_UH-yoOvaEfGgNYxonTvVzw" type="Abstraction_Edge" source="_Rz_WwOvaEfGgNYxonTvVzw" target="_Bx_50OvaEfGgNYxonTvVzw">
       <children xmi:type="notation:DecorationNode" xmi:id="_UH_ZsOvaEfGgNYxonTvVzw" visible="false" type="Abstraction_NameLabel">
         <layoutConstraint xmi:type="notation:Location" xmi:id="_UH_ZsevaEfGgNYxonTvVzw" y="40"/>
@@ -15070,16 +15164,6 @@
       <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UH-youvaEfGgNYxonTvVzw" points="[680, 140, -643984, -643984]$[180, 280, -643984, -643984]"/>
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UIKY0OvaEfGgNYxonTvVzw" id="(0.49586776859504134,1.0)"/>
       <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UIKY0evaEfGgNYxonTvVzw" id="(0.45977011494252873,0.0)"/>
-    </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_UIFgV-vaEfGgNYxonTvVzw" type="StereotypeCommentLink" source="_UH-yoOvaEfGgNYxonTvVzw" target="_UIFgU-vaEfGgNYxonTvVzw">
-      <styles xmi:type="notation:FontStyle" xmi:id="_UIFgWOvaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_UIGHYuvaEfGgNYxonTvVzw" name="BASE_ELEMENT">
-        <eObjectValue xmi:type="uml:Abstraction" href="lampara-design.uml#_UH6hMOvaEfGgNYxonTvVzw"/>
-      </styles>
-      <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UIFgWevaEfGgNYxonTvVzw" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UIGHYOvaEfGgNYxonTvVzw"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UIGHYevaEfGgNYxonTvVzw"/>
     </edges>
     <edges xmi:type="notation:Connector" xmi:id="_VAS6sOvaEfGgNYxonTvVzw" type="Abstraction_Edge" source="_Rz_WwOvaEfGgNYxonTvVzw" target="_ByJDwOvaEfGgNYxonTvVzw">
       <children xmi:type="notation:DecorationNode" xmi:id="_VAS6s-vaEfGgNYxonTvVzw" visible="false" type="Abstraction_NameLabel">
@@ -15094,16 +15178,6 @@
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VAgWEOvaEfGgNYxonTvVzw" id="(0.49586776859504134,1.0)"/>
       <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VAgWEevaEfGgNYxonTvVzw" id="(0.5363984674329502,0.0)"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_VAcEp-vaEfGgNYxonTvVzw" type="StereotypeCommentLink" source="_VAS6sOvaEfGgNYxonTvVzw" target="_VAcEo-vaEfGgNYxonTvVzw">
-      <styles xmi:type="notation:FontStyle" xmi:id="_VAcEqOvaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_VAcErOvaEfGgNYxonTvVzw" name="BASE_ELEMENT">
-        <eObjectValue xmi:type="uml:Abstraction" href="lampara-design.uml#_VANbIOvaEfGgNYxonTvVzw"/>
-      </styles>
-      <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_VAcEqevaEfGgNYxonTvVzw" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VAcEquvaEfGgNYxonTvVzw"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VAcEq-vaEfGgNYxonTvVzw"/>
-    </edges>
     <edges xmi:type="notation:Connector" xmi:id="_Vi7tsOvaEfGgNYxonTvVzw" type="Abstraction_Edge" source="_Rz_WwOvaEfGgNYxonTvVzw" target="_ByRmoOvaEfGgNYxonTvVzw">
       <children xmi:type="notation:DecorationNode" xmi:id="_Vi7ts-vaEfGgNYxonTvVzw" visible="false" type="Abstraction_NameLabel">
         <layoutConstraint xmi:type="notation:Location" xmi:id="_Vi7ttOvaEfGgNYxonTvVzw" y="40"/>
@@ -15116,16 +15190,6 @@
       <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Vi7tsuvaEfGgNYxonTvVzw" points="[680, 140, -643984, -643984]$[840, 280, -643984, -643984]"/>
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VjMzcOvaEfGgNYxonTvVzw" id="(0.49586776859504134,1.0)"/>
       <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VjMzcevaEfGgNYxonTvVzw" id="(0.5363984674329502,0.0)"/>
-    </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_VjIiB-vaEfGgNYxonTvVzw" type="StereotypeCommentLink" source="_Vi7tsOvaEfGgNYxonTvVzw" target="_VjIiA-vaEfGgNYxonTvVzw">
-      <styles xmi:type="notation:FontStyle" xmi:id="_VjIiCOvaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_VjIiDOvaEfGgNYxonTvVzw" name="BASE_ELEMENT">
-        <eObjectValue xmi:type="uml:Abstraction" href="lampara-design.uml#_Vi3cQOvaEfGgNYxonTvVzw"/>
-      </styles>
-      <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_VjIiCevaEfGgNYxonTvVzw" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VjIiCuvaEfGgNYxonTvVzw"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VjIiC-vaEfGgNYxonTvVzw"/>
     </edges>
     <edges xmi:type="notation:Connector" xmi:id="_WP-Z4OvaEfGgNYxonTvVzw" type="Abstraction_Edge" source="_Rz_WwOvaEfGgNYxonTvVzw" target="_ByZicOvaEfGgNYxonTvVzw">
       <children xmi:type="notation:DecorationNode" xmi:id="_WP-Z4-vaEfGgNYxonTvVzw" visible="false" type="Abstraction_NameLabel">
@@ -15140,15 +15204,95 @@
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_WQNqcOvaEfGgNYxonTvVzw" id="(0.49586776859504134,1.0)"/>
       <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_WQNqcevaEfGgNYxonTvVzw" id="(0.45977011494252873,0.0)"/>
     </edges>
-    <edges xmi:type="notation:Connector" xmi:id="_WQIK5-vaEfGgNYxonTvVzw" type="StereotypeCommentLink" source="_WP-Z4OvaEfGgNYxonTvVzw" target="_WQIK4-vaEfGgNYxonTvVzw">
-      <styles xmi:type="notation:FontStyle" xmi:id="_WQIK6OvaEfGgNYxonTvVzw"/>
-      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_WQIK7OvaEfGgNYxonTvVzw" name="BASE_ELEMENT">
+    <edges xmi:type="notation:Connector" xmi:id="_aPH88e6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_Bx_50OvaEfGgNYxonTvVzw" target="_aPHV4-6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_aPH88u6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aPH89u6AEfG5u432iC8eEA" name="BASE_ELEMENT">
+        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_wytnQOQPEfGXTo79EyU_Qw"/>
+      </styles>
+      <element xsi:nil="true"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aPH88-6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aPH89O6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aPH89e6AEfG5u432iC8eEA"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_aPctFO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_ByJDwOvaEfGgNYxonTvVzw" target="_aPctEO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_aPctFe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aPctGe6AEfG5u432iC8eEA" name="BASE_ELEMENT">
+        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_5WRjwOQPEfGXTo79EyU_Qw"/>
+      </styles>
+      <element xsi:nil="true"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aPctFu6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aPctF-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aPctGO6AEfG5u432iC8eEA"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_aPr9pO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_ByRmoOvaEfGgNYxonTvVzw" target="_aPr9oO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_aPr9pe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aPr9qe6AEfG5u432iC8eEA" name="BASE_ELEMENT">
+        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#__2ehYOQPEfGXTo79EyU_Qw"/>
+      </styles>
+      <element xsi:nil="true"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aPr9pu6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aPr9p-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aPr9qO6AEfG5u432iC8eEA"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_aP71RO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_ByZicOvaEfGgNYxonTvVzw" target="_aP71QO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_aP71Re6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aP71Se6AEfG5u432iC8eEA" name="BASE_ELEMENT">
+        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_IGt5QOQQEfGXTo79EyU_Qw"/>
+      </styles>
+      <element xsi:nil="true"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aP71Ru6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aP71R-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aP71SO6AEfG5u432iC8eEA"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_aQLF1O6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_Rz_WwOvaEfGgNYxonTvVzw" target="_aQLF0O6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_aQLF1e6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aQLF2e6AEfG5u432iC8eEA" name="BASE_ELEMENT">
+        <eObjectValue xmi:type="uml:Class" href="lampara-design.uml#_e5s38OQHEfGXTo79EyU_Qw"/>
+      </styles>
+      <element xsi:nil="true"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aQLF1u6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aQLF1-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aQLF2O6AEfG5u432iC8eEA"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_aQOJJO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_UH-yoOvaEfGgNYxonTvVzw" target="_aQOJIO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_aQOJJe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aQOwMu6AEfG5u432iC8eEA" name="BASE_ELEMENT">
+        <eObjectValue xmi:type="uml:Abstraction" href="lampara-design.uml#_UH6hMOvaEfGgNYxonTvVzw"/>
+      </styles>
+      <element xsi:nil="true"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aQOJJu6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aQOwMO6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aQOwMe6AEfG5u432iC8eEA"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_aQSalO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_VAS6sOvaEfGgNYxonTvVzw" target="_aQSakO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_aQSale6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aQSame6AEfG5u432iC8eEA" name="BASE_ELEMENT">
+        <eObjectValue xmi:type="uml:Abstraction" href="lampara-design.uml#_VANbIOvaEfGgNYxonTvVzw"/>
+      </styles>
+      <element xsi:nil="true"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aQSalu6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aQSal-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aQSamO6AEfG5u432iC8eEA"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_aQVd5O6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_Vi7tsOvaEfGgNYxonTvVzw" target="_aQVd4O6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_aQVd5e6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aQVd6e6AEfG5u432iC8eEA" name="BASE_ELEMENT">
+        <eObjectValue xmi:type="uml:Abstraction" href="lampara-design.uml#_Vi3cQOvaEfGgNYxonTvVzw"/>
+      </styles>
+      <element xsi:nil="true"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aQVd5u6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aQVd5-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aQVd6O6AEfG5u432iC8eEA"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_aQYhNO6AEfG5u432iC8eEA" type="StereotypeCommentLink" source="_WP-Z4OvaEfGgNYxonTvVzw" target="_aQYhMO6AEfG5u432iC8eEA">
+      <styles xmi:type="notation:FontStyle" xmi:id="_aQYhNe6AEfG5u432iC8eEA"/>
+      <styles xmi:type="notation:EObjectValueStyle" xmi:id="_aQYhOe6AEfG5u432iC8eEA" name="BASE_ELEMENT">
         <eObjectValue xmi:type="uml:Abstraction" href="lampara-design.uml#_WP46UOvaEfGgNYxonTvVzw"/>
       </styles>
       <element xsi:nil="true"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_WQIK6evaEfGgNYxonTvVzw" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
-      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_WQIK6uvaEfGgNYxonTvVzw"/>
-      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_WQIK6-vaEfGgNYxonTvVzw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_aQYhNu6AEfG5u432iC8eEA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aQYhN-6AEfG5u432iC8eEA"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aQYhOO6AEfG5u432iC8eEA"/>
     </edges>
   </notation:Diagram>
 </xmi:XMI>

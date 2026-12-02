@@ -487,6 +487,14 @@
               </ownedAttribute>
               <ownedOperation xmi:type="uml:Operation" xmi:id="_rf_5EOXTEfGVfKuTIsW46w" name="inicializar"/>
               <ownedOperation xmi:type="uml:Operation" xmi:id="_srPkMOXTEfGVfKuTIsW46w" name="atenderISR"/>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_O83ZVD6uFH3mNd2LhP8ivn" name="consumirTick">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_P0-ynNrsIM0zhPh9oUtkxk" name="" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                </ownedParameter>
+              </ownedOperation>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_YxrMgnP7gSVYBupdn2C3oH" name="obtenerDesbordes">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_TO_vD-Xc0Nsv2G8sXT1B62" name="" type="_Y7dvYOQ9EfGccdlIfe415g" direction="return"/>
+              </ownedOperation>
             </packagedElement>
             <packagedElement xmi:type="uml:Class" xmi:id="_wcUCEOXTEfGVfKuTIsW46w" name="Driver_UART">
               <ownedAttribute xmi:type="uml:Property" xmi:id="_zMwwcOXTEfGVfKuTIsW46w" name="BAUDRATE" isReadOnly="true">
@@ -525,6 +533,27 @@
               </ownedOperation>
               <ownedOperation xmi:type="uml:Operation" xmi:id="_5s61UOXUEfGVfKuTIsW46w" name="atenderISR_RX"/>
               <ownedOperation xmi:type="uml:Operation" xmi:id="_7kXfIOXUEfGVfKuTIsW46w" name="atenderISR_TX"/>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_vd8Qzk_k9vbm_q1iXNcT90" name="txLibre">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_Q5INO9SkF2oFfSktcKxCBE" name="" type="_Y7dvYOQ9EfGccdlIfe415g" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_4Bgda0qYHbzkTIoKFr6Sml" name="enviarByte">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_lmFnuJldKehaaid8J_oclK" name="byte" type="_Y7dvYOQ9EfGccdlIfe415g"/>
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_GP5IpA2c3Tk5-cp62zoQ8Q" name="" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                </ownedParameter>
+              </ownedOperation>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_VFUjFmoOAKuT7E9IDIh5a_" name="errRxLleno">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_NL69MPG5c_KtV16kvvxyzZ" name="" type="_Y7dvYOQ9EfGccdlIfe415g" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_nVPl-4uJZ2MphqKLmo99JE" name="errOERR">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_Jt_ZwCdiBxAo9TyJo-W0_y" name="" type="_Y7dvYOQ9EfGccdlIfe415g" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_CxSji67WuMENlLC5AHNUyX" name="errFERR">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_ETnJbMH_WSwtju-WHJ65GY" name="" type="_Y7dvYOQ9EfGccdlIfe415g" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_jLp-a11xHOUwOiamiiJhB9" name="errTxLleno">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_8aZrEKYP46mOcWN2VRJIJA" name="" type="_Y7dvYOQ9EfGccdlIfe415g" direction="return"/>
+              </ownedOperation>
             </packagedElement>
             <packagedElement xmi:type="uml:Class" xmi:id="_-i668OXUEfGVfKuTIsW46w" name="Driver_ADC">
               <ownedAttribute xmi:type="uml:Property" xmi:id="_ArTjwOXVEfGVfKuTIsW46w" name="RESOLUCION_BITS" type="_Y7dvYOQ9EfGccdlIfe415g" isReadOnly="true">
@@ -566,6 +595,36 @@
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
                 </ownedParameter>
               </ownedOperation>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_55Bf9CxIYXRbEdrD5Bebi8" name="start"/>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_SHdkmM7OV31Jj-874XF8qt" name="rstart"/>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_Hm3SeJ46spzoqySrApx5Li" name="stop"/>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_1ZZDh59W9PwM0G-HVvPoLe" name="escribirByte">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_3KaUGyzidwV2K_0cLzxc69" name="dato" type="_Y7dvYOQ9EfGccdlIfe415g"/>
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_kHXXftdfdwSu84Qt3Kn7ND" name="" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                </ownedParameter>
+              </ownedOperation>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_YaWfkUwrLUdVsszLj83dPG" name="leerByte">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_T9h5s7WtYBu3iWEpt0KqX_" name="ack">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                </ownedParameter>
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_krZxD2gU3RICT7XsQzn2rx" name="dato" type="_Y7dvYOQ9EfGccdlIfe415g" direction="out"/>
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_WRu5fK7Ebtm3Vo83DQZrhs" name="" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                </ownedParameter>
+              </ownedOperation>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_Xy_kzb8MyE27kcFt1tu4h_" name="huboTimeout">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_uNUvfhqbBnSyGIoZtVORCC" name="" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                </ownedParameter>
+              </ownedOperation>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_56rFu9sQxgJZXqi-qc_mhR" name="recuperarBus"/>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_OX9D-AvoCOcbSWl46KPnPK" name="sondearDireccion">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_Eqnvk65OhJF6GRR77dFRZK" name="dir_7b" type="_Y7dvYOQ9EfGccdlIfe415g"/>
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_pCI3X9h9l6_4OUG1SCldpI" name="" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                </ownedParameter>
+              </ownedOperation>
             </packagedElement>
             <packagedElement xmi:type="uml:Class" xmi:id="_CUJUYOXWEfGVfKuTIsW46w" name="Driver_SPI_SW">
               <ownedOperation xmi:type="uml:Operation" xmi:id="_Hln1EOXWEfGVfKuTIsW46w" name="inicializar"/>
@@ -586,6 +645,9 @@
               <ownedOperation xmi:type="uml:Operation" xmi:id="_cQ5xUOXWEfGVfKuTIsW46w" name="fijarDuty">
                 <ownedParameter xmi:type="uml:Parameter" xmi:id="_eB-tYOXWEfGVfKuTIsW46w" name="procentaje" type="_Y7dvYOQ9EfGccdlIfe415g"/>
               </ownedOperation>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_TN2se7n3PWE-pEFmbALyya" name="obtenerDuty">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_9xTavzpIZWwfY0cnszaC2Y" name="" type="_Y7dvYOQ9EfGccdlIfe415g" direction="return"/>
+              </ownedOperation>
             </packagedElement>
             <packagedElement xmi:type="uml:Class" xmi:id="_g4Q-AOXWEfGVfKuTIsW46w" name="Driver_EEPROM">
               <ownedAttribute xmi:type="uml:Property" xmi:id="_uu0eIOXWEfGVfKuTIsW46w" name="TAM_BYTES" type="_3IIBoORFEfGvR5JVEPWzwg" isReadOnly="true">
@@ -598,6 +660,16 @@
               <ownedOperation xmi:type="uml:Operation" xmi:id="_4OT3YOXWEfGVfKuTIsW46w" name="escribirByte">
                 <ownedParameter xmi:type="uml:Parameter" xmi:id="_5W5QEOXWEfGVfKuTIsW46w" name="direccion" type="_Y7dvYOQ9EfGccdlIfe415g"/>
                 <ownedParameter xmi:type="uml:Parameter" xmi:id="_70wZoOXWEfGVfKuTIsW46w" name="dato" type="_Y7dvYOQ9EfGccdlIfe415g"/>
+              </ownedOperation>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_AkeJ04BaPyxBDEjLq0HiIP" name="estaLista">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_MzuFinNSozapvsXGlaM39_" name="" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                </ownedParameter>
+              </ownedOperation>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_mlZIxO81WpR-NUJWq7gr5V" name="errorEscritura">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_UrI9WOwDVa_EnipyOD-Qd3" name="" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                </ownedParameter>
               </ownedOperation>
             </packagedElement>
             <packagedElement xmi:type="uml:Association" xmi:id="_cIWx8OXZEfGVfKuTIsW46w" memberEnd="_cIYnIuXZEfGVfKuTIsW46w _cIZOMuXZEfGVfKuTIsW46w">
@@ -688,8 +760,42 @@
                   <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_RA_DsOUPEfGZ-4GjtjkOzg" name="LiteralUnlimitedNatural1" value="4"/>
                 </ownedParameter>
                 <ownedParameter xmi:type="uml:Parameter" xmi:id="_R9FfkOUPEfGZ-4GjtjkOzg" name="longitud" type="_Y7dvYOQ9EfGccdlIfe415g"/>
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_Et5wYn4kRz1oPc7dGh3MqC" name="" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:type="uml:Operation" xmi:id="_qYxyYOUPEfGZ-4GjtjkOzg" name="actualizarTimeout"/>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="__knsgQePnScnqnfLjQ_8uB" name="inicializar"/>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_3HluwJ1R7xsmja4MNd7jyx" name="enviarRuido">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_736z7fn2m_xCNYVaAEJLVY" name="nivel" type="_ajuRMOQ-EfGccdlIfe415g"/>
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_FKH649vRyT0GaI9ftreTE3" name="" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                </ownedParameter>
+              </ownedOperation>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_nZCXFAe63atguggzQLIFWY" name="enviarLuminosidad">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_TFrOVLUbRII0VpmFAhX1T6" name="lux" type="_3IIBoORFEfGvR5JVEPWzwg"/>
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_vcA2Z82uUpuLcWPLXTO-vC" name="" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                </ownedParameter>
+              </ownedOperation>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_RtxZ7rIIu-pEZlhCTdjomY" name="enviarCO2">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_7RFpcFr_KKzA9wIuMZz0E_" name="ppm" type="_3IIBoORFEfGvR5JVEPWzwg"/>
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_GZw9pvazL-h7dz5YaHXjBe" name="" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                </ownedParameter>
+              </ownedOperation>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_oDy3FcgzuRNugJS7wx50gk" name="enviarHumedad">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_5_VJEJic3dWP9DFfOwjZyC" name="humedad" type="_3IIBoORFEfGvR5JVEPWzwg"/>
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_y2mD4hia1Z-650SD-GJVJl" name="" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                </ownedParameter>
+              </ownedOperation>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_61O3MAINygSwKrCh8Ic7XI" name="enviarTemperatura">
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_GggoL5IWu-vVpdDihwx7ju" name="temp_c" type="_Y7dvYOQ9EfGccdlIfe415g"/>
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_y-lADcSuePdLyg5aOGIESA" name="" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                </ownedParameter>
+              </ownedOperation>
             </packagedElement>
             <packagedElement xmi:type="uml:Class" xmi:id="_TWb_gOUMEfGZ-4GjtjkOzg" name="Servicio_Persistencia">
               <ownedAttribute xmi:type="uml:Property" xmi:id="_Lx0lQOUREfGZ-4GjtjkOzg" name="MARCA_VALIDA" type="_Y7dvYOQ9EfGccdlIfe415g" isReadOnly="true">
@@ -710,12 +816,16 @@
               <ownedOperation xmi:type="uml:Operation" xmi:id="_xnABsOUREfGZ-4GjtjkOzg" name="cargarConfiguracion">
                 <ownedParameter xmi:type="uml:Parameter" xmi:id="_1daSkOUREfGZ-4GjtjkOzg" name="leds" type="_Um6s0OREEfGvR5JVEPWzwg" direction="out"/>
                 <ownedParameter xmi:type="uml:Parameter" xmi:id="_5gkmAOUREfGZ-4GjtjkOzg" name="ventilador" type="_Y7dvYOQ9EfGccdlIfe415g" direction="out"/>
+                <ownedParameter xmi:type="uml:Parameter" xmi:id="_Cf9rTm3xQa6vNe8hJk2LsB" name="" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:type="uml:Operation" xmi:id="_AL2LMOUSEfGZ-4GjtjkOzg" name="solicitarGuardado">
                 <ownedParameter xmi:type="uml:Parameter" xmi:id="_BqiWwOUSEfGZ-4GjtjkOzg" name="leds" type="_Um6s0OREEfGvR5JVEPWzwg"/>
                 <ownedParameter xmi:type="uml:Parameter" xmi:id="_DeiD8OUSEfGZ-4GjtjkOzg" name="ventilador" type="_Y7dvYOQ9EfGccdlIfe415g"/>
               </ownedOperation>
               <ownedOperation xmi:type="uml:Operation" xmi:id="_Hp0_sOUSEfGZ-4GjtjkOzg" name="actualizarTemporizador"/>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_6GkuBHR-D_RmtXn259EwdD" name="procesarGuardado"/>
             </packagedElement>
             <packagedElement xmi:type="uml:Association" xmi:id="_ZrzmIOUMEfGZ-4GjtjkOzg" memberEnd="_Zr1bUeUMEfGZ-4GjtjkOzg _Zr1bVOUMEfGZ-4GjtjkOzg">
               <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Zr00QOUMEfGZ-4GjtjkOzg" source="org.eclipse.papyrus">
@@ -776,24 +886,61 @@
                 <ownedOperation xmi:type="uml:Operation" xmi:id="_wI6BIOUTEfGZ-4GjtjkOzg" name="obtenerYResetearMaximo">
                   <ownedParameter xmi:type="uml:Parameter" xmi:id="_y2mWcOUTEfGZ-4GjtjkOzg" name="" type="_ajuRMOQ-EfGccdlIfe415g" direction="return"/>
                 </ownedOperation>
+                <ownedOperation xmi:type="uml:Operation" xmi:id="_Y6tfZoGSl4PhmH3EEMWnBm" name="inicializar"/>
+                <ownedOperation xmi:type="uml:Operation" xmi:id="_LizuJEUHVIaCPKGTXjkxOO" name="clasificar">
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_-WzZF2lgS9-breorvDZi6K" name="adc" type="_3IIBoORFEfGvR5JVEPWzwg"/>
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_k5zM9MaDYvteeDfz3KHHKQ" name="" type="_ajuRMOQ-EfGccdlIfe415g" direction="return"/>
+                </ownedOperation>
               </packagedElement>
               <packagedElement xmi:type="uml:Class" xmi:id="_3O7BkOUTEfGZ-4GjtjkOzg" name="Servicio_Temperatura">
                 <ownedAttribute xmi:type="uml:Property" xmi:id="_6TMD0OUTEfGZ-4GjtjkOzg" name="temperatura_c" visibility="private" type="_Y7dvYOQ9EfGccdlIfe415g"/>
                 <ownedOperation xmi:type="uml:Operation" xmi:id="_9GfR4OUTEfGZ-4GjtjkOzg" name="leerTemperatura">
                   <ownedParameter xmi:type="uml:Parameter" xmi:id="_A3ooQOUUEfGZ-4GjtjkOzg" name="" type="_Y7dvYOQ9EfGccdlIfe415g" direction="return"/>
                 </ownedOperation>
+                <ownedOperation xmi:type="uml:Operation" xmi:id="_wwekneR8LdA87LGokpVS07" name="convertir">
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_8aI5sLKeQTZxoIhhVXLm0v" name="adc" type="_3IIBoORFEfGvR5JVEPWzwg"/>
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_nES6XMw-yT_9OmZ737CHPl" name="" type="_Y7dvYOQ9EfGccdlIfe415g" direction="return"/>
+                </ownedOperation>
+                <ownedOperation xmi:type="uml:Operation" xmi:id="_zvGfSbpubamIBxjae0Chw8" name="obtenerUltima">
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_gI8G1yZcqQ6qFH66MRzi8s" name="" type="_Y7dvYOQ9EfGccdlIfe415g" direction="return"/>
+                </ownedOperation>
               </packagedElement>
               <packagedElement xmi:type="uml:Class" xmi:id="_F8nlEOUUEfGZ-4GjtjkOzg" name="Servicio_Humedad">
                 <ownedAttribute xmi:type="uml:Property" xmi:id="_JSbqUOUUEfGZ-4GjtjkOzg" name="humedad_rel" visibility="private" type="_3IIBoORFEfGvR5JVEPWzwg"/>
                 <ownedOperation xmi:type="uml:Operation" xmi:id="_PWVtgOUUEfGZ-4GjtjkOzg" name="leerHumedad">
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_tC7hQ2mKdW0rLq9VxYbZpA" name="temp_c" type="_Y7dvYOQ9EfGccdlIfe415g"/>
                   <ownedParameter xmi:type="uml:Parameter" xmi:id="_Qnd-MOUUEfGZ-4GjtjkOzg" name="" type="_3IIBoORFEfGvR5JVEPWzwg" direction="return"/>
+                </ownedOperation>
+                <ownedOperation xmi:type="uml:Operation" xmi:id="_Q2ypI_7FBxOj2IUhXol645" name="convertir">
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_jNYknC5lKXVOq6KHfCKLV-" name="adc" type="_3IIBoORFEfGvR5JVEPWzwg"/>
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_s1RKDrM1aq8OPnVYuGWkwh" name="temp_c" type="_Y7dvYOQ9EfGccdlIfe415g"/>
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_UvZubQyU7Wf1OTR4JV2IjD" name="" type="_3IIBoORFEfGvR5JVEPWzwg" direction="return"/>
+                </ownedOperation>
+                <ownedOperation xmi:type="uml:Operation" xmi:id="_xwE72byBZnaxmfRlrUoCIe" name="formatearProtocolo">
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_bHIXO1Tl-DUF_hFANDXIfl" name="decimas" type="_3IIBoORFEfGvR5JVEPWzwg"/>
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_R16_FVeDF03857v2f5q7Xg" name="" type="_3IIBoORFEfGvR5JVEPWzwg" direction="return"/>
                 </ownedOperation>
               </packagedElement>
               <packagedElement xmi:type="uml:Class" xmi:id="_UOzRQOUUEfGZ-4GjtjkOzg" name="Servicio_Luminosidad">
                 <ownedAttribute xmi:type="uml:Property" xmi:id="_Xf7DwOUUEfGZ-4GjtjkOzg" name="iluminancia_lx" visibility="private" type="_3IIBoORFEfGvR5JVEPWzwg"/>
                 <ownedOperation xmi:type="uml:Operation" xmi:id="_aXIhcOUUEfGZ-4GjtjkOzg" name="inicializar"/>
                 <ownedOperation xmi:type="uml:Operation" xmi:id="_cE0yUOUUEfGZ-4GjtjkOzg" name="leerLuminosidad">
-                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_dIi5IOUUEfGZ-4GjtjkOzg" name="" type="_3IIBoORFEfGvR5JVEPWzwg" direction="return"/>
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_Lx4kPq2nWb7sVd0cRf1gHa" name="lux" type="_3IIBoORFEfGvR5JVEPWzwg" direction="out"/>
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_dIi5IOUUEfGZ-4GjtjkOzg" name="" direction="return">
+                    <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                  </ownedParameter>
+                </ownedOperation>
+                <ownedOperation xmi:type="uml:Operation" xmi:id="_QupkoFNMKtO_aqMraoJOfB" name="convertir">
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_QEbRQZH7zZFpsK5588wwhF" name="cuentas" type="_3IIBoORFEfGvR5JVEPWzwg"/>
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_3ZTHa1rMgx5UsXOYNtTj6o" name="" type="_3IIBoORFEfGvR5JVEPWzwg" direction="return"/>
+                </ownedOperation>
+                <ownedOperation xmi:type="uml:Operation" xmi:id="_Eh4SIQMlQOUHKREo9D5a9R" name="obtenerUltima">
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_uoGMHhM_VXvyR1S1uv_DZb" name="" type="_3IIBoORFEfGvR5JVEPWzwg" direction="return"/>
+                </ownedOperation>
+                <ownedOperation xmi:type="uml:Operation" xmi:id="_Tz_rqSHtlYpkb2B8OXo_wv" name="estaDisponible">
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_O9Ndrg-Jo6i2B_nAuTaufI" name="" direction="return">
+                    <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+                  </ownedParameter>
                 </ownedOperation>
               </packagedElement>
               <packagedElement xmi:type="uml:Class" xmi:id="_gCGgMOUUEfGZ-4GjtjkOzg" name="Servicio_CO2">
@@ -801,12 +948,18 @@
                 <ownedAttribute xmi:type="uml:Property" xmi:id="_l-wE0OUUEfGZ-4GjtjkOzg" name="estado_sensor" visibility="private" type="_Y7dvYOQ9EfGccdlIfe415g"/>
                 <ownedOperation xmi:type="uml:Operation" xmi:id="_q2z_8OUUEfGZ-4GjtjkOzg" name="inicializar"/>
                 <ownedOperation xmi:type="uml:Operation" xmi:id="_s3CLQOUUEfGZ-4GjtjkOzg" name="leerCO2">
-                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_uEZWQOUUEfGZ-4GjtjkOzg" name="" type="_3IIBoORFEfGvR5JVEPWzwg" direction="return"/>
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_uEZWQOUUEfGZ-4GjtjkOzg" name="" type="_3YLt3kEG2x1do471ScPu17" direction="return"/>
                 </ownedOperation>
                 <ownedOperation xmi:type="uml:Operation" xmi:id="_cE2QIOXHEfGVfKuTIsW46w" name="estaListo">
                   <ownedParameter xmi:type="uml:Parameter" xmi:id="_dQ2JMOXHEfGVfKuTIsW46w" name="" direction="return">
                     <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
                   </ownedParameter>
+                </ownedOperation>
+                <ownedOperation xmi:type="uml:Operation" xmi:id="_8b1X42X0hLvdZCCUC3lsIP" name="obtenerPPM">
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_A2OQ4JHWZi9gkHRnDm1hd0" name="" type="_3IIBoORFEfGvR5JVEPWzwg" direction="return"/>
+                </ownedOperation>
+                <ownedOperation xmi:type="uml:Operation" xmi:id="_C7HKc_edqNZ4TSOpDr4bqZ" name="obtenerEstado">
+                  <ownedParameter xmi:type="uml:Parameter" xmi:id="_bgIaiQdniHqxPDcbx5Bu4Z" name="" type="_3YLt3kEG2x1do471ScPu17" direction="return"/>
                 </ownedOperation>
               </packagedElement>
               <packagedElement xmi:type="uml:Association" xmi:id="_IAiIIOUVEfGZ-4GjtjkOzg" memberEnd="_IAjWQuUVEfGZ-4GjtjkOzg _IAj9UOUVEfGZ-4GjtjkOzg">
@@ -906,6 +1059,7 @@
               <ownedOperation xmi:type="uml:Operation" xmi:id="_QMCAYOUJEfGZ-4GjtjkOzg" name="notificarTickInterrupt" visibility="public"/>
               <ownedOperation xmi:type="uml:Operation" xmi:id="_3gBkMOUJEfGZ-4GjtjkOzg" name="ejecutarTick" visibility="public"/>
               <ownedOperation xmi:type="uml:Operation" xmi:id="_4_yGwOUJEfGZ-4GjtjkOzg" name="programarGuardadoEEPROM" visibility="public"/>
+              <ownedOperation xmi:type="uml:Operation" xmi:id="_Wa1ZKunZZmHgSm3U7kRK8h" name="inicializar"/>
             </packagedElement>
             <packagedElement xmi:type="uml:Class" xmi:id="_opTH4OUGEfGZ-4GjtjkOzg" name="Gestor_Arranque">
               <ownedOperation xmi:type="uml:Operation" xmi:id="_iBtzEOUKEfGZ-4GjtjkOzg" name="iniciarSistema"/>
@@ -1607,6 +1761,49 @@ inicializarSensoresYActuadores()</body>
           <ownedAttribute xmi:type="uml:Property" xmi:id="__sUFsOREEfGvR5JVEPWzwg" name="crc" type="_3IIBoORFEfGvR5JVEPWzwg">
             <defaultValue xmi:type="uml:LiteralString" xmi:id="_M_JYQORGEfGvR5JVEPWzwg" name="" value="0x0000"/>
           </ownedAttribute>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Enumeration" xmi:id="_3YLt3kEG2x1do471ScPu17" name="EstadoCO2_t">
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_bJtIJlKtlBL07tUqjYb5tQ" name="CO2_SIN_LEER">
+            <specification xmi:type="uml:LiteralString" xmi:id="_Fu2VJtBRGfy8gSsJvxO7CU" name="" value="0"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_aZ92Y_u4wcX5Ft967exyQ0" name="CO2_DISPONIBLE">
+            <specification xmi:type="uml:LiteralString" xmi:id="_Fr7lbt-G8wza6YmsqBnUz-" name="" value="1"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_eZaejU1YO4lXAM1cjcTygU" name="CO2_CALENTANDO">
+            <specification xmi:type="uml:LiteralString" xmi:id="_uTsrIjq3a3pUTPWVA4niUC" name="" value="2"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_zy13BbGSeENNOHsj4qQU8C" name="CO2_OCUPADO">
+            <specification xmi:type="uml:LiteralString" xmi:id="_T02NPiuy2_WlCPtJDNFnUW" name="" value="3"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_sMS8DY6rtha_pCPock8IHh" name="CO2_ERROR">
+            <specification xmi:type="uml:LiteralString" xmi:id="_zTyA2U9wTPN1pVwIO5HkoG" name="" value="4"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_-mUxdUnLKkp6NO2jiKZvnh" name="CO2_NO_RESPONDE">
+            <specification xmi:type="uml:LiteralString" xmi:id="_Zf1Hz4pbAmVUB4pi1EqKsi" name="" value="5"/>
+          </ownedLiteral>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Enumeration" xmi:id="_2hF1sgNJE61Zgniuk0FrXp" name="EstadoFSMProtocolo_t">
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_4CNB9Je0GxPTQFUO0fndj3" name="FSM_ESPERA_CABECERA">
+            <specification xmi:type="uml:LiteralString" xmi:id="_QDJV6qhD6fusxy2Jcn3tfu" name="" value="0"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_kNycg0I-wagzPhgHShUoUQ" name="FSM_ESPERA_LONGITUD">
+            <specification xmi:type="uml:LiteralString" xmi:id="_CmvHp8Mw72mjwzEgno2PH6" name="" value="1"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_FSd3FU6nTIvckZbHCW-UHh" name="FSM_ESPERA_COMANDO">
+            <specification xmi:type="uml:LiteralString" xmi:id="_Gf68Zvf2e8rum8wxCMO6Zk" name="" value="2"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_6KISIjtY9Aqrz3nGU9qGhU" name="FSM_RECIBIENDO_DATOS">
+            <specification xmi:type="uml:LiteralString" xmi:id="_IRamoCJxbFJd_H6lys6wY1" name="" value="3"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="__Sjt6sb22AWol-qwzgoqDe" name="FSM_ESPERA_CRC_1">
+            <specification xmi:type="uml:LiteralString" xmi:id="_zG_I9WsQ5n77RcByJgFDGh" name="" value="4"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_lWs2cPNCtML4aHl0UcgHdp" name="FSM_ESPERA_CRC_2">
+            <specification xmi:type="uml:LiteralString" xmi:id="_pi0w2HEPF7Hn5gcDg-qjpB" name="" value="5"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_I9lkV-N4ZrdDYNz7kSR57_" name="FSM_TRAMA_VALIDA">
+            <specification xmi:type="uml:LiteralString" xmi:id="_FjDXyLJsiG3R_oB3M_IeLn" name="" value="6"/>
+          </ownedLiteral>
         </packagedElement>
       </packagedElement>
     </packagedElement>
