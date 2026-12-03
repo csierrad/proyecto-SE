@@ -36,7 +36,7 @@ void gestor_arranque_iniciarSistema(void)
 
     /*
      * Paso 1: Seleccion de reloj principal.
-     * FOSC = HS fija el cristal externo de 20 MHz; SCS = 0 selecciona el reloj
+     * FOSC = HS fija el cristal externo de 7.3728 MHz; SCS = 0 selecciona el reloj
      * primario definido por FOSC. No se escribe OSTS (bit de solo lectura).
      */
     OSCCONbits.SCS = 0;

@@ -32,10 +32,11 @@ void drv_adc_inicializar(void)
     ADCON1bits.VCFG1 = 0;
     ADCON1bits.VCFG0 = 0;
 
-    /* ADCON0: reloj Fosc/32 -> TAD = 32 / 20 MHz = 1.6 us (valido >= 1.6 us),
-     * canal inicial AN0, modulo encendido */
-    ADCON0bits.ADCS1 = 1;
-    ADCON0bits.ADCS0 = 0;
+    /* ADCON0: reloj Fosc/16 -> TAD = 16 / 7.3728 MHz = 2.17 us (valido >= 1.6 us;
+     * Fosc/8 daria 1.09 us, fuera de especificacion), canal inicial AN0,
+     * modulo encendido */
+    ADCON0bits.ADCS1 = 0;
+    ADCON0bits.ADCS0 = 1;
     ADCON0bits.CHS3  = 0;
     ADCON0bits.CHS2  = 0;
     ADCON0bits.CHS1  = 0;
@@ -51,7 +52,7 @@ uint16_t drv_adc_leerCanal(uint8_t canal)
     /* Tiempo de adquisicion para carga del condensador S/H (datasheet §9.3) */
     __delay_us(ADC_TACQ_US);
 
-    /* Iniciar conversion y esperar por sondeo (11 TAD = 17.6 us a 20 MHz) */
+    /* Iniciar conversion y esperar por sondeo (11 TAD = 23.9 us a 7.3728 MHz) */
     ADCON0bits.GO_nDONE = 1;
     while (ADCON0bits.GO_nDONE)
     {

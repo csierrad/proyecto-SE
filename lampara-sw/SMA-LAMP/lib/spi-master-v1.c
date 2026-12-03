@@ -8,7 +8,7 @@
 #include "spi-master-v1.h"
 #include <xc.h>
 
-#define _XTAL_FREQ 20000000UL /* Frecuencia de oscilador para macros de retardo */
+#define _XTAL_FREQ 7372800UL /* Frecuencia de oscilador para macros de retardo */
 
 char spi_write_read(char one_byte)
 {

@@ -130,7 +130,7 @@ void prueba_ejecutar(void)
 {
 #if defined(TEST_BLINK)
     /*
-     * PB-04: Signo de vida y verificacion del reloj HS de 20 MHz.
+     * PB-04: Signo de vida y verificacion del reloj HS de 7.3728 MHz.
      * Conmuta RB0 cada 500 ms (onda cuadrada de 1 Hz).
      * drv_adc_inicializar() fija ANSELH=0x00 para dejar RB0 como pin digital.
      */

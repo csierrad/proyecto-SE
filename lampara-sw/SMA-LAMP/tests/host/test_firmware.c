@@ -280,7 +280,7 @@ static void prueba_comandos_y_persistencia(void)
     }
     enviar(vent, sizeof vent);
     CHECK(drv_pwm_obtenerDuty() == 60, "ventilador no al 60 %%");
-    CHECK(CCPR1L == (60 * 8) >> 2 && CCP1CONbits.DC1B == ((60 * 8) & 3), "registros PWM incorrectos");
+    CHECK(CCPR1L == (60 * 296 / 100) >> 2 && CCP1CONbits.DC1B == ((60 * 296 / 100) & 3), "registros PWM incorrectos");
     ticks(150);
     CHECK(sim_eeprom[6] != 60, "se escribio la EEPROM antes de vencer el debounce de 2 s");
     ticks(150);

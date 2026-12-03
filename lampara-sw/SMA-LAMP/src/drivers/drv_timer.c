@@ -1,6 +1,6 @@
 /**
  * @file drv_timer.c
- * @brief Implementacion del driver Timer1 a 10 ms sobre PIC16F886 (20 MHz).
+ * @brief Implementacion del driver Timer1 a 10 ms sobre PIC16F886 (7.3728 MHz).
  * @layer Drivers / HAL (Capa 1)
  * @reqs MO-20, MO-30, G-03
  */
@@ -9,13 +9,13 @@
 #include "drivers/drv_timer.h"
 
 /*
- * Calculo de recarga de Timer1 a 20 MHz:
- *   Fcy = Fosc / 4 = 20 MHz / 4 = 5 MHz -> Tcy = 0.2 us
- *   Con preescaler 1:1, 10 ms = 10000 us / 0.2 us = 50000 cuentas
- *   Valor inicial = 65536 - 50000 = 15536 = 0x3CB0
+ * Calculo de recarga de Timer1 a 7.3728 MHz:
+ *   Fcy = Fosc / 4 = 7.3728 MHz / 4 = 1.8432 MHz -> Tcy = 0.5425 us
+ *   Con preescaler 1:1, 10 ms = 0.010 s * 1843200 Hz = 18432 cuentas (exacto)
+ *   Valor inicial = 65536 - 18432 = 47104 = 0xB800
  */
-#define DRV_TIMER_RECARGA_H  0x3CU
-#define DRV_TIMER_RECARGA_L  0xB0U
+#define DRV_TIMER_RECARGA_H  0xB8U
+#define DRV_TIMER_RECARGA_L  0x00U
 
 /** Numero de ticks de 10 ms pendientes de procesar en main() (saturado a 255). */
 static volatile uint8_t ticks_pendientes = 0U;

@@ -22,7 +22,7 @@ void drv_adc_inicializar(void);
  * @brief Realiza una conversion A/D de 10 bits en el canal indicado.
  * @param canal Numero de canal analogico (0 = AN0 ruido, 1 = AN1 humedad, 2 = AN2 temperatura).
  * @return Resultado de 10 bits justificado a la derecha (0..1023).
- * @note Espera acotada en hardware (~20 us adquisicion + 11 TAD = 17.6 us conversion).
+ * @note Espera acotada en hardware (~20 us adquisicion + 11 TAD = 23.9 us conversion).
  */
 uint16_t drv_adc_leerCanal(uint8_t canal);
 

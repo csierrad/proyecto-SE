@@ -13,10 +13,10 @@
 #define CONFIG_SISTEMA_H
 
 /* -------------------------------------------------------------------------- */
-/* Reloj del sistema (cristal externo HS de 20 MHz, Fcy = Fosc / 4 = 5 MHz)   */
+/* Reloj del sistema (cristal HS de 7.3728 MHz, Fcy = Fosc/4 = 1.8432 MHz)   */
 /* -------------------------------------------------------------------------- */
 #ifndef _XTAL_FREQ
-#define _XTAL_FREQ                  20000000UL
+#define _XTAL_FREQ                  7372800UL
 #endif
 
 /* -------------------------------------------------------------------------- */
@@ -29,12 +29,13 @@
 /*
  * Buffer RX: a 9600 bps llega ~1 byte/ms y la operacion mas larga del bucle
  * principal (refresco de la tira SK9822) dura pocos ms, por lo que 16 B bastan.
- * A 115200 bps llegan ~11.5 bytes/ms: se duplica a 32 B para absorber una
+ * A 115200 bps llegan ~11.5 bytes/ms y, con Fcy = 1.8432 MHz, el refresco de
+ * la tira tarda ~2.7 veces mas que a 20 MHz: se usan 64 B para absorber una
  * rafaga de varias tramas mientras se refresca la tira.
  */
 #ifndef UART_RX_BUF_TAM
 #if (UART_BAUDRATE == 115200)
-#define UART_RX_BUF_TAM             32U
+#define UART_RX_BUF_TAM             64U
 #else
 #define UART_RX_BUF_TAM             16U
 #endif
@@ -127,7 +128,7 @@
 /* Actuador Ventilador PWM (ECCP1 en RC2/P1A, Timer2 a 25 kHz)                */
 /* -------------------------------------------------------------------------- */
 #ifndef VENTILADOR_PR2
-#define VENTILADOR_PR2              199U
+#define VENTILADOR_PR2              73U     /* 24.91 kHz a 7.3728 MHz        */
 #endif
 
 #ifndef VENTILADOR_MAX_PCT
@@ -138,7 +139,7 @@
 /* Bus I2C MSSP (RC3=SCL, RC4=SDA, 100 kHz estandar)                          */
 /* -------------------------------------------------------------------------- */
 #ifndef I2C_SSPADD_100KHZ
-#define I2C_SSPADD_100KHZ           49U
+#define I2C_SSPADD_100KHZ           18U     /* 97.0 kHz (17 daria 102.4 kHz) */
 #endif
 
 #ifndef I2C_TIMEOUT_HABILITADO

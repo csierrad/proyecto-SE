@@ -31,7 +31,7 @@ void drv_i2c_inicializar(void)
      */
     drv_i2c_recuperarBus();
 
-    /* Fscl = Fosc / (4 * (SSPADD + 1)) = 20 MHz / (4 * 50) = 100 kHz */
+    /* Fscl = Fosc / (4 * (SSPADD + 1)) = 7.3728 MHz / (4 * 19) = 97.0 kHz (<= 100 kHz) */
     SSPADD = I2C_SSPADD_100KHZ;
 
     /* SMP=1 (slew rate desactivado para 100 kHz), CKE=0 (niveles I2C estandar) */

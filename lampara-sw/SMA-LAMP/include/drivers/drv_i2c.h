@@ -14,7 +14,7 @@
  * @brief Inicializa el periferico MSSP en modo I2C maestro a 100 kHz (RC3=SCL, RC4=SDA).
  * @return Ninguno.
  * @note Configura TRISC3=1, TRISC4=1, libera el bus (drv_i2c_recuperarBus) por si
- *       un esclavo quedo reteniendo SDA tras un reset, y fija SSPADD=49 (20 MHz),
+ *       un esclavo quedo reteniendo SDA tras un reset, y fija SSPADD=18 (7.3728 MHz),
  *       SMP=1, CKE=0, SSPCON=0x28. Limpia el indicador de timeout.
  */
 void drv_i2c_inicializar(void);

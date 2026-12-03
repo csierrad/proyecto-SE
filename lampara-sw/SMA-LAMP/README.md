@@ -1,6 +1,6 @@
 # SMA-LAMP — Firmware de la Lámpara (PIC16F886)
 
-Firmware en C (`-std=c99`, Microchip XC8 v3.10 / MPLAB X IDE v6.35) para el microcontrolador **PIC16F886** (cristal HS de **20 MHz**, `Fcy = 5 MHz`). Gestiona la monitorización ambiental (ruido, temperatura, humedad, luminosidad y CO₂ equivalente), el control de actuadores (ventilador PWM a 25 kHz y tira LED SK9822 por SPI software), la persistencia no bloqueante en EEPROM interna y la comunicación UART con `SMA-COMP`.
+Firmware en C (`-std=c99`, Microchip XC8 v3.10 / MPLAB X IDE v6.35) para el microcontrolador **PIC16F886** (cristal HS de **7,3728 MHz**, `Fcy = 1,8432 MHz`). Gestiona la monitorización ambiental (ruido, temperatura, humedad, luminosidad y CO₂ equivalente), el control de actuadores (ventilador PWM a 25 kHz y tira LED SK9822 por SPI software), la persistencia no bloqueante en EEPROM interna y la comunicación UART con `SMA-COMP`.
 
 ## Arquitectura en 3 capas
 
@@ -39,13 +39,13 @@ SMA-LAMP/
 | 3 | `RA1/AN1` | `/AN1` | `drv_adc` / `srv_humedad` | Sensor HIH-4000 (`ANSEL<1>=1`) |
 | 4 | `RA2/AN2` | `/AN2` | `drv_adc` / `srv_temperatura` | Sensor LM35 (`ANSEL<2>=1`) |
 | 7 | `RA5` | *(Libre)* | `drv_spi_sw` (`SDI`) | Sin conectar: salida digital a `0` (`ANSEL<4>=0`, `TRISA5=0`) |
-| 9, 10 | `RA7/RA6` | `OSC1/OSC2` | Reloj HS `20 MHz` | `FOSC=HS`, `OSCCONbits.SCS=0` |
+| 9, 10 | `RA7/RA6` | `OSC1/OSC2` | Reloj HS `7,3728 MHz` | `FOSC=HS`, `OSCCONbits.SCS=0` |
 | 11 | `RC0` | `/SCK` | `drv_spi_sw` / `srv_leds` | Reloj SPI SK9822 (`T1OSCEN=0`, `TRISC0=0`) |
 | 12 | `RC1` | `/SDO` | `drv_spi_sw` / `srv_leds` | Datos SPI SK9822 (`TRISC1=0`) |
-| 13 | `RC2/CCP1` | `/CCP1` | `drv_pwm` / `srv_ventilador` | PWM `25 kHz` (`PR2=199`, Timer2 1:1) |
-| 14 | `RC3/SCL` | `/SCL` | `drv_i2c` (MSSP `100 kHz`) | VEML7700 (`0x10`) e iAQ-Core (`0x5A`, solo lectura `0xB5`) |
-| 15 | `RC4/SDA` | `/SDA` | `drv_i2c` (MSSP `100 kHz`) | `SSPADD=49`, `SMP=1`, timeout acotado |
-| 17 | `RC6/TX` | `/TX` | `drv_uart` (EUSART) | `9600 8N1` (`BRGH=1, SPBRG=129`) |
+| 13 | `RC2/CCP1` | `/CCP1` | `drv_pwm` / `srv_ventilador` | PWM `24,9 kHz` (`PR2=73`, Timer2 1:1) |
+| 14 | `RC3/SCL` | `/SCL` | `drv_i2c` (MSSP `97 kHz`) | VEML7700 (`0x10`) e iAQ-Core (`0x5A`, solo lectura `0xB5`) |
+| 15 | `RC4/SDA` | `/SDA` | `drv_i2c` (MSSP `97 kHz`) | `SSPADD=18`, `SMP=1`, timeout acotado |
+| 17 | `RC6/TX` | `/TX` | `drv_uart` (EUSART) | `9600 8N1` (`BRGH=1, SPBRG=47`, error 0 %) |
 | 18 | `RC7/RX` | `/RX` | `drv_uart` (EUSART) | Interrupción RX + detección `FERR`/`OERR` |
 | 21 | `RB0` | *(Libre)* | Pin debug / WCET | Digital (`ANSELH=0x00`), usado en `TEST_BLINK`, `TEST_TIMER` y WCET |
 | 5, 6, 16, 22–26 | `RA3`, `RA4`, `RC5`, `RB1..RB5` | *(Libres)* | `gestor_arranque` | Salidas digitales a `0` (evita entradas flotantes) |
@@ -81,7 +81,7 @@ El proyecto (`nbproject/project.xml` y `nbproject/configurations.xml`) define **
   $(find src lib -name '*.c' | sort)
 ```
 
-Añadir `-DTEST_BLINK` (o cualquiera de las 9 macros `TEST_*`) para compilar una configuración de prueba aislada. Los estímulos de `tests/estimulos/` se cargan en el módulo UART1 IO del Simulador MPLAB X (`5 MHz` `Fcy`).
+Añadir `-DTEST_BLINK` (o cualquiera de las 9 macros `TEST_*`) para compilar una configuración de prueba aislada. Los estímulos de `tests/estimulos/` se cargan en el módulo UART1 IO del Simulador MPLAB X (`1,8432 MHz` `Fcy`).
 
 ## Parámetros a ajustar en laboratorio (`include/config/config_sistema.h`)
 

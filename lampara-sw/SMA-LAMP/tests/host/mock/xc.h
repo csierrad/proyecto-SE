@@ -20,7 +20,7 @@
 #define __bit               unsigned char
 #define __delay_us(x)       ((void)0)
 #define __delay_ms(x)       ((void)0)
-#define _XTAL_FREQ_SIM      20000000UL
+#define _XTAL_FREQ_SIM      7372800UL
 
 /** Estructura generica de bits: contiene todos los nombres usados por el firmware. */
 typedef struct

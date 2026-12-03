@@ -46,22 +46,22 @@ void drv_uart_inicializar(void)
     RCSTAbits.RX9  = 0;
 
     /*
-     * Calculo de generador de baudios a Fosc = 20 MHz:
+     * Calculo de generador de baudios a Fosc = 7.3728 MHz (cristal de baudios):
      * - 9600 bps:   BRGH=1, BRG16=0 -> Baud = Fosc / (16 * (SPBRG + 1))
-     *               SPBRG = 129 -> 20000000 / (16 * 130) = 9615.38 bps (+0.16%)
+     *               SPBRG = 47 -> 7372800 / (16 * 48) = 9600 bps (0.00%)
      * - 115200 bps: BRGH=1, BRG16=1 -> Baud = Fosc / (4 * (SPBRG + 1))
-     *               SPBRG = 42  -> 20000000 / (4 * 43)   = 116279 bps (+0.94%)
+     *               SPBRG = 15 -> 7372800 / (4 * 16)  = 115200 bps (0.00%)
      */
 #if (UART_BAUDRATE == 9600)
     TXSTAbits.BRGH    = 1;
     BAUDCTLbits.BRG16 = 0;
     SPBRGH            = 0U;
-    SPBRG             = 129U;
+    SPBRG             = 47U;
 #elif (UART_BAUDRATE == 115200)
     TXSTAbits.BRGH    = 1;
     BAUDCTLbits.BRG16 = 1;
     SPBRGH            = 0U;
-    SPBRG             = 42U;
+    SPBRG             = 15U;
 #endif
 
     /* Habilita puerto serie, transmisor, receptor continuo e interrupcion RX */

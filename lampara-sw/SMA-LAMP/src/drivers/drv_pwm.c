@@ -9,6 +9,9 @@
 #include "config/config_sistema.h"
 #include "drivers/drv_pwm.h"
 
+/** Cuentas de un periodo PWM completo con resolucion de 10 bits: 4 * (PR2 + 1). */
+#define DRV_PWM_CUENTAS_PERIODO  (4U * ((uint16_t)VENTILADOR_PR2 + 1U))
+
 /** Ultimo ciclo de trabajo fijado en porcentaje (0..VENTILADOR_MAX_PCT). */
 static uint8_t duty_actual_pct = 0U;
 
@@ -18,7 +21,7 @@ void drv_pwm_inicializar(void)
      * 1. Deshabilitar driver de salida RC2/P1A (pin 13 en PCB) */
     TRISCbits.TRISC2 = 1;
 
-    /* 2. Periodo PWM = (PR2 + 1) * 4 * Tosc * preescaler = 200 * 4 * 50 ns * 1 = 40 us (25 kHz) */
+    /* 2. Periodo PWM = (PR2 + 1) * 4 * Tosc * preescaler = 74 * 4 * 135.6 ns * 1 = 40.14 us (24.91 kHz) */
     PR2 = VENTILADOR_PR2;
 
     /* 3. ECCP1 en modo PWM salida simple activa alta en P1A (CCP1M=1100, P1M=00) */
@@ -51,11 +54,12 @@ void drv_pwm_fijarDuty(uint8_t porcentaje)
     }
 
     /*
-     * Resolucion de 10 bits para PR2 = 199:
-     *   Periodo completo = 4 * (PR2 + 1) = 800 cuentas
-     *   duty = porcentaje * 800 / 100 = porcentaje * 8 (rango exacto 0..800)
+     * Resolucion para PR2 = 73 (~8.2 bits):
+     *   Periodo completo = 4 * (PR2 + 1) = 296 cuentas
+     *   duty = porcentaje * 296 / 100 (rango 0..296; maximo intermedio 29600
+     *   cabe en uint16_t)
      */
-    duty = (uint16_t)porcentaje * 8U;
+    duty = (uint16_t)(((uint16_t)porcentaje * DRV_PWM_CUENTAS_PERIODO) / 100U);
 
     CCPR1L           = (uint8_t)(duty >> 2);
     CCP1CONbits.DC1B = (uint8_t)(duty & 0x03U);

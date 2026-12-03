@@ -16,7 +16,7 @@
 /**
  * @brief Ejecuta la secuencia determinista de arranque del sistema (INIT -> RUNNING).
  * @return Ninguno.
- * @note Configura reloj HS (20 MHz), inicializa drivers base y protocolo, carga
+ * @note Configura reloj HS (7.3728 MHz), inicializa drivers base y protocolo, carga
  *       la configuracion persistida en EEPROM (programando guardado inicial si es
  *       primer encendido), aplica actuadores ANTES de inicializar I2C, configura
  *       sensores y planificador, y habilita PEIE y GIE al final.
