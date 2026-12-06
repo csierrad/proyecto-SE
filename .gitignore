@@ -1,2 +1,50 @@
+# Workspace Eclipse/Papyrus y respaldo/bloqueo KiCad
 .metadata
 lampara-hw/.history/
+*.lck
+
+# Directorios generados por MPLAB X (SMA-LAMP)
+/lampara-sw/SMA-LAMP/build/
+/lampara-sw/SMA-LAMP/dist/
+/lampara-sw/SMA-LAMP/debug/
+/lampara-sw/SMA-LAMP/tests/host/build/
+
+# Configuracion local y privada de MPLAB X (SMA-LAMP)
+/lampara-sw/SMA-LAMP/nbproject/private/
+/lampara-sw/SMA-LAMP/nbproject/Makefile-local-*.mk
+/lampara-sw/SMA-LAMP/nbproject/Makefile-genesis.properties
+
+# Makefiles que MPLAB X regenera a partir de configurations.xml
+# (se recrean al abrir o compilar el proyecto en el IDE)
+/lampara-sw/SMA-LAMP/nbproject/Makefile-*.mk
+
+# Registros temporales del IDE (MPLAB X)
+/lampara-sw/SMA-LAMP/defmplabxtrace.log
+/lampara-sw/SMA-LAMP/defmplabxtrace.log.inx
+/lampara-sw/SMA-LAMP/**/*.log
+
+# KiCad: preferencias locales, copias de seguridad y ficheros temporales
+*.kicad_prl
+_restore_backup_*/
+*-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+fp-info-cache
+temp-freerouting.dsn
+*.ses
+
+# Python (scripts de prueba en PC)
+__pycache__/
+*.pyc
+
+# Configuracion local del editor
+.vscode/
+
+# Archivos temporales de Windows
+Thumbs.db
+Desktop.ini
+
+# Archivos temporales de macOS y Linux
+.DS_Store
+*~
+
