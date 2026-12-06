@@ -1222,8 +1222,8 @@ inicializarSensoresYActuadores()</body>
               <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_yWCzUOjSEfGV3_tLAFoX9g" name="Message34ReceiveEvent" covered="_Qk6_AOjOEfGV3_tLAFoX9g" message="_yV_I8OjSEfGV3_tLAFoX9g"/>
               <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_fwDvoOjSEfGV3_tLAFoX9g" name="Message26SendEvent" covered="_Qk6_AOjOEfGV3_tLAFoX9g" message="_fwBTYOjSEfGV3_tLAFoX9g"/>
               <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_fwE9wOjSEfGV3_tLAFoX9g" name="Message26ReceiveEvent" covered="_FnWeMOjOEfGV3_tLAFoX9g" message="_fwBTYOjSEfGV3_tLAFoX9g"/>
-              <fragment xmi:type="uml:CombinedFragment" xmi:id="_nvabwOjmEfG5UNvgLa7-bQ" name="Secuencia Configuración" covered="_FnWeMOjOEfGV3_tLAFoX9g _UeVgkOjOEfGV3_tLAFoX9g _Qk6_AOjOEfGV3_tLAFoX9g" interactionOperator="alt">
-                <operand xmi:type="uml:InteractionOperand" xmi:id="_nveGIOjmEfG5UNvgLa7-bQ" name="Existe_Configuración" covered="_FnWeMOjOEfGV3_tLAFoX9g _UeVgkOjOEfGV3_tLAFoX9g _Qk6_AOjOEfGV3_tLAFoX9g">
+              <fragment xmi:type="uml:CombinedFragment" xmi:id="_nvabwOjmEfG5UNvgLa7-bQ" name="Secuencia Configuración" covered="_UeVgkOjOEfGV3_tLAFoX9g _FnWeMOjOEfGV3_tLAFoX9g _Qk6_AOjOEfGV3_tLAFoX9g" interactionOperator="alt">
+                <operand xmi:type="uml:InteractionOperand" xmi:id="_nveGIOjmEfG5UNvgLa7-bQ" name="Existe_Configuración" covered="_UeVgkOjOEfGV3_tLAFoX9g _FnWeMOjOEfGV3_tLAFoX9g _Qk6_AOjOEfGV3_tLAFoX9g">
                   <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_U36p8OjpEfG5UNvgLa7-bQ" name="Message37SendEvent" covered="_FnWeMOjOEfGV3_tLAFoX9g" message="_U340wOjpEfG5UNvgLa7-bQ"/>
                   <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_U37RAOjpEfG5UNvgLa7-bQ" name="Message37ReceiveEvent" covered="_Qk6_AOjOEfGV3_tLAFoX9g" message="_U340wOjpEfG5UNvgLa7-bQ"/>
                   <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_U4Wu0OjpEfG5UNvgLa7-bQ" name="BehaviorExecutionSpecification40" covered="_Qk6_AOjOEfGV3_tLAFoX9g" finish="_U4aZMejpEfG5UNvgLa7-bQ" start="_U37RAOjpEfG5UNvgLa7-bQ"/>
@@ -1353,111 +1353,111 @@ inicializarSensoresYActuadores()</body>
               <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_vkF_YOjuEfG5UNvgLa7-bQ" name="Message30ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_vkBt8OjuEfG5UNvgLa7-bQ"/>
               <fragment xmi:type="uml:CombinedFragment" xmi:id="_K3h7YOjvEfGIZYTBmmjFyg" name="CombinedFragment32" covered="_DiQo4OjtEfG5UNvgLa7-bQ" interactionOperator="alt">
                 <operand xmi:type="uml:InteractionOperand" xmi:id="_K3k-sOjvEfGIZYTBmmjFyg" name="InteractionOperand0" covered="_DiQo4OjtEfG5UNvgLa7-bQ">
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_Ca2NgOjwEfGIZYTBmmjFyg" name="Message33SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_CazxQOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_Ca2NgejwEfGIZYTBmmjFyg" name="Message33ReceiveEvent" covered="_Dz-D8OjtEfG5UNvgLa7-bQ" message="_CazxQOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_CbfGsOjwEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification36" covered="_Dz-D8OjtEfG5UNvgLa7-bQ" finish="_CbixEejwEfGIZYTBmmjFyg" start="_Ca2NgejwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_CbixEejwEfGIZYTBmmjFyg" name="Message38SendEvent" covered="_Dz-D8OjtEfG5UNvgLa7-bQ" message="_CbixEOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_CbjYIOjwEfGIZYTBmmjFyg" name="Message38ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_CbixEOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_iVb60OjwEfGIZYTBmmjFyg" name="Message35SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_iVassOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_iVb60ejwEfGIZYTBmmjFyg" name="Message35ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_iVassOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_iVygIOjwEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification38" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" finish="_iV0VUOjwEfGIZYTBmmjFyg" start="_iVb60ejwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ljWBQOjwEfGIZYTBmmjFyg" name="Message37SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_ljVaMOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ljtNoujwEfGIZYTBmmjFyg" name="Message42ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_ljtNoOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_iV0VUOjwEfGIZYTBmmjFyg" name="Message40SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_iVzuQOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_iV0VUejwEfGIZYTBmmjFyg" name="Message40ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_iVzuQOjwEfGIZYTBmmjFyg"/>
                   <guard xmi:type="uml:InteractionConstraint" xmi:id="_K3k-sejvEfGIZYTBmmjFyg" name="[indice_tick % 100 == 99]">
                     <specification xmi:type="uml:LiteralString" xmi:id="_hidbMOjvEfGIZYTBmmjFyg" name="" value="indice_tick % 100 == 99"/>
                   </guard>
                 </operand>
                 <operand xmi:type="uml:InteractionOperand" xmi:id="_ke6lQOjvEfGIZYTBmmjFyg" name="InteractionOperand2" covered="_DiQo4OjtEfG5UNvgLa7-bQ">
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_0kYXgOjwEfGIZYTBmmjFyg" name="Message42SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_0kXwcOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_0kY-kOjwEfGIZYTBmmjFyg" name="Message42ReceiveEvent" covered="_Ej_LoOjtEfG5UNvgLa7-bQ" message="_0kXwcOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_0ku80OjwEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification45" covered="_Ej_LoOjtEfG5UNvgLa7-bQ" finish="_0kwyAejwEfGIZYTBmmjFyg" start="_0kY-kOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_0kwyAejwEfGIZYTBmmjFyg" name="Message47SendEvent" covered="_Ej_LoOjtEfG5UNvgLa7-bQ" message="_0kwyAOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_0kwyAujwEfGIZYTBmmjFyg" name="Message47ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_0kwyAOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7z-xwOjwEfGIZYTBmmjFyg" name="Message44SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_7z88kOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7z_Y0OjwEfGIZYTBmmjFyg" name="Message44ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_7z88kOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_70ZBcOjwEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification47" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" finish="_70a2oejwEfGIZYTBmmjFyg" start="_7z_Y0OjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="__HLA0OjwEfGIZYTBmmjFyg" name="Message46SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="__HKZwOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="__HiNMOjwEfGIZYTBmmjFyg" name="Message51ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="__HhmIOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_70a2oejwEfGIZYTBmmjFyg" name="Message49SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_70a2oOjwEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_70a2oujwEfGIZYTBmmjFyg" name="Message49ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_70a2oOjwEfGIZYTBmmjFyg"/>
                   <guard xmi:type="uml:InteractionConstraint" xmi:id="_ke7MUOjvEfGIZYTBmmjFyg" name="[indice_tick == 490]">
                     <specification xmi:type="uml:LiteralString" xmi:id="_nLFQkOjvEfGIZYTBmmjFyg" name="" value="indice_tick == 490"/>
                   </guard>
                 </operand>
                 <operand xmi:type="uml:InteractionOperand" xmi:id="_oSe9gOjvEfGIZYTBmmjFyg" name="InteractionOperand3" covered="_DiQo4OjtEfG5UNvgLa7-bQ">
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_UGPbwOjxEfGIZYTBmmjFyg" name="Message51SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_UGNmkOjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_UGQC0OjxEfGIZYTBmmjFyg" name="Message51ReceiveEvent" covered="_FELuoOjtEfG5UNvgLa7-bQ" message="_UGNmkOjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_UG6KIOjxEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification54" covered="_FELuoOjtEfG5UNvgLa7-bQ" finish="_UG90gOjxEfGIZYTBmmjFyg" start="_UGQC0OjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_UG90gOjxEfGIZYTBmmjFyg" name="Message56SendEvent" covered="_FELuoOjtEfG5UNvgLa7-bQ" message="_UG9NcOjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_UG90gejxEfGIZYTBmmjFyg" name="Message56ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_UG9NcOjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ZHZBcOjxEfGIZYTBmmjFyg" name="Message53SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_ZHXzUOjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ZHZogOjxEfGIZYTBmmjFyg" name="Message53ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_ZHXzUOjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_ZHyqEOjxEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification56" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" finish="_ZH1GUejxEfGIZYTBmmjFyg" start="_ZHZogOjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_fc7nMOjxEfGIZYTBmmjFyg" name="Message55SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_fc5yAOjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_fdfA0ejxEfGIZYTBmmjFyg" name="Message60ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_fdeZwOjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ZH1GUejxEfGIZYTBmmjFyg" name="Message58SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_ZH1GUOjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ZH1tYOjxEfGIZYTBmmjFyg" name="Message58ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_ZH1GUOjxEfGIZYTBmmjFyg"/>
                   <guard xmi:type="uml:InteractionConstraint" xmi:id="_oSfkkOjvEfGIZYTBmmjFyg" name="[indice_tick == 491]">
                     <specification xmi:type="uml:LiteralString" xmi:id="_rpZO8OjvEfGIZYTBmmjFyg" name="" value="indice_tick == 491"/>
                   </guard>
                 </operand>
                 <operand xmi:type="uml:InteractionOperand" xmi:id="_vltTgOjvEfGIZYTBmmjFyg" name="InteractionOperand4" covered="_DiQo4OjtEfG5UNvgLa7-bQ">
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_238gIOjxEfGIZYTBmmjFyg" name="Message60SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_236q8OjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_239HMOjxEfGIZYTBmmjFyg" name="Message60ReceiveEvent" covered="_GFI1UOjtEfG5UNvgLa7-bQ" message="_236q8OjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_24pqwOjxEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification63" covered="_GFI1UOjtEfG5UNvgLa7-bQ" finish="_24vxYOjxEfGIZYTBmmjFyg" start="_239HMOjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_24vxYOjxEfGIZYTBmmjFyg" name="Message65SendEvent" covered="_GFI1UOjtEfG5UNvgLa7-bQ" message="_24ujQOjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_24w_gOjxEfGIZYTBmmjFyg" name="Message65ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_24ujQOjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7e2Z0OjxEfGIZYTBmmjFyg" name="Message62SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_7e0koOjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7e3n8OjxEfGIZYTBmmjFyg" name="Message62ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_7e0koOjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_7fWwIOjxEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification65" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" finish="_7fZMYejxEfGIZYTBmmjFyg" start="_7e3n8OjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_BQExkOjyEfGIZYTBmmjFyg" name="Message64SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_BQC8YOjyEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_BQyjQejyEfGIZYTBmmjFyg" name="Message69ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_BQx8MOjyEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7fZMYejxEfGIZYTBmmjFyg" name="Message67SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_7fZMYOjxEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7fZzcOjxEfGIZYTBmmjFyg" name="Message67ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_7fZMYOjxEfGIZYTBmmjFyg"/>
                   <guard xmi:type="uml:InteractionConstraint" xmi:id="_vltTgejvEfGIZYTBmmjFyg" name="[indice_tick == 492]">
                     <specification xmi:type="uml:LiteralString" xmi:id="_v4tvEOjvEfGIZYTBmmjFyg" value="indice_tick == 492"/>
                   </guard>
                 </operand>
                 <operand xmi:type="uml:InteractionOperand" xmi:id="_6yxB0OjvEfGIZYTBmmjFyg" name="InteractionOperand5" covered="_DiQo4OjtEfG5UNvgLa7-bQ">
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_Sbn3kOjyEfGIZYTBmmjFyg" name="Message69SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_SbmpcOjyEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_SbpFsOjyEfGIZYTBmmjFyg" name="Message69ReceiveEvent" covered="_GfUP4OjtEfG5UNvgLa7-bQ" message="_SbmpcOjyEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_ScJcAOjyEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification72" covered="_GfUP4OjtEfG5UNvgLa7-bQ" finish="_ScMfUOjyEfGIZYTBmmjFyg" start="_SbpFsOjyEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ScMfUOjyEfGIZYTBmmjFyg" name="Message74SendEvent" covered="_GfUP4OjtEfG5UNvgLa7-bQ" message="_ScL4QOjyEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ScNGYOjyEfGIZYTBmmjFyg" name="Message74ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_ScL4QOjyEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_E4OukOjzEfGIZYTBmmjFyg" name="Message71SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_E4NgcOjzEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_E4PVoOjzEfGIZYTBmmjFyg" name="Message71ReceiveEvent" covered="_GfUP4OjtEfG5UNvgLa7-bQ" message="_E4NgcOjzEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_E4vr8OjzEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification74" covered="_GfUP4OjtEfG5UNvgLa7-bQ" finish="_E4z9YOjzEfGIZYTBmmjFyg" start="_E4PVoOjzEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_E4z9YOjzEfGIZYTBmmjFyg" name="Message76SendEvent" covered="_GfUP4OjtEfG5UNvgLa7-bQ" message="_E4zWUOjzEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_E4z9YejzEfGIZYTBmmjFyg" name="Message76ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_E4zWUOjzEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_PFEWAOjzEfGIZYTBmmjFyg" name="Message73SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_PFCg0OjzEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_PFE9EOjzEfGIZYTBmmjFyg" name="Message73ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_PFCg0OjzEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_PFsoIOjzEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification76" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" finish="_PFyHsOjzEfGIZYTBmmjFyg" start="_PFE9EOjzEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_XW63cOjzEfGIZYTBmmjFyg" name="Message75SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_XW4bMOjzEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_XXjJkOjzEfGIZYTBmmjFyg" name="Message80ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_XXh7cOjzEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_PFyHsOjzEfGIZYTBmmjFyg" name="Message78SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_PFxgoOjzEfGIZYTBmmjFyg"/>
-                  <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_PFyuwOjzEfGIZYTBmmjFyg" name="Message78ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_PFxgoOjzEfGIZYTBmmjFyg"/>
                   <guard xmi:type="uml:InteractionConstraint" xmi:id="_6yxB0ejvEfGIZYTBmmjFyg" name="[indice_tick == 493]">
                     <specification xmi:type="uml:LiteralString" xmi:id="_7Yp9IOjvEfGIZYTBmmjFyg" value="indice_tick == 493"/>
                   </guard>
                 </operand>
               </fragment>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_Ca2NgOjwEfGIZYTBmmjFyg" name="Message33SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_CazxQOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_Ca2NgejwEfGIZYTBmmjFyg" name="Message33ReceiveEvent" covered="_Dz-D8OjtEfG5UNvgLa7-bQ" message="_CazxQOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_CbfGsOjwEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification36" covered="_Dz-D8OjtEfG5UNvgLa7-bQ" finish="_CbixEejwEfGIZYTBmmjFyg" start="_Ca2NgejwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_CbixEejwEfGIZYTBmmjFyg" name="Message38SendEvent" covered="_Dz-D8OjtEfG5UNvgLa7-bQ" message="_CbixEOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_CbjYIOjwEfGIZYTBmmjFyg" name="Message38ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_CbixEOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_iVb60OjwEfGIZYTBmmjFyg" name="Message35SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_iVassOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_iVb60ejwEfGIZYTBmmjFyg" name="Message35ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_iVassOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_iVygIOjwEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification38" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" finish="_iV0VUOjwEfGIZYTBmmjFyg" start="_iVb60ejwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ljWBQOjwEfGIZYTBmmjFyg" name="Message37SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_ljVaMOjwEfGIZYTBmmjFyg"/>
               <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ljWoUOjwEfGIZYTBmmjFyg" name="Message37ReceiveEvent" covered="_I60B8OjtEfG5UNvgLa7-bQ" message="_ljVaMOjwEfGIZYTBmmjFyg"/>
               <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_ljr_gOjwEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification40" covered="_I60B8OjtEfG5UNvgLa7-bQ" finish="_ljtNoejwEfGIZYTBmmjFyg" start="_ljWoUOjwEfGIZYTBmmjFyg"/>
               <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ljtNoejwEfGIZYTBmmjFyg" name="Message42SendEvent" covered="_I60B8OjtEfG5UNvgLa7-bQ" message="_ljtNoOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ljtNoujwEfGIZYTBmmjFyg" name="Message42ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_ljtNoOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_iV0VUOjwEfGIZYTBmmjFyg" name="Message40SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_iVzuQOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_iV0VUejwEfGIZYTBmmjFyg" name="Message40ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_iVzuQOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_0kYXgOjwEfGIZYTBmmjFyg" name="Message42SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_0kXwcOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_0kY-kOjwEfGIZYTBmmjFyg" name="Message42ReceiveEvent" covered="_Ej_LoOjtEfG5UNvgLa7-bQ" message="_0kXwcOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_0ku80OjwEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification45" covered="_Ej_LoOjtEfG5UNvgLa7-bQ" finish="_0kwyAejwEfGIZYTBmmjFyg" start="_0kY-kOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_0kwyAejwEfGIZYTBmmjFyg" name="Message47SendEvent" covered="_Ej_LoOjtEfG5UNvgLa7-bQ" message="_0kwyAOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_0kwyAujwEfGIZYTBmmjFyg" name="Message47ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_0kwyAOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7z-xwOjwEfGIZYTBmmjFyg" name="Message44SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_7z88kOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7z_Y0OjwEfGIZYTBmmjFyg" name="Message44ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_7z88kOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_70ZBcOjwEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification47" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" finish="_70a2oejwEfGIZYTBmmjFyg" start="_7z_Y0OjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="__HLA0OjwEfGIZYTBmmjFyg" name="Message46SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="__HKZwOjwEfGIZYTBmmjFyg"/>
               <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="__HLn4OjwEfGIZYTBmmjFyg" name="Message46ReceiveEvent" covered="_I60B8OjtEfG5UNvgLa7-bQ" message="__HKZwOjwEfGIZYTBmmjFyg"/>
               <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="__Hfw8OjwEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification49" covered="_I60B8OjtEfG5UNvgLa7-bQ" finish="__HhmIejwEfGIZYTBmmjFyg" start="__HLn4OjwEfGIZYTBmmjFyg"/>
               <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="__HhmIejwEfGIZYTBmmjFyg" name="Message51SendEvent" covered="_I60B8OjtEfG5UNvgLa7-bQ" message="__HhmIOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="__HiNMOjwEfGIZYTBmmjFyg" name="Message51ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="__HhmIOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_70a2oejwEfGIZYTBmmjFyg" name="Message49SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_70a2oOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_70a2oujwEfGIZYTBmmjFyg" name="Message49ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_70a2oOjwEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_UGPbwOjxEfGIZYTBmmjFyg" name="Message51SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_UGNmkOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_UGQC0OjxEfGIZYTBmmjFyg" name="Message51ReceiveEvent" covered="_FELuoOjtEfG5UNvgLa7-bQ" message="_UGNmkOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_UG6KIOjxEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification54" covered="_FELuoOjtEfG5UNvgLa7-bQ" finish="_UG90gOjxEfGIZYTBmmjFyg" start="_UGQC0OjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_UG90gOjxEfGIZYTBmmjFyg" name="Message56SendEvent" covered="_FELuoOjtEfG5UNvgLa7-bQ" message="_UG9NcOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_UG90gejxEfGIZYTBmmjFyg" name="Message56ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_UG9NcOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ZHZBcOjxEfGIZYTBmmjFyg" name="Message53SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_ZHXzUOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ZHZogOjxEfGIZYTBmmjFyg" name="Message53ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_ZHXzUOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_ZHyqEOjxEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification56" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" finish="_ZH1GUejxEfGIZYTBmmjFyg" start="_ZHZogOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_fc7nMOjxEfGIZYTBmmjFyg" name="Message55SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_fc5yAOjxEfGIZYTBmmjFyg"/>
               <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_fc8OQOjxEfGIZYTBmmjFyg" name="Message55ReceiveEvent" covered="_I60B8OjtEfG5UNvgLa7-bQ" message="_fc5yAOjxEfGIZYTBmmjFyg"/>
               <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_fdb9gOjxEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification58" covered="_I60B8OjtEfG5UNvgLa7-bQ" finish="_fdfA0OjxEfGIZYTBmmjFyg" start="_fc8OQOjxEfGIZYTBmmjFyg"/>
               <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_fdfA0OjxEfGIZYTBmmjFyg" name="Message60SendEvent" covered="_I60B8OjtEfG5UNvgLa7-bQ" message="_fdeZwOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_fdfA0ejxEfGIZYTBmmjFyg" name="Message60ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_fdeZwOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ZH1GUejxEfGIZYTBmmjFyg" name="Message58SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_ZH1GUOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ZH1tYOjxEfGIZYTBmmjFyg" name="Message58ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_ZH1GUOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_238gIOjxEfGIZYTBmmjFyg" name="Message60SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_236q8OjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_239HMOjxEfGIZYTBmmjFyg" name="Message60ReceiveEvent" covered="_GFI1UOjtEfG5UNvgLa7-bQ" message="_236q8OjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_24pqwOjxEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification63" covered="_GFI1UOjtEfG5UNvgLa7-bQ" finish="_24vxYOjxEfGIZYTBmmjFyg" start="_239HMOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_24vxYOjxEfGIZYTBmmjFyg" name="Message65SendEvent" covered="_GFI1UOjtEfG5UNvgLa7-bQ" message="_24ujQOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_24w_gOjxEfGIZYTBmmjFyg" name="Message65ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_24ujQOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7e2Z0OjxEfGIZYTBmmjFyg" name="Message62SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_7e0koOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7e3n8OjxEfGIZYTBmmjFyg" name="Message62ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_7e0koOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_7fWwIOjxEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification65" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" finish="_7fZMYejxEfGIZYTBmmjFyg" start="_7e3n8OjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_BQExkOjyEfGIZYTBmmjFyg" name="Message64SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_BQC8YOjyEfGIZYTBmmjFyg"/>
               <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_BQF_sOjyEfGIZYTBmmjFyg" name="Message64ReceiveEvent" covered="_I60B8OjtEfG5UNvgLa7-bQ" message="_BQC8YOjyEfGIZYTBmmjFyg"/>
               <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_BQu44OjyEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification67" covered="_I60B8OjtEfG5UNvgLa7-bQ" finish="_BQyjQOjyEfGIZYTBmmjFyg" start="_BQF_sOjyEfGIZYTBmmjFyg"/>
               <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_BQyjQOjyEfGIZYTBmmjFyg" name="Message69SendEvent" covered="_I60B8OjtEfG5UNvgLa7-bQ" message="_BQx8MOjyEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_BQyjQejyEfGIZYTBmmjFyg" name="Message69ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_BQx8MOjyEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7fZMYejxEfGIZYTBmmjFyg" name="Message67SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_7fZMYOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_7fZzcOjxEfGIZYTBmmjFyg" name="Message67ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_7fZMYOjxEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_Sbn3kOjyEfGIZYTBmmjFyg" name="Message69SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_SbmpcOjyEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_SbpFsOjyEfGIZYTBmmjFyg" name="Message69ReceiveEvent" covered="_GfUP4OjtEfG5UNvgLa7-bQ" message="_SbmpcOjyEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_ScJcAOjyEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification72" covered="_GfUP4OjtEfG5UNvgLa7-bQ" finish="_ScMfUOjyEfGIZYTBmmjFyg" start="_SbpFsOjyEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ScMfUOjyEfGIZYTBmmjFyg" name="Message74SendEvent" covered="_GfUP4OjtEfG5UNvgLa7-bQ" message="_ScL4QOjyEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ScNGYOjyEfGIZYTBmmjFyg" name="Message74ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_ScL4QOjyEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_E4OukOjzEfGIZYTBmmjFyg" name="Message71SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_E4NgcOjzEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_E4PVoOjzEfGIZYTBmmjFyg" name="Message71ReceiveEvent" covered="_GfUP4OjtEfG5UNvgLa7-bQ" message="_E4NgcOjzEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_E4vr8OjzEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification74" covered="_GfUP4OjtEfG5UNvgLa7-bQ" finish="_E4z9YOjzEfGIZYTBmmjFyg" start="_E4PVoOjzEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_E4z9YOjzEfGIZYTBmmjFyg" name="Message76SendEvent" covered="_GfUP4OjtEfG5UNvgLa7-bQ" message="_E4zWUOjzEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_E4z9YejzEfGIZYTBmmjFyg" name="Message76ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_E4zWUOjzEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_PFEWAOjzEfGIZYTBmmjFyg" name="Message73SendEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_PFCg0OjzEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_PFE9EOjzEfGIZYTBmmjFyg" name="Message73ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_PFCg0OjzEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_PFsoIOjzEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification76" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" finish="_PFyHsOjzEfGIZYTBmmjFyg" start="_PFE9EOjzEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_XW63cOjzEfGIZYTBmmjFyg" name="Message75SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_XW4bMOjzEfGIZYTBmmjFyg"/>
               <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_XW8FkOjzEfGIZYTBmmjFyg" name="Message75ReceiveEvent" covered="_I60B8OjtEfG5UNvgLa7-bQ" message="_XW4bMOjzEfGIZYTBmmjFyg"/>
               <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_XXeREOjzEfGIZYTBmmjFyg" name="BehaviorExecutionSpecification78" covered="_I60B8OjtEfG5UNvgLa7-bQ" finish="_XXiigOjzEfGIZYTBmmjFyg" start="_XW8FkOjzEfGIZYTBmmjFyg"/>
               <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_XXiigOjzEfGIZYTBmmjFyg" name="Message80SendEvent" covered="_I60B8OjtEfG5UNvgLa7-bQ" message="_XXh7cOjzEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_XXjJkOjzEfGIZYTBmmjFyg" name="Message80ReceiveEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_XXh7cOjzEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_PFyHsOjzEfGIZYTBmmjFyg" name="Message78SendEvent" covered="_Hi2wgOjtEfG5UNvgLa7-bQ" message="_PFxgoOjzEfGIZYTBmmjFyg"/>
+              <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_PFyuwOjzEfGIZYTBmmjFyg" name="Message78ReceiveEvent" covered="_DiQo4OjtEfG5UNvgLa7-bQ" message="_PFxgoOjzEfGIZYTBmmjFyg"/>
               <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_E3yb8OjuEfG5UNvgLa7-bQ" name="Message10ReceiveEvent" covered="_DJXAsOjtEfG5UNvgLa7-bQ" message="_E3uxkOjuEfG5UNvgLa7-bQ"/>
               <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_-6nOsOj0EfGIZYTBmmjFyg" name="Message145ReceiveEvent" covered="_I60B8OjtEfG5UNvgLa7-bQ" message="_-6kycOj0EfGIZYTBmmjFyg"/>
               <message xmi:type="uml:Message" xmi:id="_E3uxkOjuEfG5UNvgLa7-bQ" name="atenderISR()" messageSort="asynchCall" receiveEvent="_E3yb8OjuEfG5UNvgLa7-bQ"/>
@@ -1699,7 +1699,547 @@ inicializarSensoresYActuadores()</body>
         <packagedElement xmi:type="uml:Abstraction" xmi:id="_Vi3cQOvaEfGgNYxonTvVzw" name="UI3" client="_e5s38OQHEfGXTo79EyU_Qw" supplier="__2ehYOQPEfGXTo79EyU_Qw"/>
         <packagedElement xmi:type="uml:Abstraction" xmi:id="_WP46UOvaEfGgNYxonTvVzw" name="UI4" client="_e5s38OQHEfGXTo79EyU_Qw" supplier="_IGt5QOQQEfGXTo79EyU_Qw"/>
       </packagedElement>
-      <packagedElement xmi:type="uml:Package" xmi:id="_oKg8IOAOEfGwhsrOgvp0lA" name="Pruebas"/>
+      <packagedElement xmi:type="uml:Package" xmi:id="_oKg8IOAOEfGwhsrOgvp0lA" name="Pruebas">
+        <packagedElement xmi:type="uml:Package" xmi:id="_nYPuIPDXEfGinNWKcA7vrQ" name="Bloque1_HW_Estatico">
+          <packagedElement xmi:type="uml:Activity" xmi:id="_ct0g4PDZEfGinNWKcA7vrQ" name="EST-01_Componentes_PCB">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_x7190PDZEfGinNWKcA7vrQ">
+              <body>· Configuración: ninguna 
+· Instrumentación: KiCad 
+· Procedimiento: Update PCB from Schematic y comparar referencias y huellas 
+· Criterio: todos los componentes del esquemático están en la PCB.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_4-jWIPDaEfGinNWKcA7vrQ" name="EST-02_Conexiones_PCB">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_4-jWIfDaEfGinNWKcA7vrQ">
+              <body>· prueba_de → Placa 
+· requiere → EST-01 
+· Instrumentación: KiCad DRC 
+· Criterio: 0 conexiones sin rutear</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_CAt6MPDbEfGinNWKcA7vrQ" name="EST-03_Soldaduras">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_CAt6MfDbEfGinNWKcA7vrQ">
+              <body>· Configuración: Ninguna (inspección)
+· Instrumentación: KiCad (vista 3D y capa B.Cu) + inspección visual de la placa
+· Procedimiento: Revisar que cada pad tiene acceso para el soldador y que ningún componente tapa pads de otro.
+· Criterio de éxito: Todas las soldaduras son realizables, sin pads ocultos ni interferencias mecánicas.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_iLq-wPDbEfGinNWKcA7vrQ" name="EST-04_Espacio_PICkit">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_iLq-wfDbEfGinNWKcA7vrQ">
+              <body>· Configuración: Ninguna (inspección)
+· Instrumentación: KiCad (herramienta de medida) + sonda PICkit 3
+· Procedimiento: Medir la distancia del conector PIC-KIT3 a U1 e insertar la sonda físicamente.
+· Criterio de éxito: ~15,1 mm libres hasta U1; la sonda entra sin chocar con ningún componente.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_l8-tMPDbEfGinNWKcA7vrQ" name="EST-05_Ancho_Separacion_Pistas">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_l8-tMfDbEfGinNWKcA7vrQ">
+              <body>· Configuración: Ninguna (inspección)
+· Instrumentación: KiCad (Board Setup + DRC)
+· Procedimiento: Comprobar el ancho de pista configurado y ejecutar el DRC con las reglas del proceso de fabricación.
+· Criterio de éxito: Pistas de 0,6 mm en B.Cu; separación mínima pista-pista >= 0,53 mm; 0 errores DRC.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_qTDVkPDbEfGinNWKcA7vrQ" name="EST-06_Alimentacion">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_qTDVkfDbEfGinNWKcA7vrQ">
+              <body>· Configuración: Ninguna (inspección)
+· Instrumentación: KiCad (resaltado de redes +5V y GND)
+· Procedimiento: Resaltar las redes +5V y GND y recorrer cada componente alimentado.
+· Criterio de éxito: +5 V llega a U1.20, R1, C2 y PIC-KIT3.2; GND común con el CA.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_uhd2wPDbEfGinNWKcA7vrQ" name="EST-07_Serigrafia">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_uhd2wfDbEfGinNWKcA7vrQ">
+              <body>· Configuración: Ninguna (inspección)
+· Instrumentación: KiCad (capas de serigrafía/cobre) + inspección visual
+· Procedimiento: Revisar que cada conector e interfaz está rotulado y que el texto es legible.
+· Criterio de éxito: Legibles AN0..AN2, SCK, SDO, PWM, SCL, SDA, TX, RX, USART, VCC, GND y 9-CIT41.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_ywYuQPDbEfGinNWKcA7vrQ" name="EST-08_Taladros_M4">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_ywYuQfDbEfGinNWKcA7vrQ">
+              <body>· Configuración: Ninguna (inspección)
+· Instrumentación: KiCad (herramienta de medida)
+· Procedimiento: Localizar los taladros de sujeción y medir su diámetro y su margen.
+· Criterio de éxito: 4 taladros M4 en las esquinas (J4..J7) con 5 mm de margen para la cabeza del tornillo.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_3ewh4PDbEfGinNWKcA7vrQ" name="EST-09_Aislamiento_Taladros">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_3ewh4fDbEfGinNWKcA7vrQ">
+              <body>· Configuración: Ninguna (inspección)
+· Instrumentación: KiCad (herramienta de medida + DRC)
+· Procedimiento: Medir la distancia entre cada taladro y la pista más cercana.
+· Criterio de éxito: Ninguna pista toca el mecanizado; distancia mínima centro-borde de pista 6,21 mm.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_9_GCYPDbEfGinNWKcA7vrQ" name="EST-10_Continuidad">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_9_GCYfDbEfGinNWKcA7vrQ">
+              <body>· Configuración: Ninguna (placa SIN tensión y SIN el PIC en el zócalo)
+· Instrumentación: Multímetro en modo continuidad
+· Procedimiento: Comprobar que no hay cortos entre VDD y GND ni entre pistas o pines adyacentes (SCL/SDA, SCK/SDO, ICSP). Comprobar la continuidad desde cada conector (CA, FTDI, ICSP) hasta su pin del zócalo del PIC16F886 y el aislamiento de los taladros M4.
+· Criterio de éxito: 0 cortocircuitos; 100 % de continuidad entre conectores y zócalo según el esquemático; taladros aislados.
+</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_IKffYPDcEfGinNWKcA7vrQ" name="EST-11_Tension_sin_PIC">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_IKffYfDcEfGinNWKcA7vrQ">
+              <body>· Configuración: Ninguna (con tensión y SIN el PIC en el zócalo)
+· Instrumentación: Fuente de alimentación DC + multímetro (modo DC)
+· Procedimiento: Alimentar la placa y medir la tensión a la salida del LM7805, en los pines VDD/VSS del zócalo y en MCLR. Comprobar al tacto que ningún componente se calienta.
+· Criterio de éxito: 5,0 V ± 5 % estables a la salida del LM7805 y en VDD/VSS; MCLR en nivel alto; sin sobrecalentamiento ni consumo anómalo.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_Ou1WIPDcEfGinNWKcA7vrQ" name="EST-12_Programacion_ICSP">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_Ou1WIfDcEfGinNWKcA7vrQ">
+              <body>· Configuración: MPLAB X, cualquier configuración (p. ej. Test_Blink)
+· Instrumentación: PICkit 3/4 + MPLAB X IDE
+· Procedimiento: Insertar el PIC16F886 en el zócalo, conectar la sonda PICkit al conector ICSP, leer el Device ID y programar el firmware. Comprobar el marcado del cristal Y1.
+· Criterio de éxito: MPLAB X detecta el Device ID del PIC16F886 y programa sin errores de verificación; el cristal Y1 es de 7,3728 MHz.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_1DWIAPDeEfGinNWKcA7vrQ" name="EST_1" client="_ct0g4PDZEfGinNWKcA7vrQ" supplier="_CCPagOFAEfG2url-E7TQYQ"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_8ot98PDeEfGinNWKcA7vrQ" name="EST_2" client="_4-jWIPDaEfGinNWKcA7vrQ" supplier="_CCPagOFAEfG2url-E7TQYQ"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_9NvWkPDeEfGinNWKcA7vrQ" name="EST_3" client="_CAt6MPDbEfGinNWKcA7vrQ" supplier="_CCPagOFAEfG2url-E7TQYQ"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_9sz4MPDeEfGinNWKcA7vrQ" name="EST_4" client="_iLq-wPDbEfGinNWKcA7vrQ" supplier="_CCPagOFAEfG2url-E7TQYQ"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_-eTmkPDeEfGinNWKcA7vrQ" name="EST_5" client="_l8-tMPDbEfGinNWKcA7vrQ" supplier="_CCPagOFAEfG2url-E7TQYQ"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="__ET2oPDeEfGinNWKcA7vrQ" name="EST_6" client="_qTDVkPDbEfGinNWKcA7vrQ" supplier="_CCPagOFAEfG2url-E7TQYQ"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="__v6_cPDeEfGinNWKcA7vrQ" name="EST_7" client="_uhd2wPDbEfGinNWKcA7vrQ" supplier="_CCPagOFAEfG2url-E7TQYQ"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_AVvCQPDfEfGinNWKcA7vrQ" name="EST_8" client="_ywYuQPDbEfGinNWKcA7vrQ" supplier="_CCPagOFAEfG2url-E7TQYQ"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_BBhxQPDfEfGinNWKcA7vrQ" name="EST_9" client="_3ewh4PDbEfGinNWKcA7vrQ" supplier="_CCPagOFAEfG2url-E7TQYQ"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_Bh4FQPDfEfGinNWKcA7vrQ" name="EST_10" client="_9_GCYPDbEfGinNWKcA7vrQ" supplier="_CCPagOFAEfG2url-E7TQYQ"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_CQgF0PDfEfGinNWKcA7vrQ" name="EST_11" client="_IKffYPDcEfGinNWKcA7vrQ" supplier="_CCPagOFAEfG2url-E7TQYQ"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_DYpZoPDfEfGinNWKcA7vrQ" name="EST_12" client="_Ou1WIPDcEfGinNWKcA7vrQ" supplier="_CCPagOFAEfG2url-E7TQYQ"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_tlvyMPDXEfGinNWKcA7vrQ" name="Bloque2_Sensores_Actuadores">
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl0d8d9b3de3964b35939c" name="ACT-LED-01_1" client="_3yVZMPFfEfGtl8KTHs6t6Q" supplier="_GzpBwOUWEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl0329974ecc7b4e9b9dfd" name="ACT-LED-01_2" client="_3yVZMPFfEfGtl8KTHs6t6Q" supplier="_CUJUYOXWEfGVfKuTIsW46w"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl4ca1bd48afcb4efa8bbb" name="ACT-LED-01_3" client="_3yVZMPFfEfGtl8KTHs6t6Q" supplier="_Uv3yMODbEfGjwZKWB9dmzA"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl99e697cd7d8748e08d6c" name="ACT-LED-02_1" client="_8Oy9cPFfEfGtl8KTHs6t6Q" supplier="_GzpBwOUWEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl7bcd8e5c3eae47b686f9" name="ACT-LED-02_2" client="_8Oy9cPFfEfGtl8KTHs6t6Q" supplier="_Uv3yMODbEfGjwZKWB9dmzA"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_clc61a3d89e7a246f6a7ba" name="ACT-LED-03_1" client="__P-PcPFfEfGtl8KTHs6t6Q" supplier="_GzpBwOUWEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl4454630b5c6e40d78bae" name="ACT-LED-03_2" client="__P-PcPFfEfGtl8KTHs6t6Q" supplier="_Uv3yMODbEfGjwZKWB9dmzA"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cla77cb2d93e354c839c07" name="ACT-VEN-01_1" client="_CLoIQPFgEfGtl8KTHs6t6Q" supplier="_U21McOXWEfGVfKuTIsW46w"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_clc1ebbaa94a314782b844" name="ACT-VEN-01_2" client="_CLoIQPFgEfGtl8KTHs6t6Q" supplier="_HC0tQOUWEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl5b35a8567b244630a957" name="ACT-VEN-02_1" client="_Gr2LIPFgEfGtl8KTHs6t6Q" supplier="_HC0tQOUWEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl06d1e74f89ff41789eaa" name="ACT-VEN-02_2" client="_Gr2LIPFgEfGtl8KTHs6t6Q" supplier="_aHIGoOAeEfGwhsrOgvp0lA"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl6d2ee34578ed4ec6937e" name="ACT-VEN-03_1" client="_Kx-TAPFgEfGtl8KTHs6t6Q" supplier="_HC0tQOUWEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_clf10b3b00976647389928" name="ACT-VEN-03_2" client="_Kx-TAPFgEfGtl8KTHs6t6Q" supplier="_RPoEAOUMEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_clbcf3464cee144043a22e" name="SENS-RUI-02_1" client="_PlS_cPFdEfG6md4JT6YGvg" supplier="_SkIUoOUTEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl8a1ceeab8d52483d9c12" name="SENS-RUI-02_2" client="_PlS_cPFdEfG6md4JT6YGvg" supplier="_-i668OXUEfGVfKuTIsW46w"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cle643ed8ab21b43bbb6fd" name="SENS-RUI-02_3" client="_PlS_cPFdEfG6md4JT6YGvg" supplier="_IS_c8ODqEfGjwZKWB9dmzA"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl912d5f2a4d4c45b482cd" name="SENS-RUI-03_1" client="_UPalMPFdEfG6md4JT6YGvg" supplier="_SkIUoOUTEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl9036d3ee54af4c90b56b" name="SENS-RUI-03_2" client="_UPalMPFdEfG6md4JT6YGvg" supplier="_Y4sV4OUGEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl882e412ecfa0424d857a" name="SENS-TMP-01_1" client="_Z_IhEPFdEfG6md4JT6YGvg" supplier="_3O7BkOUTEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_clbb65563660a84900bbc1" name="SENS-TMP-01_2" client="_Z_IhEPFdEfG6md4JT6YGvg" supplier="_KYIiUODbEfGjwZKWB9dmzA"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl8eaf89e33fe84930bd20" name="SENS-TMP-02_1" client="_efl0gPFdEfG6md4JT6YGvg" supplier="_3O7BkOUTEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl5d291e1ac4a645b59c58" name="SENS-TMP-02_2" client="_efl0gPFdEfG6md4JT6YGvg" supplier="_KYIiUODbEfGjwZKWB9dmzA"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl6a194f62e4ec4ea780d0" name="SENS-HUM-01_1" client="_iNGoEPFdEfG6md4JT6YGvg" supplier="_F8nlEOUUEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cle986ab7ea1694883a112" name="SENS-HUM-01_2" client="_iNGoEPFdEfG6md4JT6YGvg" supplier="_Gzzf8ODbEfGjwZKWB9dmzA"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl139820fab70142b3bbf8" name="SENS-HUM-02_1" client="_mJMqMPFdEfG6md4JT6YGvg" supplier="_F8nlEOUUEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_clec4dfb7455fe47df99f1" name="SENS-HUM-02_2" client="_mJMqMPFdEfG6md4JT6YGvg" supplier="_Gzzf8ODbEfGjwZKWB9dmzA"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl1e46d1155c9748f4823b" name="SENS-LUZ-01_1" client="_uFSXAPFdEfG6md4JT6YGvg" supplier="_bAGGMOXVEfGVfKuTIsW46w"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl6c03f948a9f543d49475" name="SENS-LUZ-01_2" client="_uFSXAPFdEfG6md4JT6YGvg" supplier="_tGvr4ODaEfGjwZKWB9dmzA"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cla191ecfcf33e42c8963f" name="SENS-LUZ-02_1" client="_1tgFkPFdEfG6md4JT6YGvg" supplier="_UOzRQOUUEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl3e1d3d51cdf545f090df" name="SENS-LUZ-02_2" client="_1tgFkPFdEfG6md4JT6YGvg" supplier="_tGvr4ODaEfGjwZKWB9dmzA"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cld0ebb30be24c40a8b0ac" name="SENS-LUZ-03_1" client="_EVSOUPFeEfG6md4JT6YGvg" supplier="_UOzRQOUUEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl8ee017efa705419fbcb6" name="SENS-LUZ-03_2" client="_EVSOUPFeEfG6md4JT6YGvg" supplier="_bAGGMOXVEfGVfKuTIsW46w"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl9bfb40887171442387e9" name="SENS-CO2-01_1" client="_LQUGwPFeEfG6md4JT6YGvg" supplier="_gCGgMOUUEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cla5ebdc7eb4984e3ca23b" name="SENS-CO2-01_2" client="_LQUGwPFeEfG6md4JT6YGvg" supplier="_Bbk3AODbEfGjwZKWB9dmzA"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cle1e1fc43ef554d2d9c3e" name="SENS-CO2-02_1" client="_v4iLYPFfEfGtl8KTHs6t6Q" supplier="_gCGgMOUUEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl3a3961f7a7b84a0ea26f" name="SENS-CO2-02_2" client="_v4iLYPFfEfGtl8KTHs6t6Q" supplier="_Bbk3AODbEfGjwZKWB9dmzA"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl74184a99ad2743f88bea" name="SENS-CO2-03_1" client="_z3kz0PFfEfGtl8KTHs6t6Q" supplier="_gCGgMOUUEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cld3b473beaeba41ad92f1" name="SENS-CO2-03_2" client="_z3kz0PFfEfGtl8KTHs6t6Q" supplier="_bAGGMOXVEfGVfKuTIsW46w"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_cld69defbdab5d4f489725" name="SENS-RUI-01_1" client="__XZ0gPFcEfG6md4JT6YGvg" supplier="_SkIUoOUTEfGZ-4GjtjkOzg"/>
+          <packagedElement xmi:type="uml:Abstraction" xmi:id="_clf6d2505f25af4adc82c4" name="SENS-RUI-01_2" client="__XZ0gPFcEfG6md4JT6YGvg" supplier="_tlvyMPDXEfGinNWKcA7vrQ"/>
+          <packagedElement xmi:type="uml:Activity" xmi:id="__XZ0gPFcEfG6md4JT6YGvg" name="SENS-RUI-01_Silencio">
+            <ownedComment xmi:type="uml:Comment" xmi:id="__XZ0gfFcEfG6md4JT6YGvg">
+              <body>· Configuración: Test_ADC (MPLAB X), consola a 9600 bps 8N1
+· Instrumentación: CA + cable FTDI + terminal serie
+· Procedimiento: Mantener el entorno en silencio y observar la línea de ruido cada segundo.
+· Criterio de éxito: La consola muestra R:&lt;adc>(0) con adc &lt;= 400.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_PlS_cPFdEfG6md4JT6YGvg" name="SENS-RUI-02_Estimulo_Creciente">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_PlS_cfFdEfG6md4JT6YGvg">
+              <body>· prueba_de -> Servicio_Ruido, Driver_ADC, Sensor_ruido · requiere -> SW-CB-03
+· Configuración: Test_ADC, consola a 9600 bps 8N1
+· Instrumentación: CA + FTDI + terminal serie + multímetro en AN0
+· Procedimiento: Aplicar un sonido cada vez más fuerte y comparar las cuentas ADC con la tensión medida.
+· Criterio de éxito: R:&lt;adc>(1) con 401..900 y R:&lt;adc>(2) con > 900; adc ≈ V × 1024 / 5.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_UPalMPFdEfG6md4JT6YGvg" name="SENS-RUI-03_Palmada_Trama">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_UPalMfFdEfG6md4JT6YGvg">
+              <body>· Configuración: default (producción), terminal en HEX
+· Instrumentación: CA + FTDI + terminal serie
+· Procedimiento: Dar una palmada breve (&lt; 100 ms) y observar la trama de ruido de ese segundo y del siguiente.
+· Criterio de éxito: AA 01 00 01 00 00 o AA 01 00 02 00 00 en ese segundo; AA 01 00 00 00 00 en el siguiente.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_Z_IhEPFdEfG6md4JT6YGvg" name="SENS-TMP-01_Ambiente">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_Z_IhEfFdEfG6md4JT6YGvg">
+              <body>· Configuración: Test_ADC, consola a 9600 bps 8N1
+· Instrumentación: CA + FTDI + multímetro (10 mV/°C) + termómetro de referencia
+· Procedimiento: Leer T:&lt;adc>(&lt;C>C) a temperatura ambiente y comparar con el multímetro y el termómetro.
+· Criterio de éxito: Diferencia &lt;= ±1 °C más la tolerancia del sensor (ajustar TEMP_GANANCIA_CA_X10 si el CA amplifica).</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_efl0gPFdEfG6md4JT6YGvg" name="SENS-TMP-02_Calentamiento">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_efl0gfFdEfG6md4JT6YGvg">
+              <body>· Configuración: Test_ADC, consola a 9600 bps 8N1
+· Instrumentación: CA + FTDI + terminal serie
+· Procedimiento: Calentar el encapsulado del LM35 con el dedo y observar la evolución.
+· Criterio de éxito: La temperatura sube de forma progresiva y estable.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_iNGoEPFdEfG6md4JT6YGvg" name="SENS-HUM-01_Lectura">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_iNGoEfFdEfG6md4JT6YGvg">
+              <body>· Configuración: Test_ADC, consola a 9600 bps 8N1
+· Instrumentación: CA + FTDI + multímetro en AN1
+· Procedimiento: Leer H:&lt;adc>(&lt;d>d%) y comparar con la tensión medida.
+· Criterio de éxito: Coherente con Vout = 5 V × (0,0062·RH + 0,16), con compensación por temperatura</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_mJMqMPFdEfG6md4JT6YGvg" name="SENS-HUM-02_Exhalacion">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_mJMqMfFdEfG6md4JT6YGvg">
+              <body>· Configuración: Test_ADC, consola a 9600 bps 8N1
+· Instrumentación: CA + FTDI + terminal serie
+· Procedimiento: Exhalar sobre el sensor y esperar.
+· Criterio de éxito: %RH sube y después vuelve al valor ambiente.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_uFSXAPFdEfG6md4JT6YGvg" name="SENS-LUZ-01_Bus_I2C">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_uFSXAfFdEfG6md4JT6YGvg">
+              <body>· Configuración: Test_I2C, consola a 9600 bps 8N1
+· Instrumentación: Osciloscopio / analizador lógico en SCL-SDA + FTDI
+· Procedimiento: Medir SCL y capturar el arranque y la configuración del sensor.
+· Criterio de éxito: SCL ≈ 97 kHz (SSPADD = 18); consola I2C 0x10:1 0x5A:1; escritura ALS_CONF_0 = 0x1800.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_1tgFkPFdEfG6md4JT6YGvg" name="SENS-LUZ-02_Variacion_Luz">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_1tgFkfFdEfG6md4JT6YGvg">
+              <body>· Configuración: Test_I2C, consola a 9600 bps 8N1
+· Instrumentación: CA + FTDI + linterna
+· Procedimiento: Tapar el sensor, dejarlo con luz ambiente y después iluminarlo con una linterna.
+· Criterio de éxito: LX:&lt;val> OK baja al tapar y sube con luz (corrección polinómica por encima de ~1000 lx).</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_EVSOUPFeEfG6md4JT6YGvg" name="SENS-LUZ-03_Desconexion">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_EVSOUfFeEfG6md4JT6YGvg">
+              <body>· Configuración: Test_I2C, consola a 9600 bps 8N1
+· Instrumentación: CA + FTDI + terminal serie
+· Procedimiento: Desconectar el VEML7700 con el sistema en marcha y volver a conectarlo.
+· Criterio de éxito: Sigue imprimiendo cada segundo con ERR y el último valor válido; vuelve a OK sin reiniciar el PIC.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_LQUGwPFeEfG6md4JT6YGvg" name="SENS-CO2-01_Warmup">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_LQUGwfFeEfG6md4JT6YGvg">
+              <body>· Configuración: Test_I2C, consola a 9600 bps 8N1
+· Instrumentación: CA + FTDI + terminal serie
+· Procedimiento: Desconectar el VEML7700 con el sistema en marcha y volver a conectarlo.
+· Criterio de éxito: Sigue imprimiendo cada segundo con ERR y el último valor válido; vuelve a OK sin reiniciar el PIC.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_v4iLYPFfEfGtl8KTHs6t6Q" name="SENS-CO2-02_Lectura_PPM">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_v4iLYfFfEfGtl8KTHs6t6Q">
+              <body>· Configuración: Test_I2C, consola a 9600 bps 8N1
+· Instrumentación: CA + FTDI + terminal serie
+· Procedimiento: Esperar unos 5 min al fin del calentamiento y exhalar cerca del sensor.
+· Criterio de éxito: ST:OK con CO2:&lt;ppm> en 450..2000, y sube al exhalar.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_z3kz0PFfEfGtl8KTHs6t6Q" name="SENS-CO2-03_Errores">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_z3kz0fFfEfGtl8KTHs6t6Q">
+              <body>· Configuración: Test_I2C y default
+· Instrumentación: CA + FTDI + terminal serie
+· Procedimiento: Desconectar el sensor y observar el estado; observar también BUSY/ERR si aparecen.
+· Criterio de éxito: ST:NACK sin bloqueo del resto; en default no se envía trama 0x02 en esos casos.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_3yVZMPFfEfGtl8KTHs6t6Q" name="ACT-LED-01_Colores_Basicos">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_3yVZMfFfEfGtl8KTHs6t6Q">
+              <body>· Configuración: Test_SPI (un paso por segundo)
+· Instrumentación: Tira SK9822 conectada al CA (inspección visual)
+· Procedimiento: Ejecutar la secuencia rojo (255,0,0), verde (0,255,0) y azul (0,0,255) a brillo 16.
+· Criterio de éxito: Colores correctos (RGB → BGR bien reordenado) y cada color aparece en el mismo segundo en que se envía.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_8Oy9cPFfEfGtl8KTHs6t6Q" name="ACT-LED-02_Escala_Brillo">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_8Oy9cfFfEfGtl8KTHs6t6Q">
+              <body>· Configuración: Test_SPI
+· Instrumentación: Tira SK9822 (inspección visual)
+· Procedimiento: Ejecutar blanco a brillo 5, 15 y 31.
+· Criterio de éxito: Escala de brillo visible y uniforme en todos los LEDs (LEDS_NUM = número real de LEDs).</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="__P-PcPFfEfGtl8KTHs6t6Q" name="ACT-LED-03_Apagado">
+            <ownedComment xmi:type="uml:Comment" xmi:id="__P-PcfFfEfGtl8KTHs6t6Q">
+              <body>· Configuración: Test_SPI
+· Instrumentación: Tira SK9822 (inspección visual)
+· Procedimiento: Observar el paso final (0,0,0,0) y el ciclo completo.
+· Criterio de éxito: Tira completamente apagada; sin parpadeos ni LED extra encendido al final.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_CLoIQPFgEfGtl8KTHs6t6Q" name="ACT-VEN-01_Señal_PWM">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_CLoIQfFgEfGtl8KTHs6t6Q">
+              <body>· Configuración: Test_PWM (escalón cada 3 s)
+· Instrumentación: Osciloscopio en RC2 (pin 13)
+· Procedimiento: Medir la frecuencia y el ciclo de trabajo en cada escalón 0-25-50-75-100 %.
+· Criterio de éxito: 24,9 kHz constantes (periodo 40,1 µs, PR2 = 73); 0 % = 0 V fijo; 10,0 / 20,1 / 30,1 µs en alto; 100 % = 5 V fijo.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_Gr2LIPFgEfGtl8KTHs6t6Q" name="ACT-VEN-02_Motor">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_Gr2LIfFgEfGtl8KTHs6t6Q">
+              <body>· Configuración: Test_PWM
+· Instrumentación: Ventilador conectado al CA (inspección visual/auditiva)
+· Procedimiento: Observar el motor durante el barrido de 0 % a 100 %.
+· Criterio de éxito: Parado en 0 %, arranque limpio y aceleración progresiva hasta 100 %.</body>
+            </ownedComment>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Activity" xmi:id="_Kx-TAPFgEfGtl8KTHs6t6Q" name="ACT-VEN-03_Ordenes_UART">
+            <ownedComment xmi:type="uml:Comment" xmi:id="_Kx-TAfFgEfGtl8KTHs6t6Q">
+              <body>· Configuración: Test_Protocol, terminal en HEX
+· Instrumentación: FTDI + terminal serie + ventilador
+· Procedimiento: Enviar AA 01 04 64 00 00 (100 %), AA 01 04 78 00 00 (120 %) y una ráfaga rápida 0 % ↔ 100 %.
+· Criterio de éxito: 100 % se aplica; 120 % se descarta sin cambios; la ráfaga no produce bloqueos.</body>
+            </ownedComment>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_x5Z_wPDXEfGinNWKcA7vrQ" name="Bloque3_SW">
+          <packagedElement xmi:type="uml:Package" xmi:id="_56C_8PDYEfGinNWKcA7vrQ" name="Caja negra">
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cl569781a6447c4178841f" name="PG-01_Primer_Encendido">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_cl0f0033a4492d4dcdbb75">
+                <body>· Configuración: EEPROM borrada con PICkit; SMA-LAMP conectada al CA
+· Instrumentación: CA + tira LED + ventilador (inspección visual)
+· Procedimiento: Alimentar SMA-LAMP por primera vez tras borrar la EEPROM.
+· Criterio de éxito: Luz blanca (255,255,255) a brillo 16/31 y ventilador al 0 %.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cld05c46a75d4848f5b442" name="PG-02_Arranque_SMA_COMP">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_cl8be4a8ed5646412a8583">
+                <body>· Configuración: default (producción); SMA-LAMP encendida antes que SMA-COMP
+· Instrumentación: CA + FTDI + SMA-COMP en el PC
+· Procedimiento: Arrancar SMA-LAMP y después SMA-COMP; observar los sensores y el CO2 durante el calentamiento del iAQ-Core.
+· Criterio de éxito: Los sensores aparecen en menos de ~1 s; el CO2 llega como 0xFFFF (centinela) hasta que el iAQ-Core entrega PPM.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cl20a53abfa8274b5eb08e" name="PG-03_Persistencia_Configuracion">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_cle9e03b30be4e4e5db30a">
+                <body>· Configuración: default; sistema completo en marcha
+· Instrumentación: CA + FTDI + SMA-COMP + tira LED + ventilador
+· Procedimiento: Fijar desde SMA-COMP un color (p. ej. azul, brillo 20) y ventilador al 60 %, esperar más de 3 s, apagar y volver a encender SMA-LAMP.
+· Criterio de éxito: SMA-LAMP arranca exactamente con el color, el brillo y la velocidad configurados.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_clfb2e294dd54d4eba99e3" name="PG-04_Ruido_Palmada">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_cl950435029ef94bf7bd56">
+                <body>· Configuración: default; ambiente silencioso
+· Instrumentación: CA + FTDI + SMA-COMP
+· Procedimiento: Observar el nivel de ruido en silencio, dar una palmada breve (&lt; 100 ms) y volver al silencio.
+· Criterio de éxito: Silencio = 0; en el segundo de la palmada, categoría máxima alcanzada (1 o 2); en el siguiente, vuelve a 0.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_clb31480729f2c4c5d861b" name="PG-05_Refresco_Sensores_5s">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_cl8ee301522e5b4e9cb634">
+                <body>· Configuración: default; sistema estabilizado (tras el calentamiento del CO2)
+· Instrumentación: CA + FTDI + SMA-COMP + cronómetro
+· Procedimiento: Cronometrar el refresco de CO2, humedad, temperatura e iluminancia aplicando cambios (tapar luz, calentar LM35, exhalar sobre iAQ-Core).
+· Criterio de éxito: Las 4 magnitudes se actualizan cada 5 s con sus unidades: PPM, %, °C entero y lx.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_claf0859f6713f48a88673" name="PG-06_LEDs_Extremos">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_cl40e6020d7f1145e499a7">
+                <body>· Configuración: default; sistema en marcha
+· Instrumentación: CA + FTDI + SMA-COMP + tira LED
+· Procedimiento: Probar desde SMA-COMP R/G/B en 0 y 255 (individuales y combinados) y brillo 0, 15 y 31.
+· Criterio de éxito: La tira cambia en el momento de cada orden; con brillo 0 se apaga por completo.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cl3e4615098e184ad4a5f0" name="PG-07_Ventilador_Escalones">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_cl3c5c02252f9d415cbd8e">
+                <body>· Configuración: default; sistema en marcha
+· Instrumentación: CA + FTDI + SMA-COMP + ventilador
+· Procedimiento: Ajustar el ventilador a 0, 25, 50, 75 y 100 % y hacer un barrido rápido.
+· Criterio de éxito: Velocidad coherente con el porcentaje, parada total en 0 % y sin bloqueos.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_clc8a26aaa1332495f9e94" name="PG-08_Desconexion_SMA_COMP">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_cl3d50aebf71244a80a165">
+                <body>· Configuración: default; lámpara y ventilador activos con SMA-COMP conectado
+· Instrumentación: CA + FTDI + SMA-COMP
+· Procedimiento: Cerrar SMA-COMP o desconectar el cable FTDI durante 1 min y volver a conectar.
+· Criterio de éxito: SMA-LAMP mantiene luz y ventilador; al reconectar, SMA-COMP vuelve a recibir datos y a controlar los actuadores.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cl47b008e86a2d4b6ea1f2" name="PG-09_Apagado_SMA_LAMP">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_cla5dc7aa772e14f07b57c">
+                <body>· Configuración: default; sistema en marcha con lecturas en pantalla
+· Instrumentación: CA + FTDI + SMA-COMP
+· Procedimiento: Quitar la alimentación de SMA-LAMP y modificar los controles de LEDs y ventilador en SMA-COMP.
+· Criterio de éxito: SMA-COMP conserva los últimos datos; los cambios no tienen efecto ni provocan fallos.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cla462d2e1a49b413cbc7c" name="PG-10_Estabilidad_Estres">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_cl498dd9ca5e1a4fe39ff2">
+                <body>· Configuración: default; sistema completo en marcha
+· Instrumentación: CA + FTDI + SMA-COMP + cronómetro
+· Procedimiento: Mantener el sistema 15-30 min enviando ráfagas periódicas de órdenes de LEDs y ventilador.
+· Criterio de éxito: Sin reinicios ni pérdida de sincronización UART; periodos de 1 s y 5 s sostenidos.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl2dbb5d151d4249d0a322" name="PG-01_1" client="_cl569781a6447c4178841f" supplier="_56C_8PDYEfGinNWKcA7vrQ"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl03ce34fe0d444325b6df" name="PG-02_1" client="_cld05c46a75d4848f5b442" supplier="_NAhwMOFEEfGWpbE9pid2Dw"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl092dd35837ab42b7837c" name="PG-02_2" client="_cld05c46a75d4848f5b442" supplier="_e5s38OQHEfGXTo79EyU_Qw"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_claae6d98c18c14125acd2" name="PG-03_1" client="_cl20a53abfa8274b5eb08e" supplier="_NAhwMOFEEfGWpbE9pid2Dw"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cle616dff380ce441b8dfa" name="PG-03_2" client="_cl20a53abfa8274b5eb08e" supplier="_e5s38OQHEfGXTo79EyU_Qw"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl2ed27eea0a444664b302" name="PG-04_1" client="_clfb2e294dd54d4eba99e3" supplier="_NAhwMOFEEfGWpbE9pid2Dw"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_clb7e458bb0d024c5c99dd" name="PG-04_2" client="_clfb2e294dd54d4eba99e3" supplier="_e5s38OQHEfGXTo79EyU_Qw"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl7919343fb1ab46c29c18" name="PG-05_1" client="_clb31480729f2c4c5d861b" supplier="_NAhwMOFEEfGWpbE9pid2Dw"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_clf121f619349741f597aa" name="PG-05_2" client="_clb31480729f2c4c5d861b" supplier="_e5s38OQHEfGXTo79EyU_Qw"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl55ac8e0d510841dc87bf" name="PG-06_1" client="_claf0859f6713f48a88673" supplier="_NAhwMOFEEfGWpbE9pid2Dw"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl513f08c1859643e686bd" name="PG-06_2" client="_claf0859f6713f48a88673" supplier="_e5s38OQHEfGXTo79EyU_Qw"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl76e20093f83e40529ad6" name="PG-07_1" client="_cl3e4615098e184ad4a5f0" supplier="_NAhwMOFEEfGWpbE9pid2Dw"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_clb58d8cad93ca436091c3" name="PG-07_2" client="_cl3e4615098e184ad4a5f0" supplier="_e5s38OQHEfGXTo79EyU_Qw"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl56e73c5997dc41a495cc" name="PG-08_1" client="_clc8a26aaa1332495f9e94" supplier="_NAhwMOFEEfGWpbE9pid2Dw"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_clfecfe3e84e6747449e6d" name="PG-08_2" client="_clc8a26aaa1332495f9e94" supplier="_e5s38OQHEfGXTo79EyU_Qw"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl6b0560cbdde246c49baf" name="PG-09_1" client="_cl47b008e86a2d4b6ea1f2" supplier="_NAhwMOFEEfGWpbE9pid2Dw"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl14c6cfaf271f4c139cdf" name="PG-09_2" client="_cl47b008e86a2d4b6ea1f2" supplier="_e5s38OQHEfGXTo79EyU_Qw"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_clfd6f6c572e8643bcb393" name="PG-10_1" client="_cla462d2e1a49b413cbc7c" supplier="_NAhwMOFEEfGWpbE9pid2Dw"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_clfced8a0a217d4b0f9e3e" name="PG-10_2" client="_cla462d2e1a49b413cbc7c" supplier="_e5s38OQHEfGXTo79EyU_Qw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Package" xmi:id="_-JbxgPDYEfGinNWKcA7vrQ" name="Caja Blanca">
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cl01f521db0dba482cb5fb" name="SW-CB-01_Blink_Reloj">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_cl7da5aeb5c0cb4953ae61">
+                <body>· Configuración: Test_Blink
+· Instrumentación: Osciloscopio en RB0 (pin 21)
+· Procedimiento: Cargar Test_Blink, que conmuta RB0 con __delay_ms(500), y medir la señal.
+· Criterio de éxito: Onda cuadrada de 1,00 Hz, que confirma el cristal de 7,3728 MHz y los configuration bits (con 20 MHz se vería ~2,7 Hz).</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cl71babc38bb68447a8e61" name="SW-CB-02_Timer_10ms">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_clf77fb081fb7f4414ba25">
+                <body>· Configuración: Test_Timer
+· Instrumentación: Osciloscopio en RB0 (y Stopwatch del simulador)
+· Procedimiento: Timer1 con recarga 0xB800 (18432 ciclos); RB0 conmuta en cada tick.
+· Criterio de éxito: Onda de 50 Hz con semiperiodo 10,0 ms ± 1 %, estable y sin derivas.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cl1bbf91749e3849489098" name="SW-CB-03_UART_Buffers">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_clf2104964ef384bf2ac08">
+                <body>· Configuración: Test_UART, terminal a 9600 bps 8N1
+· Instrumentación: Cable FTDI TTL-232R-RPi + terminal serie
+· Procedimiento: EUSART con SPBRG = 47 y buffers circulares: enviar trama cada 1 s y hacer eco de ráfagas de 16-32 bytes desde el PC.
+· Criterio de éxito: Llega AA 01 06 19 00 00 cada 1 s; eco sin pérdidas ni bloqueo por OERR/FERR.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_clb8377c76747e4ce1bf30" name="SW-CB-04_PWM_Ventilador">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_clfa82e0932854434295cf">
+                <body>· Configuración: Test_PWM
+· Instrumentación: Osciloscopio en RC2 + ventilador (ver ACT-VEN-01/02)
+· Procedimiento: drv_pwm + srv_ventilador: barrido 0..100 % con escalón cada 3 s.
+· Criterio de éxito: Frecuencia y ciclo de trabajo correctos en cada escalón.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cl89e939a524af4359b8f5" name="SW-CB-05_SPI_LEDs">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_cldfb2987dd1cc4e90bee3">
+                <body>· Configuración: Test_SPI
+· Instrumentación: Tira SK9822 (ver ACT-LED-01..03)
+· Procedimiento: SPI software en RC0/RC1 + srv_leds: secuencia de 7 pasos, uno por segundo.
+· Criterio de éxito: Colores y brillos correctos en cada paso.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cl0779e1e57ce340f2b73b" name="SW-CB-06_ADC_Analogicos">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_cl77cc452b78434703acee">
+                <body>· Configuración: Test_ADC, consola a 9600 bps 8N1
+· Instrumentación: CA + FTDI + terminal serie
+· Procedimiento: drv_adc (Fosc/16, TAD = 2,17 µs) + servicios analógicos: imprimir R, T y H cada 1 s.
+· Criterio de éxito: Línea R:… T:… H:… cada 1 s, sin diafonía entre AN0/AN1/AN2 (T_ACQ = 20 µs).</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cla345639fe3004c07a77d" name="SW-CB-07_I2C_Sensores">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_clb270a7a2cbdd4f15b849">
+                <body>· Configuración: Test_I2C, consola a 9600 bps 8N1
+· Instrumentación: CA + FTDI + terminal serie
+· Procedimiento: drv_i2c (timeout y liberación del bus) + srv_luminosidad + srv_co2: escaneo y lectura periódica.
+· Criterio de éxito: Consola I2C 0x10:1 0x5A:1 y línea LX:… CO2:… ST:… cada 1 s.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cld625a1ab1e9b4c0092d9" name="SW-CB-08_EEPROM_Persistencia">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_claa6e5c3be35f46de869e">
+                <body>· Configuración: Test_EEPROM, consola a 9600 bps 8N1
+· Instrumentación: FTDI + terminal serie + corte de alimentación
+· Procedimiento: drv_eeprom + srv_persistencia: arrancar, esperar el guardado, quitar la alimentación 10 s y volver a arrancar.
+· Criterio de éxito: A los ~2,5 s SAVE:OK R10 G20 B30 L25 V60; tras el corte, la primera línea es EEP:VAL R10 G20 B30 L25 V60.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cl8d45ce92acc14d239e7a" name="SW-CB-09_Parser_Protocolo">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_cl7d59d1bc6dbd45339081">
+                <body>· Configuración: Test_Protocol, terminal en HEX
+· Instrumentación: FTDI + terminal serie + tira LED + ventilador
+· Procedimiento: Enviar tramas válidas (LEDs y ventilador 50 %), inválidas (basura, longitud, CRC, fuera de rango) y una trama cortada seguida de pausa > 250 ms y trama válida.
+· Criterio de éxito: Las válidas se aplican al instante; las inválidas se descartan; el timeout de 200 ms devuelve la FSM a FSM_ESPERA_CABECERA.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cl5b5e0a42cec34b28a2f3" name="SW-CB-10_WCET_Planificador">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_clcf256e01c0bd44d4b571">
+                <body>· Configuración: default con DEBUG_WCET_HABILITADO=1
+· Instrumentación: Osciloscopio en RB0 con persistencia infinita
+· Procedimiento: Ejecutar con sensores activos y órdenes UART frecuentes, midiendo el pulso del planificador.
+· Criterio de éxito: Pulso &lt; 10 ms (objetivo &lt; 5 ms) también en los ticks 490..493 y 499; periodo de 10 ms estable.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cl75d21d9d43a248c88f9c" name="SW-CB-11_Persistencia_Diferida">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_cl3bb74710de254a55ac86">
+                <body>· Configuración: default
+· Instrumentación: FTDI + terminal serie + corte de alimentación
+· Procedimiento: Enviar 20 órdenes 0x05 seguidas en &lt; 2 s y después cortar la alimentación.
+· Criterio de éxito: Un único ciclo de guardado 2 s después de la última orden (≤ 8 bytes); tras el corte se restaura la última orden.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cle06070e9825347968cb5" name="SW-CB-12_Banco_Pruebas_PC">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_cl75fcfac6f66c4d4d8df8">
+                <body>· Configuración: Banco de pruebas en PC (make -C tests/host -f pruebas.mk)
+· Instrumentación: PC con gcc + hardware simulado
+· Procedimiento: Compilar y ejecutar el firmware real sobre el hardware simulado.
+· Criterio de éxito: RESULTADO: 74 comprobaciones, 0 fallos; las 9 configuraciones TEST_* compilan.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Activity" xmi:id="_cl4a6013b728444e30860e" name="SW-CB-13_Compilacion_XC8">
+              <ownedComment xmi:type="uml:Comment" xmi:id="_cl018c8c41b34a4c7a9719">
+                <body>· Configuración: default (producción) y las 9 Test_*
+· Instrumentación: MPLAB X + XC8 v3.10
+· Procedimiento: Compilar todas las configuraciones y anotar Flash, RAM y profundidad de pila.
+· Criterio de éxito: 0 errores; Flash &lt; 5000/8192 palabras, RAM &lt; 260/368 B; pila ≤ 5; 0 accesos 0xB4.</body>
+              </ownedComment>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl023acd0df6944a9e8658" name="SW-CB-01_1" client="_cl01f521db0dba482cb5fb" supplier="_iCmykODmEfGjwZKWB9dmzA"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_clb12fb362788c4c2bb08f" name="SW-CB-02_1" client="_cl71babc38bb68447a8e61" supplier="_gqcr0OXTEfGVfKuTIsW46w"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_clc733ba74e8264ff1a2cd" name="SW-CB-03_1" client="_cl1bbf91749e3849489098" supplier="_wcUCEOXTEfGVfKuTIsW46w"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl5b3450d752274b8db332" name="SW-CB-03_2" client="_cl1bbf91749e3849489098" supplier="_2tT0gOE9EfG2url-E7TQYQ"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl900ddb8694244e2e83c0" name="SW-CB-04_1" client="_clb8377c76747e4ce1bf30" supplier="_U21McOXWEfGVfKuTIsW46w"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_clcc321841ac1244d6a753" name="SW-CB-04_2" client="_clb8377c76747e4ce1bf30" supplier="_HC0tQOUWEfGZ-4GjtjkOzg"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_clafeadf1999cd45dc831a" name="SW-CB-05_1" client="_cl89e939a524af4359b8f5" supplier="_-JbxgPDYEfGinNWKcA7vrQ"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl991c7cafb964405695f6" name="SW-CB-05_2" client="_cl89e939a524af4359b8f5" supplier="_GzpBwOUWEfGZ-4GjtjkOzg"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl4d3bb18969df4963b377" name="SW-CB-06_1" client="_cl0779e1e57ce340f2b73b" supplier="_-i668OXUEfGVfKuTIsW46w"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl9ca2f5d2569f4469a871" name="SW-CB-06_2" client="_cl0779e1e57ce340f2b73b" supplier="_SkIUoOUTEfGZ-4GjtjkOzg"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl6ff707c987084dff8460" name="SW-CB-06_3" client="_cl0779e1e57ce340f2b73b" supplier="_3O7BkOUTEfGZ-4GjtjkOzg"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl4d82ccc7740f4b6bbf77" name="SW-CB-06_4" client="_cl0779e1e57ce340f2b73b" supplier="_F8nlEOUUEfGZ-4GjtjkOzg"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_clb1b1746cb352470ab9c6" name="SW-CB-07_1" client="_cla345639fe3004c07a77d" supplier="_bAGGMOXVEfGVfKuTIsW46w"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl7b485775741e4ae086f0" name="SW-CB-07_2" client="_cla345639fe3004c07a77d" supplier="_UOzRQOUUEfGZ-4GjtjkOzg"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl52e1b6ade9d3433fb08a" name="SW-CB-07_3" client="_cla345639fe3004c07a77d" supplier="_gCGgMOUUEfGZ-4GjtjkOzg"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl5b24c1052b384f8da17b" name="SW-CB-08_1" client="_cld625a1ab1e9b4c0092d9" supplier="_g4Q-AOXWEfGVfKuTIsW46w"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl6bdb128ed9d14421928e" name="SW-CB-08_2" client="_cld625a1ab1e9b4c0092d9" supplier="_TWb_gOUMEfGZ-4GjtjkOzg"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl22ad8d3ad6d549f483e0" name="SW-CB-09_1" client="_cl8d45ce92acc14d239e7a" supplier="_RPoEAOUMEfGZ-4GjtjkOzg"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl80d21946ee7548a0b9bd" name="SW-CB-09_2" client="_cl8d45ce92acc14d239e7a" supplier="_wcUCEOXTEfGVfKuTIsW46w"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl0355e2767ee5491cab5b" name="SW-CB-10_1" client="_cl5b5e0a42cec34b28a2f3" supplier="_Y4sV4OUGEfGZ-4GjtjkOzg"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cld061313982ca444f8952" name="SW-CB-11_1" client="_cl75d21d9d43a248c88f9c" supplier="_TWb_gOUMEfGZ-4GjtjkOzg"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl10298ed66ce04ef3b512" name="SW-CB-11_2" client="_cl75d21d9d43a248c88f9c" supplier="_Y4sV4OUGEfGZ-4GjtjkOzg"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cl21be90abf637403daa0e" name="SW-CB-12_1" client="_cle06070e9825347968cb5" supplier="_za5JkOUDEfGZ-4GjtjkOzg"/>
+            <packagedElement xmi:type="uml:Abstraction" xmi:id="_cld7506816c6614a34b8df" name="SW-CB-13_1" client="_cl4a6013b728444e30860e" supplier="_za5JkOUDEfGZ-4GjtjkOzg"/>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
       <packagedElement xmi:type="uml:Package" xmi:id="_NXgkAOQ9EfGccdlIfe415g" name="Types">
         <packagedElement xmi:type="uml:DataType" xmi:id="_Y7dvYOQ9EfGccdlIfe415g" name="uint8_t"/>
         <packagedElement xmi:type="uml:DataType" xmi:id="_3IIBoORFEfGvR5JVEPWzwg" name="uint16_t">
@@ -2048,4 +2588,153 @@ inicializarSensoresYActuadores()</body>
   <Requirements:Satisfy xmi:id="_VAQecOvaEfGgNYxonTvVzw" base_DirectedRelationship="_VANbIOvaEfGgNYxonTvVzw" base_Abstraction="_VANbIOvaEfGgNYxonTvVzw"/>
   <Requirements:Satisfy xmi:id="_Vi6fkOvaEfGgNYxonTvVzw" base_DirectedRelationship="_Vi3cQOvaEfGgNYxonTvVzw" base_Abstraction="_Vi3cQOvaEfGgNYxonTvVzw"/>
   <Requirements:Satisfy xmi:id="_WP79oOvaEfGgNYxonTvVzw" base_DirectedRelationship="_WP46UOvaEfGgNYxonTvVzw" base_Abstraction="_WP46UOvaEfGgNYxonTvVzw"/>
+  <Requirements:TestCase xmi:id="_fNGmwPDZEfGinNWKcA7vrQ" base_Behavior="_ct0g4PDZEfGinNWKcA7vrQ"/>
+  <Requirements:TestCase xmi:id="_4-mZcPDaEfGinNWKcA7vrQ" base_Behavior="_4-jWIPDaEfGinNWKcA7vrQ"/>
+  <Requirements:TestCase xmi:id="_CAyysPDbEfGinNWKcA7vrQ" base_Behavior="_CAt6MPDbEfGinNWKcA7vrQ"/>
+  <Requirements:TestCase xmi:id="_iLtbAPDbEfGinNWKcA7vrQ" base_Behavior="_iLq-wPDbEfGinNWKcA7vrQ"/>
+  <Requirements:TestCase xmi:id="_l9BwgPDbEfGinNWKcA7vrQ" base_Behavior="_l8-tMPDbEfGinNWKcA7vrQ"/>
+  <Requirements:TestCase xmi:id="_qTFx0PDbEfGinNWKcA7vrQ" base_Behavior="_qTDVkPDbEfGinNWKcA7vrQ"/>
+  <Requirements:TestCase xmi:id="_uhg6EPDbEfGinNWKcA7vrQ" base_Behavior="_uhd2wPDbEfGinNWKcA7vrQ"/>
+  <Requirements:TestCase xmi:id="_ywbxkPDbEfGinNWKcA7vrQ" base_Behavior="_ywYuQPDbEfGinNWKcA7vrQ"/>
+  <Requirements:TestCase xmi:id="_3ezlMPDbEfGinNWKcA7vrQ" base_Behavior="_3ewh4PDbEfGinNWKcA7vrQ"/>
+  <Requirements:TestCase xmi:id="_9_IeoPDbEfGinNWKcA7vrQ" base_Behavior="_9_GCYPDbEfGinNWKcA7vrQ"/>
+  <Requirements:TestCase xmi:id="_IKiisPDcEfGinNWKcA7vrQ" base_Behavior="_IKffYPDcEfGinNWKcA7vrQ"/>
+  <Requirements:TestCase xmi:id="_Ou4ZcPDcEfGinNWKcA7vrQ" base_Behavior="_Ou1WIPDcEfGinNWKcA7vrQ"/>
+  <Requirements:Trace xmi:id="_1DkKcPDeEfGinNWKcA7vrQ" base_DirectedRelationship="_1DWIAPDeEfGinNWKcA7vrQ" base_Abstraction="_1DWIAPDeEfGinNWKcA7vrQ"/>
+  <Requirements:Trace xmi:id="_8o6yQPDeEfGinNWKcA7vrQ" base_DirectedRelationship="_8ot98PDeEfGinNWKcA7vrQ" base_Abstraction="_8ot98PDeEfGinNWKcA7vrQ"/>
+  <Requirements:Trace xmi:id="_9NzoAPDeEfGinNWKcA7vrQ" base_DirectedRelationship="_9NvWkPDeEfGinNWKcA7vrQ" base_Abstraction="_9NvWkPDeEfGinNWKcA7vrQ"/>
+  <Requirements:Trace xmi:id="_9s8bEPDeEfGinNWKcA7vrQ" base_DirectedRelationship="_9sz4MPDeEfGinNWKcA7vrQ" base_Abstraction="_9sz4MPDeEfGinNWKcA7vrQ"/>
+  <Requirements:Trace xmi:id="_-edXkPDeEfGinNWKcA7vrQ" base_DirectedRelationship="_-eTmkPDeEfGinNWKcA7vrQ" base_Abstraction="_-eTmkPDeEfGinNWKcA7vrQ"/>
+  <Requirements:Trace xmi:id="__EeOsPDeEfGinNWKcA7vrQ" base_DirectedRelationship="__ET2oPDeEfGinNWKcA7vrQ" base_Abstraction="__ET2oPDeEfGinNWKcA7vrQ"/>
+  <Requirements:Trace xmi:id="__wFXgPDeEfGinNWKcA7vrQ" base_DirectedRelationship="__v6_cPDeEfGinNWKcA7vrQ" base_Abstraction="__v6_cPDeEfGinNWKcA7vrQ"/>
+  <Requirements:Trace xmi:id="_AV2-EPDfEfGinNWKcA7vrQ" base_DirectedRelationship="_AVvCQPDfEfGinNWKcA7vrQ" base_Abstraction="_AVvCQPDfEfGinNWKcA7vrQ"/>
+  <Requirements:Trace xmi:id="_BBq7MPDfEfGinNWKcA7vrQ" base_DirectedRelationship="_BBhxQPDfEfGinNWKcA7vrQ" base_Abstraction="_BBhxQPDfEfGinNWKcA7vrQ"/>
+  <Requirements:Trace xmi:id="_BiB2QPDfEfGinNWKcA7vrQ" base_DirectedRelationship="_Bh4FQPDfEfGinNWKcA7vrQ" base_Abstraction="_Bh4FQPDfEfGinNWKcA7vrQ"/>
+  <Requirements:Trace xmi:id="_CQpPwPDfEfGinNWKcA7vrQ" base_DirectedRelationship="_CQgF0PDfEfGinNWKcA7vrQ" base_Abstraction="_CQgF0PDfEfGinNWKcA7vrQ"/>
+  <Requirements:Trace xmi:id="_DYtrEPDfEfGinNWKcA7vrQ" base_DirectedRelationship="_DYpZoPDfEfGinNWKcA7vrQ" base_Abstraction="_DYpZoPDfEfGinNWKcA7vrQ"/>
+  <Requirements:Trace xmi:id="_cle4789af088054725bb56" base_DirectedRelationship="_cld69defbdab5d4f489725" base_Abstraction="_cld69defbdab5d4f489725"/>
+  <Requirements:Trace xmi:id="_cl9d7b691f062f4188a809" base_DirectedRelationship="_clf6d2505f25af4adc82c4" base_Abstraction="_clf6d2505f25af4adc82c4"/>
+  <Requirements:Trace xmi:id="_cl8879fb7cfce04ea898f6" base_DirectedRelationship="_clbcf3464cee144043a22e" base_Abstraction="_clbcf3464cee144043a22e"/>
+  <Requirements:Trace xmi:id="_cld637cf1061e142b5b678" base_DirectedRelationship="_cl8a1ceeab8d52483d9c12" base_Abstraction="_cl8a1ceeab8d52483d9c12"/>
+  <Requirements:Trace xmi:id="_cldb23240b722a4004817c" base_DirectedRelationship="_cle643ed8ab21b43bbb6fd" base_Abstraction="_cle643ed8ab21b43bbb6fd"/>
+  <Requirements:Trace xmi:id="_clfd2f7b1f4a814d2db3bd" base_DirectedRelationship="_cl912d5f2a4d4c45b482cd" base_Abstraction="_cl912d5f2a4d4c45b482cd"/>
+  <Requirements:Trace xmi:id="_cl4e1fa45f4c6d4199ba66" base_DirectedRelationship="_cl9036d3ee54af4c90b56b" base_Abstraction="_cl9036d3ee54af4c90b56b"/>
+  <Requirements:Trace xmi:id="_cl019438c58bbb468b9936" base_DirectedRelationship="_cl882e412ecfa0424d857a" base_Abstraction="_cl882e412ecfa0424d857a"/>
+  <Requirements:Trace xmi:id="_clfa084a77b6af49969cec" base_DirectedRelationship="_clbb65563660a84900bbc1" base_Abstraction="_clbb65563660a84900bbc1"/>
+  <Requirements:Trace xmi:id="_cl630668fe2472474e9232" base_DirectedRelationship="_cl8eaf89e33fe84930bd20" base_Abstraction="_cl8eaf89e33fe84930bd20"/>
+  <Requirements:Trace xmi:id="_clbaf5c9058e2d4457a370" base_DirectedRelationship="_cl5d291e1ac4a645b59c58" base_Abstraction="_cl5d291e1ac4a645b59c58"/>
+  <Requirements:Trace xmi:id="_cle661e9f2973341d0be22" base_DirectedRelationship="_cl6a194f62e4ec4ea780d0" base_Abstraction="_cl6a194f62e4ec4ea780d0"/>
+  <Requirements:Trace xmi:id="_cl8e73f36b6738496d8a3f" base_DirectedRelationship="_cle986ab7ea1694883a112" base_Abstraction="_cle986ab7ea1694883a112"/>
+  <Requirements:Trace xmi:id="_cl8bb91639a317469ea97d" base_DirectedRelationship="_cl139820fab70142b3bbf8" base_Abstraction="_cl139820fab70142b3bbf8"/>
+  <Requirements:Trace xmi:id="_cld8add3ee8c134b11a8a6" base_DirectedRelationship="_clec4dfb7455fe47df99f1" base_Abstraction="_clec4dfb7455fe47df99f1"/>
+  <Requirements:Trace xmi:id="_cl0b7c9476eda34ad090b4" base_DirectedRelationship="_cl1e46d1155c9748f4823b" base_Abstraction="_cl1e46d1155c9748f4823b"/>
+  <Requirements:Trace xmi:id="_cl8fc35fbe1c6245c1b6ec" base_DirectedRelationship="_cl6c03f948a9f543d49475" base_Abstraction="_cl6c03f948a9f543d49475"/>
+  <Requirements:Trace xmi:id="_cl56ea3c508cf34703a1bb" base_DirectedRelationship="_cla191ecfcf33e42c8963f" base_Abstraction="_cla191ecfcf33e42c8963f"/>
+  <Requirements:Trace xmi:id="_clc78904a21fea48ae82d1" base_DirectedRelationship="_cl3e1d3d51cdf545f090df" base_Abstraction="_cl3e1d3d51cdf545f090df"/>
+  <Requirements:Trace xmi:id="_cl52206121458f4a668a67" base_DirectedRelationship="_cld0ebb30be24c40a8b0ac" base_Abstraction="_cld0ebb30be24c40a8b0ac"/>
+  <Requirements:Trace xmi:id="_cl0374e57630454f6987ea" base_DirectedRelationship="_cl8ee017efa705419fbcb6" base_Abstraction="_cl8ee017efa705419fbcb6"/>
+  <Requirements:Trace xmi:id="_cl21a905bd90f04ee38fa4" base_DirectedRelationship="_cl9bfb40887171442387e9" base_Abstraction="_cl9bfb40887171442387e9"/>
+  <Requirements:Trace xmi:id="_clc7073dc76250471986c1" base_DirectedRelationship="_cla5ebdc7eb4984e3ca23b" base_Abstraction="_cla5ebdc7eb4984e3ca23b"/>
+  <Requirements:Trace xmi:id="_cl795b10c847c04ed98076" base_DirectedRelationship="_cle1e1fc43ef554d2d9c3e" base_Abstraction="_cle1e1fc43ef554d2d9c3e"/>
+  <Requirements:Trace xmi:id="_cl131fb0127b904986b772" base_DirectedRelationship="_cl3a3961f7a7b84a0ea26f" base_Abstraction="_cl3a3961f7a7b84a0ea26f"/>
+  <Requirements:Trace xmi:id="_cl1d21ab2dc2ee42389db0" base_DirectedRelationship="_cl74184a99ad2743f88bea" base_Abstraction="_cl74184a99ad2743f88bea"/>
+  <Requirements:Trace xmi:id="_cl850b16b3b3ec404b873c" base_DirectedRelationship="_cld3b473beaeba41ad92f1" base_Abstraction="_cld3b473beaeba41ad92f1"/>
+  <Requirements:Trace xmi:id="_cl561601b9cdf64090a1f4" base_DirectedRelationship="_cl0d8d9b3de3964b35939c" base_Abstraction="_cl0d8d9b3de3964b35939c"/>
+  <Requirements:Trace xmi:id="_clfa5a0d4c082e45709c90" base_DirectedRelationship="_cl0329974ecc7b4e9b9dfd" base_Abstraction="_cl0329974ecc7b4e9b9dfd"/>
+  <Requirements:Trace xmi:id="_cl53c3e2e52c1b46e99c4d" base_DirectedRelationship="_cl4ca1bd48afcb4efa8bbb" base_Abstraction="_cl4ca1bd48afcb4efa8bbb"/>
+  <Requirements:Trace xmi:id="_cl98a9b599017549bcbae2" base_DirectedRelationship="_cl99e697cd7d8748e08d6c" base_Abstraction="_cl99e697cd7d8748e08d6c"/>
+  <Requirements:Trace xmi:id="_cldf3fa22f2f4240f68b29" base_DirectedRelationship="_cl7bcd8e5c3eae47b686f9" base_Abstraction="_cl7bcd8e5c3eae47b686f9"/>
+  <Requirements:Trace xmi:id="_cl7016878d9a314f288ec1" base_DirectedRelationship="_clc61a3d89e7a246f6a7ba" base_Abstraction="_clc61a3d89e7a246f6a7ba"/>
+  <Requirements:Trace xmi:id="_clb32e8d7646be498f81b9" base_DirectedRelationship="_cl4454630b5c6e40d78bae" base_Abstraction="_cl4454630b5c6e40d78bae"/>
+  <Requirements:Trace xmi:id="_clf921b67aa3df410daf19" base_DirectedRelationship="_cla77cb2d93e354c839c07" base_Abstraction="_cla77cb2d93e354c839c07"/>
+  <Requirements:Trace xmi:id="_clb48316c3acf542de8a02" base_DirectedRelationship="_clc1ebbaa94a314782b844" base_Abstraction="_clc1ebbaa94a314782b844"/>
+  <Requirements:Trace xmi:id="_clc9aec3bca50a40bf89fd" base_DirectedRelationship="_cl5b35a8567b244630a957" base_Abstraction="_cl5b35a8567b244630a957"/>
+  <Requirements:Trace xmi:id="_cl0ed7fbcba3ab4bf39051" base_DirectedRelationship="_cl06d1e74f89ff41789eaa" base_Abstraction="_cl06d1e74f89ff41789eaa"/>
+  <Requirements:Trace xmi:id="_cl80f9641cdd9e4e6783c9" base_DirectedRelationship="_cl6d2ee34578ed4ec6937e" base_Abstraction="_cl6d2ee34578ed4ec6937e"/>
+  <Requirements:Trace xmi:id="_cl5eaac725653b47ee804d" base_DirectedRelationship="_clf10b3b00976647389928" base_Abstraction="_clf10b3b00976647389928"/>
+  <Requirements:Trace xmi:id="_cl9d23d0812d2c4d17b05e" base_DirectedRelationship="_cl2dbb5d151d4249d0a322" base_Abstraction="_cl2dbb5d151d4249d0a322"/>
+  <Requirements:Trace xmi:id="_cl98f9818652894fdbb899" base_DirectedRelationship="_cl03ce34fe0d444325b6df" base_Abstraction="_cl03ce34fe0d444325b6df"/>
+  <Requirements:Trace xmi:id="_clbe3d9a6dcd7444fdb014" base_DirectedRelationship="_cl092dd35837ab42b7837c" base_Abstraction="_cl092dd35837ab42b7837c"/>
+  <Requirements:Trace xmi:id="_cl2c6e1773a2504a918187" base_DirectedRelationship="_claae6d98c18c14125acd2" base_Abstraction="_claae6d98c18c14125acd2"/>
+  <Requirements:Trace xmi:id="_cl9073346332384992a84f" base_DirectedRelationship="_cle616dff380ce441b8dfa" base_Abstraction="_cle616dff380ce441b8dfa"/>
+  <Requirements:Trace xmi:id="_clc0094c7493ab44669f48" base_DirectedRelationship="_cl2ed27eea0a444664b302" base_Abstraction="_cl2ed27eea0a444664b302"/>
+  <Requirements:Trace xmi:id="_cl7eee2432750f4a2e826d" base_DirectedRelationship="_clb7e458bb0d024c5c99dd" base_Abstraction="_clb7e458bb0d024c5c99dd"/>
+  <Requirements:Trace xmi:id="_cl98210afec76e41bdaa7d" base_DirectedRelationship="_cl7919343fb1ab46c29c18" base_Abstraction="_cl7919343fb1ab46c29c18"/>
+  <Requirements:Trace xmi:id="_cl49a469b99d3a4eadb129" base_DirectedRelationship="_clf121f619349741f597aa" base_Abstraction="_clf121f619349741f597aa"/>
+  <Requirements:Trace xmi:id="_clfe8766f7c0534e4c9c1f" base_DirectedRelationship="_cl55ac8e0d510841dc87bf" base_Abstraction="_cl55ac8e0d510841dc87bf"/>
+  <Requirements:Trace xmi:id="_clb5f2f7e7b3eb4ea8bdc0" base_DirectedRelationship="_cl513f08c1859643e686bd" base_Abstraction="_cl513f08c1859643e686bd"/>
+  <Requirements:Trace xmi:id="_cl4cbc0e8c16cc46a9a6bc" base_DirectedRelationship="_cl76e20093f83e40529ad6" base_Abstraction="_cl76e20093f83e40529ad6"/>
+  <Requirements:Trace xmi:id="_clf8bb64d694e24ccaad25" base_DirectedRelationship="_clb58d8cad93ca436091c3" base_Abstraction="_clb58d8cad93ca436091c3"/>
+  <Requirements:Trace xmi:id="_cl1e0c6800cb18434ca4ac" base_DirectedRelationship="_cl56e73c5997dc41a495cc" base_Abstraction="_cl56e73c5997dc41a495cc"/>
+  <Requirements:Trace xmi:id="_cl7047f7305a45499488a7" base_DirectedRelationship="_clfecfe3e84e6747449e6d" base_Abstraction="_clfecfe3e84e6747449e6d"/>
+  <Requirements:Trace xmi:id="_clc5ed224237584a1e97e7" base_DirectedRelationship="_cl6b0560cbdde246c49baf" base_Abstraction="_cl6b0560cbdde246c49baf"/>
+  <Requirements:Trace xmi:id="_cl66d6d7a8cd42464cba0a" base_DirectedRelationship="_cl14c6cfaf271f4c139cdf" base_Abstraction="_cl14c6cfaf271f4c139cdf"/>
+  <Requirements:Trace xmi:id="_cld9afdcb701f242a6871c" base_DirectedRelationship="_clfd6f6c572e8643bcb393" base_Abstraction="_clfd6f6c572e8643bcb393"/>
+  <Requirements:Trace xmi:id="_cl9b01408f30384e9aac0e" base_DirectedRelationship="_clfced8a0a217d4b0f9e3e" base_Abstraction="_clfced8a0a217d4b0f9e3e"/>
+  <Requirements:Trace xmi:id="_cl251818ffdee54e34ad60" base_DirectedRelationship="_cl023acd0df6944a9e8658" base_Abstraction="_cl023acd0df6944a9e8658"/>
+  <Requirements:Trace xmi:id="_clbd8714c195764bbc9869" base_DirectedRelationship="_clb12fb362788c4c2bb08f" base_Abstraction="_clb12fb362788c4c2bb08f"/>
+  <Requirements:Trace xmi:id="_cl7306f9e34af34e00bf63" base_DirectedRelationship="_clc733ba74e8264ff1a2cd" base_Abstraction="_clc733ba74e8264ff1a2cd"/>
+  <Requirements:Trace xmi:id="_cl83f69416c80c4edf8ff9" base_DirectedRelationship="_cl5b3450d752274b8db332" base_Abstraction="_cl5b3450d752274b8db332"/>
+  <Requirements:Trace xmi:id="_cl25ea75964cb1435ea873" base_DirectedRelationship="_cl900ddb8694244e2e83c0" base_Abstraction="_cl900ddb8694244e2e83c0"/>
+  <Requirements:Trace xmi:id="_cl8b31a7709b4d4678b784" base_DirectedRelationship="_clcc321841ac1244d6a753" base_Abstraction="_clcc321841ac1244d6a753"/>
+  <Requirements:Trace xmi:id="_cl3b4a9dc4b23849b190ad" base_DirectedRelationship="_clafeadf1999cd45dc831a" base_Abstraction="_clafeadf1999cd45dc831a"/>
+  <Requirements:Trace xmi:id="_cl5aed041bb26046a09d8e" base_DirectedRelationship="_cl991c7cafb964405695f6" base_Abstraction="_cl991c7cafb964405695f6"/>
+  <Requirements:Trace xmi:id="_cl0688e821fb124cc4959a" base_DirectedRelationship="_cl4d3bb18969df4963b377" base_Abstraction="_cl4d3bb18969df4963b377"/>
+  <Requirements:Trace xmi:id="_cl2fcc2cdb81474f80af9c" base_DirectedRelationship="_cl9ca2f5d2569f4469a871" base_Abstraction="_cl9ca2f5d2569f4469a871"/>
+  <Requirements:Trace xmi:id="_cl87f85689824d4bdf9459" base_DirectedRelationship="_cl6ff707c987084dff8460" base_Abstraction="_cl6ff707c987084dff8460"/>
+  <Requirements:Trace xmi:id="_cl222b86e63e7c432b93f7" base_DirectedRelationship="_cl4d82ccc7740f4b6bbf77" base_Abstraction="_cl4d82ccc7740f4b6bbf77"/>
+  <Requirements:Trace xmi:id="_cl8e42a9d3fec54a9d9518" base_DirectedRelationship="_clb1b1746cb352470ab9c6" base_Abstraction="_clb1b1746cb352470ab9c6"/>
+  <Requirements:Trace xmi:id="_clf7fb155e03d34d7bac99" base_DirectedRelationship="_cl7b485775741e4ae086f0" base_Abstraction="_cl7b485775741e4ae086f0"/>
+  <Requirements:Trace xmi:id="_cl40e538433bd14b6d9db4" base_DirectedRelationship="_cl52e1b6ade9d3433fb08a" base_Abstraction="_cl52e1b6ade9d3433fb08a"/>
+  <Requirements:Trace xmi:id="_cl08c98b1e6f6b42d5a705" base_DirectedRelationship="_cl5b24c1052b384f8da17b" base_Abstraction="_cl5b24c1052b384f8da17b"/>
+  <Requirements:Trace xmi:id="_cld4ed4edb58734a1f96e9" base_DirectedRelationship="_cl6bdb128ed9d14421928e" base_Abstraction="_cl6bdb128ed9d14421928e"/>
+  <Requirements:Trace xmi:id="_cl84b022bed63a4872b5b6" base_DirectedRelationship="_cl22ad8d3ad6d549f483e0" base_Abstraction="_cl22ad8d3ad6d549f483e0"/>
+  <Requirements:Trace xmi:id="_clea50666dd0dc48f789a9" base_DirectedRelationship="_cl80d21946ee7548a0b9bd" base_Abstraction="_cl80d21946ee7548a0b9bd"/>
+  <Requirements:Trace xmi:id="_cl5a04d831b63b40cca89e" base_DirectedRelationship="_cl0355e2767ee5491cab5b" base_Abstraction="_cl0355e2767ee5491cab5b"/>
+  <Requirements:Trace xmi:id="_cl0e5dacb1d08e4de4aa6d" base_DirectedRelationship="_cld061313982ca444f8952" base_Abstraction="_cld061313982ca444f8952"/>
+  <Requirements:Trace xmi:id="_cl9448d61573ac413b9ee4" base_DirectedRelationship="_cl10298ed66ce04ef3b512" base_Abstraction="_cl10298ed66ce04ef3b512"/>
+  <Requirements:Trace xmi:id="_cl41f3c45278a84ae7bd0e" base_DirectedRelationship="_cl21be90abf637403daa0e" base_Abstraction="_cl21be90abf637403daa0e"/>
+  <Requirements:Trace xmi:id="_cl4631d8fd361140a1a3ad" base_DirectedRelationship="_cld7506816c6614a34b8df" base_Abstraction="_cld7506816c6614a34b8df"/>
+  <Requirements:TestCase xmi:id="_cl8b2fe5389a2c48ea8ab5" base_Behavior="_cl01f521db0dba482cb5fb"/>
+  <Requirements:TestCase xmi:id="_cl537999d200fe455c8203" base_Behavior="_cl71babc38bb68447a8e61"/>
+  <Requirements:TestCase xmi:id="_cla971be5d12bb4edaa72c" base_Behavior="_cl1bbf91749e3849489098"/>
+  <Requirements:TestCase xmi:id="_cl0cadfd07c8ae45deb695" base_Behavior="_clb8377c76747e4ce1bf30"/>
+  <Requirements:TestCase xmi:id="_cl1ee26ce98099475f8d3e" base_Behavior="_cl89e939a524af4359b8f5"/>
+  <Requirements:TestCase xmi:id="_cle16df1b2ebd046c7a025" base_Behavior="_cl0779e1e57ce340f2b73b"/>
+  <Requirements:TestCase xmi:id="_cl61d51e3b8508490f91c8" base_Behavior="_cla345639fe3004c07a77d"/>
+  <Requirements:TestCase xmi:id="_cl7b70696e45ab4ffdbf7b" base_Behavior="_cld625a1ab1e9b4c0092d9"/>
+  <Requirements:TestCase xmi:id="_cl89892cc4798e47e6a3ee" base_Behavior="_cl8d45ce92acc14d239e7a"/>
+  <Requirements:TestCase xmi:id="_clb3b908fefd2340908511" base_Behavior="_cl5b5e0a42cec34b28a2f3"/>
+  <Requirements:TestCase xmi:id="_clc934d26bc3844b7d93da" base_Behavior="_cl75d21d9d43a248c88f9c"/>
+  <Requirements:TestCase xmi:id="_cl798a9aa3e5f247ee83a4" base_Behavior="_cle06070e9825347968cb5"/>
+  <Requirements:TestCase xmi:id="_clffae7988af964a9095c4" base_Behavior="_cl4a6013b728444e30860e"/>
+  <Requirements:TestCase xmi:id="_cl5198fe117f6c4e888417" base_Behavior="_cl569781a6447c4178841f"/>
+  <Requirements:TestCase xmi:id="_cl3513bdcd24234ba9908b" base_Behavior="_cld05c46a75d4848f5b442"/>
+  <Requirements:TestCase xmi:id="_cl99234a116c8c4cefa342" base_Behavior="_cl20a53abfa8274b5eb08e"/>
+  <Requirements:TestCase xmi:id="_cl248af367fe0a40fa813a" base_Behavior="_clfb2e294dd54d4eba99e3"/>
+  <Requirements:TestCase xmi:id="_cld4a885bcb0ca4f7d94c4" base_Behavior="_clb31480729f2c4c5d861b"/>
+  <Requirements:TestCase xmi:id="_cla3c81aa923734cacbfb7" base_Behavior="_claf0859f6713f48a88673"/>
+  <Requirements:TestCase xmi:id="_cl2b697ba06ab74cf594de" base_Behavior="_cl3e4615098e184ad4a5f0"/>
+  <Requirements:TestCase xmi:id="_cl850e674a259648368401" base_Behavior="_clc8a26aaa1332495f9e94"/>
+  <Requirements:TestCase xmi:id="_cle3d8e66acd784babbe1c" base_Behavior="_cl47b008e86a2d4b6ea1f2"/>
+  <Requirements:TestCase xmi:id="_clc374ede7ff414f70a7d0" base_Behavior="_cla462d2e1a49b413cbc7c"/>
+  <Requirements:TestCase xmi:id="__XhwUPFcEfG6md4JT6YGvg" base_Behavior="__XZ0gPFcEfG6md4JT6YGvg"/>
+  <Requirements:TestCase xmi:id="_PlUNkPFdEfG6md4JT6YGvg" base_Behavior="_PlS_cPFdEfG6md4JT6YGvg"/>
+  <Requirements:TestCase xmi:id="_UPbzUPFdEfG6md4JT6YGvg" base_Behavior="_UPalMPFdEfG6md4JT6YGvg"/>
+  <Requirements:TestCase xmi:id="_Z_KWQPFdEfG6md4JT6YGvg" base_Behavior="_Z_IhEPFdEfG6md4JT6YGvg"/>
+  <Requirements:TestCase xmi:id="_efnCoPFdEfG6md4JT6YGvg" base_Behavior="_efl0gPFdEfG6md4JT6YGvg"/>
+  <Requirements:TestCase xmi:id="_iNHPIPFdEfG6md4JT6YGvg" base_Behavior="_iNGoEPFdEfG6md4JT6YGvg"/>
+  <Requirements:TestCase xmi:id="_mJN4UPFdEfG6md4JT6YGvg" base_Behavior="_mJMqMPFdEfG6md4JT6YGvg"/>
+  <Requirements:TestCase xmi:id="_uFTlIPFdEfG6md4JT6YGvg" base_Behavior="_uFSXAPFdEfG6md4JT6YGvg"/>
+  <Requirements:TestCase xmi:id="_1thTsPFdEfG6md4JT6YGvg" base_Behavior="_1tgFkPFdEfG6md4JT6YGvg"/>
+  <Requirements:TestCase xmi:id="_EVTccPFeEfG6md4JT6YGvg" base_Behavior="_EVSOUPFeEfG6md4JT6YGvg"/>
+  <Requirements:TestCase xmi:id="_LQV78PFeEfG6md4JT6YGvg" base_Behavior="_LQUGwPFeEfG6md4JT6YGvg"/>
+  <Requirements:TestCase xmi:id="_v4r8YPFfEfGtl8KTHs6t6Q" base_Behavior="_v4iLYPFfEfGtl8KTHs6t6Q"/>
+  <Requirements:TestCase xmi:id="_z3mpAPFfEfGtl8KTHs6t6Q" base_Behavior="_z3kz0PFfEfGtl8KTHs6t6Q"/>
+  <Requirements:TestCase xmi:id="_3yXOYPFfEfGtl8KTHs6t6Q" base_Behavior="_3yVZMPFfEfGtl8KTHs6t6Q"/>
+  <Requirements:TestCase xmi:id="_8O0LkPFfEfGtl8KTHs6t6Q" base_Behavior="_8Oy9cPFfEfGtl8KTHs6t6Q"/>
+  <Requirements:TestCase xmi:id="__QAEoPFfEfGtl8KTHs6t6Q" base_Behavior="__P-PcPFfEfGtl8KTHs6t6Q"/>
+  <Requirements:TestCase xmi:id="_CLp9cPFgEfGtl8KTHs6t6Q" base_Behavior="_CLoIQPFgEfGtl8KTHs6t6Q"/>
+  <Requirements:TestCase xmi:id="_Gr2yMPFgEfGtl8KTHs6t6Q" base_Behavior="_Gr2LIPFgEfGtl8KTHs6t6Q"/>
+  <Requirements:TestCase xmi:id="_Kx_hIPFgEfGtl8KTHs6t6Q" base_Behavior="_Kx-TAPFgEfGtl8KTHs6t6Q"/>
 </xmi:XMI>
