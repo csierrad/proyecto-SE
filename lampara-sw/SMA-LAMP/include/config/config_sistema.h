@@ -61,7 +61,7 @@
 #define PROTO_LONG_TRAMA_COMPLETA   2
 #define PROTO_LONG_SIN_VALIDAR      3
 #ifndef PROTO_MODO_LONGITUD
-#define PROTO_MODO_LONGITUD         PROTO_LONG_SOLO_DATOS
+#define PROTO_MODO_LONGITUD         PROTO_LONG_CMD_Y_DATOS  /* SMA-COMP: LONGITUD = CMD + DATOS (verificado en laboratorio 17-12-2026) */
 #endif
 
 #ifndef PROTO_BIG_ENDIAN
@@ -87,6 +87,12 @@
 
 #define PROTO_RANGO_RECHAZAR        0
 #define PROTO_RANGO_SATURAR         1
+/* CRC de las tramas recibidas: SMA-COMP envia un CRC real (p.ej. AA 05 05 00 00 00 1E D6 B9,
+ * observado en laboratorio 17-12-2026), asi que por defecto no se valida. */
+#ifndef PROTO_VALIDAR_CRC
+#define PROTO_VALIDAR_CRC           0       /* 0 = ignorar CRC, 1 = exigir 0x0000 */
+#endif
+
 #ifndef PROTO_VALIDAR_RANGOS
 #define PROTO_VALIDAR_RANGOS        PROTO_RANGO_RECHAZAR
 #endif
@@ -290,6 +296,10 @@
 
 #if (PROTO_CO2_WARMUP_MODO != 0) && (PROTO_CO2_WARMUP_MODO != 1)
     #error "PROTO_CO2_WARMUP_MODO debe ser 0 o 1"
+#endif
+
+#if (PROTO_VALIDAR_CRC != 0) && (PROTO_VALIDAR_CRC != 1)
+    #error "PROTO_VALIDAR_CRC debe ser 0 o 1"
 #endif
 
 #if (PROTO_VALIDAR_RANGOS != 0) && (PROTO_VALIDAR_RANGOS != 1)
