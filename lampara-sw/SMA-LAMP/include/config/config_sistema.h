@@ -117,7 +117,7 @@
 /* Actuador LEDs SK9822 (SPI por software: RC0=/SCK, RC1=/SDO, RA5=SDI libre) */
 /* -------------------------------------------------------------------------- */
 #ifndef LEDS_NUM
-#define LEDS_NUM                    8U
+#define LEDS_NUM                    10U
 #endif
 
 #ifndef LEDS_MAX_BRILLO
