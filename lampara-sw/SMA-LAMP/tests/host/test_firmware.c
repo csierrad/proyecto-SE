@@ -16,6 +16,15 @@
 #include "sim.h"
 #include "config/config_sistema.h"
 #include "config/tipos_sistema.h"
+
+/* Valor del campo LONGITUD para n bytes de datos segun PROTO_MODO_LONGITUD */
+#if (PROTO_MODO_LONGITUD == PROTO_LONG_CMD_Y_DATOS)
+#define L(n) ((uint8_t)((n) + 1))
+#elif (PROTO_MODO_LONGITUD == PROTO_LONG_TRAMA_COMPLETA)
+#define L(n) ((uint8_t)((n) + 5))
+#else
+#define L(n) ((uint8_t)(n))
+#endif
 #include "drivers/drv_uart.h"
 #include "drivers/drv_pwm.h"
 #include "control/gestor_arranque.h"
@@ -193,7 +202,7 @@ static void prueba_telemetria(void)
     {
         uint8_t c = tramas[i].cmd;
         if (c < 7) { cuenta[c]++; if (primeros[c] < 0) { primeros[c] = (int)tramas[i].tick; } }
-        CHECK(tramas[i].len == tramas[i].n, "LONGITUD %u != n %u (cmd %u)", tramas[i].len, tramas[i].n, c);
+        CHECK(tramas[i].len == L(tramas[i].n), "LONGITUD %u != esperada %u (cmd %u)", tramas[i].len, L(tramas[i].n), c);
     }
     printf("    tramas: ruido=%d lux=%d co2=%d hum=%d temp=%d ; primera temp en tick %d, primer ruido en tick %d\n",
            cuenta[0], cuenta[1], cuenta[2], cuenta[3], cuenta[6], primeros[6], primeros[0]);
@@ -254,8 +263,8 @@ static void prueba_ruido(void)
 static void prueba_comandos_y_persistencia(void)
 {
     uint8_t r, g, b, br; uint32_t marca; int cola;
-    const uint8_t leds[]  = {0xAA, 0x04, 0x05, 0x12, 0x34, 0x56, 0x0F, 0x00, 0x00};
-    const uint8_t vent[]  = {0xAA, 0x01, 0x04, 0x3C, 0x00, 0x00};
+    const uint8_t leds[]  = {0xAA, L(4), 0x05, 0x12, 0x34, 0x56, 0x0F, 0x00, 0x00};
+    const uint8_t vent[]  = {0xAA, L(1), 0x04, 0x3C, 0x00, 0x00};
     printf("[AC-10/AC-29/PC-40/ENC-30/PG-03] Ordenes de actuacion, SK9822 y persistencia\n");
     memset(sim_eeprom, 0xFF, sizeof sim_eeprom);
     valores_ambiente_por_defecto();
@@ -296,7 +305,7 @@ static void prueba_comandos_y_persistencia(void)
         uint32_t esc0 = sim_eeprom_escrituras;
         for (int i = 0; i < 20; i++)
         {
-            uint8_t t[] = {0xAA, 0x04, 0x05, (uint8_t)i, 0x10, 0x20, 0x1F, 0x00, 0x00};
+            uint8_t t[] = {0xAA, L(4), 0x05, (uint8_t)i, 0x10, 0x20, 0x1F, 0x00, 0x00};
             enviar(t, sizeof t); ticks(5);
         }
         ticks(300);
@@ -314,14 +323,18 @@ static void prueba_robustez_protocolo(void)
     ticks(5);
     {
         const uint8_t basura[] = {0x00, 0x13, 0xFF, 0x55};
-        const uint8_t mala_long[] = {0xAA, 0x02, 0x04, 0x10, 0x00, 0x00, 0x00};
-        const uint8_t mal_crc[] = {0xAA, 0x01, 0x04, 0x20, 0x00, 0x01};
-        const uint8_t fuera_rango[] = {0xAA, 0x01, 0x04, 120, 0x00, 0x00};
-        const uint8_t brillo_40[] = {0xAA, 0x04, 0x05, 1, 2, 3, 40, 0x00, 0x00};
+        const uint8_t mala_long[] = {0xAA, L(2), 0x04, 0x10, 0x00, 0x00, 0x00};
+        const uint8_t mal_crc[] = {0xAA, L(1), 0x04, 0x20, 0x00, 0x01};
+        const uint8_t fuera_rango[] = {0xAA, L(1), 0x04, 120, 0x00, 0x00};
+        const uint8_t brillo_40[] = {0xAA, L(4), 0x05, 1, 2, 3, 40, 0x00, 0x00};
         uint8_t antes = drv_pwm_obtenerDuty();
         enviar(basura, sizeof basura);
         enviar(mala_long, sizeof mala_long);
+#if (PROTO_VALIDAR_CRC == 1)
         enviar(mal_crc, sizeof mal_crc);
+#else
+        (void)mal_crc;
+#endif
         enviar(fuera_rango, sizeof fuera_rango);
         CHECK(drv_pwm_obtenerDuty() == antes, "trama erronea altero el ventilador");
         {
@@ -332,8 +345,8 @@ static void prueba_robustez_protocolo(void)
     }
     {
         /* Trama cortada + pausa > 200 ms + trama valida */
-        const uint8_t cortada[] = {0xAA, 0x04, 0x05, 0x10};
-        const uint8_t valida[]  = {0xAA, 0x01, 0x04, 0x21, 0x00, 0x00};
+        const uint8_t cortada[] = {0xAA, L(4), 0x05, 0x10};
+        const uint8_t valida[]  = {0xAA, L(1), 0x04, 0x21, 0x00, 0x00};
         enviar(cortada, sizeof cortada);
         ticks(25);
         enviar(valida, sizeof valida);
@@ -341,13 +354,13 @@ static void prueba_robustez_protocolo(void)
     }
     {
         /* Resincronizacion: 0xAA en lugar de LONGITUD abre una nueva trama */
-        const uint8_t resync[] = {0xAA, 0xAA, 0x01, 0x04, 0x07, 0x00, 0x00};
+        const uint8_t resync[] = {0xAA, 0xAA, L(1), 0x04, 0x07, 0x00, 0x00};
         enviar(resync, sizeof resync);
         CHECK(drv_pwm_obtenerDuty() == 7, "no se resincroniza ante 0xAA");
     }
     {
         /* Byte de datos 0xAA dentro de una trama de LEDs es un dato valido */
-        const uint8_t aa_dato[] = {0xAA, 0x04, 0x05, 0xAA, 0xAA, 0xAA, 0x05, 0x00, 0x00};
+        const uint8_t aa_dato[] = {0xAA, L(4), 0x05, 0xAA, 0xAA, 0xAA, 0x05, 0x00, 0x00};
         uint8_t r, g, b, br; uint32_t m = sim_spi_n;
         enviar(aa_dato, sizeof aa_dato);
         CHECK(ultima_trama_leds(&r, &g, &b, &br, m) >= 0 && r == 0xAA && b == 0xAA && br == 5,
@@ -355,7 +368,7 @@ static void prueba_robustez_protocolo(void)
     }
     {
         /* Telemetria recibida en sentido inverso: se consume sin efectos */
-        const uint8_t inv[] = {0xAA, 0x02, 0x02, 0x01, 0xF4, 0x00, 0x00, 0xAA, 0x01, 0x04, 0x09, 0x00, 0x00};
+        const uint8_t inv[] = {0xAA, L(2), 0x02, 0x01, 0xF4, 0x00, 0x00, 0xAA, L(1), 0x04, 0x09, 0x00, 0x00};
         enviar(inv, sizeof inv);
         CHECK(drv_pwm_obtenerDuty() == 9, "trama inversa rompe la sincronizacion");
     }
@@ -462,8 +475,8 @@ static void prueba_corte_alimentacion(void)
     int mezclas = 0, viejas = 0, nuevas = 0, defecto = 0;
     for (int k = 0; k < 14; k++)
     {
-        const uint8_t a[] = {0xAA, 0x04, 0x05, 10, 20, 30, 7, 0x00, 0x00};
-        const uint8_t b[] = {0xAA, 0x04, 0x05, 200, 100, 50, 25, 0x00, 0x00};
+        const uint8_t a[] = {0xAA, L(4), 0x05, 10, 20, 30, 7, 0x00, 0x00};
+        const uint8_t b[] = {0xAA, L(4), 0x05, 200, 100, 50, 25, 0x00, 0x00};
         uint8_t r, g, bl, br;
         memset(sim_eeprom, 0xFF, sizeof sim_eeprom);
         valores_ambiente_por_defecto();

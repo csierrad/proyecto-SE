@@ -185,7 +185,19 @@ void prueba_ejecutar(void)
      * PU-02: Validacion EUSART (9600 8N1) con eco inmediato de RX y
      * transmision periodica cada 1 s de una trama conocida de temperatura (25 C).
      */
+    /*
+     * TEST_UART_SOLO_TX = 1 (configuracion Test_UART_Temp): prueba de enlace con
+     * SMA-COMP. Sin eco (los bytes recibidos se leen y se descartan para no
+     * desbordar el buffer RX) y la temperatura enviada recorre 20..29 C, un
+     * grado por segundo, para que se vea que SMA-COMP actualiza el valor.
+     */
+#ifndef TEST_UART_SOLO_TX
+#define TEST_UART_SOLO_TX 0
+#endif
     uint8_t ticks = 0U;
+#if (TEST_UART_SOLO_TX == 1)
+    uint8_t temp_c = 20U;
+#endif
 
     OSCCONbits.SCS = 0;
     drv_uart_inicializar();
@@ -196,10 +208,14 @@ void prueba_ejecutar(void)
 
     while (1)
     {
-        /* Eco inmediato para comprobar rafagas RX y recuperacion de OERR/FERR */
         while (drv_uart_hayByteRX() != 0U)
         {
+#if (TEST_UART_SOLO_TX == 1)
+            (void)drv_uart_leerByteRX();
+#else
+            /* Eco inmediato para comprobar rafagas RX y recuperacion de OERR/FERR */
             (void)drv_uart_enviarByte(drv_uart_leerByteRX());
+#endif
         }
 
         if (drv_timer_consumirTick() != 0U)
@@ -208,7 +224,16 @@ void prueba_ejecutar(void)
             if (ticks >= PLANIF_TICKS_SEGUNDO)
             {
                 ticks = 0U;
+#if (TEST_UART_SOLO_TX == 1)
+                (void)srv_com_enviarTemperatura(temp_c);
+                temp_c++;
+                if (temp_c > 29U)
+                {
+                    temp_c = 20U;
+                }
+#else
                 (void)srv_com_enviarTemperatura(25U);
+#endif
             }
         }
     }
@@ -271,16 +296,35 @@ void prueba_ejecutar(void)
 
 #elif defined(TEST_ADC)
     /*
-     * PU-05: Muestreo periodico cada 1 s de los 3 canales analogicos (AN0..AN2)
+     * PU-05: Muestreo periodico cada 1 s de los canales analogicos (AN0..AN2)
      * e impresion ASCII por UART de valor crudo (0..1023) y convertido.
+     *
+     * TEST_ADC_CANAL selecciona que canales se leen (definir en Define macros):
+     *   0 (por defecto) = los 3 canales, formato "R:<adc>(<nivel>) T:<adc>(<C>C) H:<adc>(<d>d%)"
+     *   1 = solo AN0 ruido        -> "AN0 adc:<n> mV:<mV> nivel:<0..2>"
+     *   2 = solo AN2 temperatura  -> "AN2 adc:<n> mV:<mV> T:<C>C"
+     *   3 = solo AN1 humedad      -> "AN1 adc:<n> mV:<mV> H:<d>d%" (compensada a 25 C fijos)
+     * En los modos 1..3 solo se convierte un canal, lo que descarta diafonia
+     * entre canales y permite comparar mV directamente con el multimetro.
      */
+#ifndef TEST_ADC_CANAL
+#define TEST_ADC_CANAL 0
+#endif
+#if (TEST_ADC_CANAL < 0) || (TEST_ADC_CANAL > 3)
+    #error "TEST_ADC_CANAL debe ser 0, 1, 2 o 3"
+#endif
     uint8_t      ticks = 0U;
+#if (TEST_ADC_CANAL == 0)
     uint16_t     adc_ruido;
     uint16_t     adc_temp;
     uint16_t     adc_hum;
     NivelRuido_t nivel_ruido;
     uint8_t      temp_c;
     uint16_t     hum_dec;
+#else
+    uint16_t     adc_val;
+    uint16_t     mv;
+#endif
 
     OSCCONbits.SCS = 0;
     drv_uart_inicializar();
@@ -299,6 +343,7 @@ void prueba_ejecutar(void)
             {
                 ticks = 0U;
 
+#if (TEST_ADC_CANAL == 0)
                 adc_ruido   = drv_adc_leerCanal(ADC_CANAL_RUIDO);
                 nivel_ruido = srv_ruido_clasificar(adc_ruido);
 
@@ -321,10 +366,39 @@ void prueba_ejecutar(void)
                 test_enviar_str("(");
                 test_enviar_u16(hum_dec);
                 test_enviar_str("d%)\r\n");
+#else
+  #if (TEST_ADC_CANAL == 1)
+                adc_val = drv_adc_leerCanal(ADC_CANAL_RUIDO);
+                test_enviar_str("AN0 adc:");
+  #elif (TEST_ADC_CANAL == 2)
+                adc_val = drv_adc_leerCanal(ADC_CANAL_TEMPERATURA);
+                test_enviar_str("AN2 adc:");
+  #else
+                adc_val = drv_adc_leerCanal(ADC_CANAL_HUMEDAD);
+                test_enviar_str("AN1 adc:");
+  #endif
+                /* mV = adc * 5000 / 1024 (Vref = VDD = 5 V) */
+                mv = (uint16_t)(((uint32_t)adc_val * 5000UL) >> 10);
+                test_enviar_u16(adc_val);
+                test_enviar_str(" mV:");
+                test_enviar_u16(mv);
+  #if (TEST_ADC_CANAL == 1)
+                test_enviar_str(" nivel:");
+                test_enviar_u16((uint16_t)srv_ruido_clasificar(adc_val));
+                test_enviar_str("\r\n");
+  #elif (TEST_ADC_CANAL == 2)
+                test_enviar_str(" T:");
+                test_enviar_u16((uint16_t)srv_temperatura_convertir(adc_val));
+                test_enviar_str("C\r\n");
+  #else
+                test_enviar_str(" H:");
+                test_enviar_u16(srv_humedad_convertir(adc_val, 25U));
+                test_enviar_str("d%\r\n");
+  #endif
+#endif
             }
         }
     }
-
 #elif defined(TEST_I2C)
     /*
      * PU-06: Sondeo I2C (100 kHz) de VEML7700 (0x10) e iAQ-Core (0x5A en modo

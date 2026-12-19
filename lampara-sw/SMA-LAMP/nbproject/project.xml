@@ -31,6 +31,10 @@
                     <type>2</type>
                 </confElem>
                 <confElem>
+                    <name>Test_UART_Temp</name>
+                    <type>2</type>
+                </confElem>
+                <confElem>
                     <name>Test_PWM</name>
                     <type>2</type>
                 </confElem>
@@ -40,6 +44,18 @@
                 </confElem>
                 <confElem>
                     <name>Test_ADC</name>
+                    <type>2</type>
+                </confElem>
+                <confElem>
+                    <name>Test_ADC_Ruido</name>
+                    <type>2</type>
+                </confElem>
+                <confElem>
+                    <name>Test_ADC_Temp</name>
+                    <type>2</type>
+                </confElem>
+                <confElem>
+                    <name>Test_ADC_Humedad</name>
                     <type>2</type>
                 </confElem>
                 <confElem>

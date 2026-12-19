@@ -298,7 +298,11 @@ uint8_t srv_com_procesarByteRX(uint8_t byte)
         case FSM_ESPERA_CRC_2:
             trama_rx.crc |= (uint16_t)byte;
 
+#if (PROTO_VALIDAR_CRC == 1)
             if (trama_rx.crc != 0x0000U)
+#else
+            if (0)   /* CRC ignorado (PROTO_VALIDAR_CRC = 0) */
+#endif
             {
                 if (byte == (uint8_t)PROTO_CABECERA)
                 {

@@ -105,10 +105,10 @@ make -C tests/host -f pruebas.mk          # compila el firmware real con gcc, ej
 make -C tests/host -f pruebas.mk run CFLAGS_EXTRA="-DUART_BAUDRATE=115200"   # misma batería con otra configuración
 ```
 
-Simula Timer1 (10 ms), EUSART, ADC, EEPROM con ciclo de escritura y cortes de alimentación, el bus I²C con VEML7700 e iAQ-Core (detecta cualquier escritura `0xB4`) y la tira SK9822. No sustituye a las pruebas en placa (`plan-pruebas.md`), pero valida la lógica antes de ir al laboratorio.
+Simula Timer1 (10 ms), EUSART, ADC, EEPROM con ciclo de escritura y cortes de alimentación, el bus I²C con VEML7700 e iAQ-Core (detecta cualquier escritura `0xB4`) y la tira SK9822. No sustituye a las pruebas en placa (`pruebas/plan-pruebas.md`), pero valida la lógica antes de ir al laboratorio.
 
 ## Documentación de referencia
 
 - [Arquitectura Software (`../arquitectura-sw.md`)](../arquitectura-sw.md)
-- [Plan de Pruebas (`../plan-pruebas.md`)](../plan-pruebas.md)
+- [Plan de Pruebas (`../pruebas/plan-pruebas.md`)](../pruebas/plan-pruebas.md)
 - [Plan de Transformación y Desarrollo SW (`../plan-desarrollo-sw.md`)](../plan-desarrollo-sw.md)

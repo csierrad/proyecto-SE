@@ -1,6 +1,6 @@
 # Plan y Protocolo de Pruebas de SMA-LAMP (LMDE)
 
-Documento de especificación del protocolo de pruebas hardware y software del componente **SMA-LAMP** (basado en **PIC16F886**, **C / XC8** y **MPLAB X IDE**), alineado con [enunciado-v-0-4.md](../enunciado/enunciado-v-0-4.md), [requisitos-v-0-4.md](../enunciado/requisitos-v-0-4.md) y [arquitectura-sw.md](./arquitectura-sw.md).
+Documento de especificación del protocolo de pruebas hardware y software del componente **SMA-LAMP** (basado en **PIC16F886**, **C / XC8** y **MPLAB X IDE**), alineado con [enunciado-v-0-4.md](../../enunciado/enunciado-v-0-4.md), [requisitos-v-0-4.md](../../enunciado/requisitos-v-0-4.md) y [arquitectura-sw.md](../arquitectura-sw.md).
 
 ---
 
@@ -27,7 +27,9 @@ En **MPLAB X** (*Project Properties → Manage Configurations*) se crean configu
 * `Test_UART` (`-DTEST_UART`)
 * `Test_PWM` (`-DTEST_PWM`)
 * `Test_SPI` (`-DTEST_SPI`)
-* `Test_ADC` (`-DTEST_ADC`)
+* `Test_ADC_Ruido` (`-DTEST_ADC -DTEST_ADC_CANAL=1`) → solo `AN0`
+* `Test_ADC_Temp` (`-DTEST_ADC -DTEST_ADC_CANAL=2`) → solo `AN2`
+* `Test_ADC_Humedad` (`-DTEST_ADC -DTEST_ADC_CANAL=3`) → solo `AN1`
 * `Test_I2C` (`-DTEST_I2C`)
 * `Test_EEPROM` (`-DTEST_EEPROM`)
 * `Test_Protocol` (`-DTEST_PROTOCOL`)
@@ -90,7 +92,7 @@ Se ejecutan en el orden indicado para utilizar **Timer** y **UART** como base de
 | **PU-02** | **UART + FTDI** (`PC-10`, `AP-10`) | `Test_UART` + Cable `TTL-232R-RPi` + Terminal PC | **TX**: enviar trama conocida cada `1 s` mediante `tx_buf` + ISR TX. **RX**: activar *echo* desde `rx_buf` + ISR RX y enviar desde PC una ráfaga rápida de `16–32` bytes seguidos. | Recepción íntegra en PC sin errores de baudios; *echo* completo sin pérdida de bytes ni bloqueo por `OERR`. |
 | **PU-03** | **PWM Ventilador** (`AC-20`) | `Test_PWM` + Osciloscopio + `CA` + Ventilador | Barrer ciclos de trabajo `0% → 25% → 50% → 75% → 100%` cada `3 s`. Medir primero en pin PWM y después con ventilador conectado. | Frecuencia PWM constante y *duty cycle* exacto en osciloscopio; ventilador detenido en `0%` y aceleración progresiva hasta `100%`. |
 | **PU-04** | **SPI *bit-banging* + LEDs SK9822** (`AC-10`, `PC-40`) | `Test_SPI` + Tira SK9822 | Secuencia en bucle: Rojo `(255,0,0)`, Verde `(0,255,0)`, Azul `(0,0,255)`, Blanco brillo `5`, `15`, `31` y Apagado `(brillo=0)`. | Colores correctos (verificando mapeo físico `BGR` del SK9822 frente a `RGB` del protocolo), todos los LEDs responden y escala de brillo visible. |
-| **PU-05** | **ADC: Ruido, LM35, HIH4000** (`MO-10`, `MO-40`, `PC-50`) | `Test_ADC` + Multímetro + Terminal PC + `CA` | Muestrear los 3 canales con conmutación adecuada (*acquisition time*) e imprimir por UART valor crudo (`0..1023`) y convertido cada `1 s`. Aplicar estímulos: silencio/palmada (ruido), dedo en LM35 (temp), soplar en HIH4000 (hum). | Lectura cruda coherente con voltaje medido (`ADC ≈ V·1023/Vref`); respuesta coherente a los 3 estímulos físicos y umbrales `400` / `900` de ruido verificados. |
+| **PU-05** | **ADC: Ruido, LM35, HIH4000** (`MO-10`, `MO-40`, `PC-50`) | `Test_ADC_Ruido` / `Test_ADC_Temp` / `Test_ADC_Humedad` + Multímetro + Terminal PC + `CA` | Con cada configuración individual, muestrear un único canal (*acquisition time* `20 µs`) e imprimir por UART cada `1 s` `ANx adc:<n> mV:<mV>` y el valor convertido. Aplicar estímulos: silencio/palmada (ruido), dedo en LM35 (temp), soplar en HIH4000 (hum). | Lectura cruda coherente con voltaje medido (`ADC ≈ V·1023/Vref`); respuesta coherente a los 3 estímulos físicos y umbrales `400` / `900` de ruido verificados. |
 | **PU-06** | **I2C `100 kHz`: VEML7700 e iAQ-Core** (`ENC-20`, `MO-30`, `MO-40`) | `Test_I2C` + Osciloscopio + Terminal PC + `CA` | 1º Escaneo de direcciones I2C y captura de `SCL/SDA`. 2º Lectura periódica de `lx`, `PPM` y estado del iAQ-Core. Estímulos: tapar/iluminar VEML7700; esperar fin de *warm-up* del iAQ-Core y exhalar cerca. | Reloj `SCL ≈ 100 kHz` con flancos limpios; `ACK` de ambos sensores; variación coherente de `lx`; iAQ-Core reporta estado *warm-up* (`0x10`) inicialmente y luego `OK` (`0x00`) con subida de `PPM` al exhalar. |
 | **PU-07** | **EEPROM interna** (`ENC-30`) | `Test_EEPROM` + Corte de alimentación + Terminal PC | Escribir marca mágica + configuración `(R,G,B,Brillo,Vent)`, retirar alimentación completamente, volver a alimentar y leer por UART. | Los bytes leídos tras el reinicio en frío coinciden exactamente con los escritos. |
 
@@ -110,7 +112,7 @@ Validan la cooperación entre módulos del firmware antes de la prueba final con
 
 ## 6. Fase 3: Pruebas del sistema global / aceptación (con `CA` + `SMA-COMP`)
 
-Pruebas de caja negra del prototipo completo frente a los requisitos de [requisitos-v-0-4.md](../enunciado/requisitos-v-0-4.md).
+Pruebas de caja negra del prototipo completo frente a los requisitos de [requisitos-v-0-4.md](../../enunciado/requisitos-v-0-4.md).
 
 | ID | Requisitos | Precondiciones | Procedimiento | Resultado esperado |
 | :---: | :---: | :--- | :--- | :--- |
@@ -152,7 +154,7 @@ Pruebas de caja negra del prototipo completo frente a los requisitos de [requisi
 
 ## 8. Plantilla de registro para el Informe de Pruebas (2.ª entrega)
 
-Para documentar la ejecución real y cumplir el apartado *Construcción y pruebas* de [enunciado-v-0-4.md](../enunciado/enunciado-v-0-4.md), cada prueba ejecutada debe registrarse con la siguiente ficha:
+Para documentar la ejecución real y cumplir el apartado *Construcción y pruebas* de [enunciado-v-0-4.md](../../enunciado/enunciado-v-0-4.md), cada prueba ejecutada debe registrarse con la siguiente ficha:
 
 ```markdown
 ### [ID] Nombre de la prueba
