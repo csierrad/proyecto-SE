@@ -1,6 +1,6 @@
 # Plan y Protocolo de Pruebas de SMA-LAMP (LMDE)
 
-Documento de especificación del protocolo de pruebas hardware y software del componente **SMA-LAMP** (basado en **PIC16F886**, **C / XC8** y **MPLAB X IDE**), alineado con [enunciado-v-0-4.md](../enunciado/enunciado-v-0-4.md), [requisitos-v-0-4.md](../enunciado/requisitos-v-0-4.md) y [arquitectura-sw.md](./arquitectura-sw.md).
+Documento de especificación del protocolo de pruebas hardware y software del componente **SMA-LAMP** (basado en **PIC16F886**, **C / XC8** y **MPLAB X IDE**), alineado con [enunciado-v-0-4.md](../../enunciado/enunciado-v-0-4.md), [requisitos-v-0-4.md](../../enunciado/requisitos-v-0-4.md) y [arquitectura-sw.md](../arquitectura-sw.md).
 
 ---
 
@@ -112,7 +112,7 @@ Validan la cooperación entre módulos del firmware antes de la prueba final con
 
 ## 6. Fase 3: Pruebas del sistema global / aceptación (con `CA` + `SMA-COMP`)
 
-Pruebas de caja negra del prototipo completo frente a los requisitos de [requisitos-v-0-4.md](../enunciado/requisitos-v-0-4.md).
+Pruebas de caja negra del prototipo completo frente a los requisitos de [requisitos-v-0-4.md](../../enunciado/requisitos-v-0-4.md).
 
 | ID | Requisitos | Precondiciones | Procedimiento | Resultado esperado |
 | :---: | :---: | :--- | :--- | :--- |
@@ -154,7 +154,7 @@ Pruebas de caja negra del prototipo completo frente a los requisitos de [requisi
 
 ## 8. Plantilla de registro para el Informe de Pruebas (2.ª entrega)
 
-Para documentar la ejecución real y cumplir el apartado *Construcción y pruebas* de [enunciado-v-0-4.md](../enunciado/enunciado-v-0-4.md), cada prueba ejecutada debe registrarse con la siguiente ficha:
+Para documentar la ejecución real y cumplir el apartado *Construcción y pruebas* de [enunciado-v-0-4.md](../../enunciado/enunciado-v-0-4.md), cada prueba ejecutada debe registrarse con la siguiente ficha:
 
 ```markdown
 ### [ID] Nombre de la prueba

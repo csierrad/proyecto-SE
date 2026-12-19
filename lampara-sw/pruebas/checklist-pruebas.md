@@ -162,7 +162,7 @@ Leyenda de estado: `[ ]` Pendiente · `[x]` PASA · *(anotar fecha / incidencias
 - [ ] **SW-CB-06 (`PU-05` / `Test_ADC_Ruido`, `Test_ADC_Temp`, `Test_ADC_Humedad`)** — `drv_adc` (reloj `Fosc/16`, `TAD = 2,17 µs`, `T_ACQ = 20 µs`) + servicios analógicos: con cada configuración individual, una línea `ANx adc:<n> mV:<mV> …` cada `1 s`, con `mV` dentro de ±2 % (o ±1 LSB ≈ 5 mV) del multímetro en ese pin.
 
   - **Resultado:** PASA / FALLA
-  - **Evidencia:** ![SW-CB-06](./evidencias/SW-CB-06.png)
+  - **Evidencia:** 
   - **Observaciones:** 
   - *Solo si FALLA:*
       - **Defecto:** 
@@ -172,7 +172,7 @@ Leyenda de estado: `[ ]` Pendiente · `[x]` PASA · *(anotar fecha / incidencias
 - [ ] **SW-CB-07 (`PU-06` / `Test_I2C`)** — `drv_i2c` (timeout + liberación del bus) + `srv_luminosidad` + `srv_co2`: `I2C 0x10:1 0x5A:1` y línea `LX:… CO2:… ST:…` cada `1 s`.
 
   - **Resultado:** PASA / FALLA
-  - **Evidencia:** ![SW-CB-07](./evidencias/SW-CB-07.png)
+  - **Evidencia:** 
   - **Observaciones:** 
   - *Solo si FALLA:*
       - **Defecto:** 
@@ -198,7 +198,7 @@ Leyenda de estado: `[ ]` Pendiente · `[x]` PASA · *(anotar fecha / incidencias
 - [ ] **SW-CB-10 (`PI-02` / `default` + `DEBUG_WCET_HABILITADO=1`)** — Osciloscopio en `RB0` con persistencia infinita, sensores activos y órdenes UART frecuentes: pulso del planificador `< 10 ms` (objetivo `< 5 ms`) también en los ticks `490..493` y `499`, con periodo de `10 ms` estable. Volver a `DEBUG_WCET_HABILITADO=0` para producción.
 
   - **Resultado:** PASA / FALLA
-  - **Evidencia:** ![SW-CB-10](./evidencias/SW-CB-10.png)
+  - **Evidencia:** 
   - **Observaciones:** 
   - *Solo si FALLA:*
       - **Defecto:** 
@@ -208,30 +208,25 @@ Leyenda de estado: `[ ]` Pendiente · `[x]` PASA · *(anotar fecha / incidencias
 - [ ] **SW-CB-11 (`PI-03` / `default`)** — 20 órdenes `0x05` seguidas en `< 2 s`: la EEPROM no se toca hasta `2 s` después de la última y entonces se ejecuta **un único ciclo de guardado** del bloque (solo los bytes que cambian, ≤ 8); tras un corte de alimentación se restaura la última orden.
 
   - **Resultado:** PASA / FALLA
-  - **Evidencia:** ![SW-CB-11](./evidencias/SW-CB-11.png)
+  - **Evidencia:** 
   - **Observaciones:** 
   - *Solo si FALLA:*
       - **Defecto:** 
       - **Alternativas de solución:** 1) … · 2) …
       - **Solución elegida y justificación:** 
       - **Resultado tras la corrección:** 
-- [ ] **SW-CB-12 (Banco de pruebas en PC)** — `make -C tests/host -f pruebas.mk`: firmware real sobre hardware simulado → `RESULTADO: 74 comprobaciones, 0 fallos` y las 9 configuraciones `TEST_*` compilan. *(PASA el 05-12-2026 con el código actual a 7,3728 MHz.)*
+- [x] **SW-CB-12 (Banco de pruebas en PC)** — `make -C tests/host -f pruebas.mk`: firmware real sobre hardware simulado → `RESULTADO: 74 comprobaciones, 0 fallos` y las 9 configuraciones `TEST_*` compilan.
 
   - **Resultado:** PASA
-  - **Evidencia:** ![SW-CB-12](./evidencias/SW-CB-12.png)
+  - **Evidencia:**
   - **Observaciones:** 
-  - *Solo si FALLA:*
-      - **Defecto:** 
-      - **Alternativas de solución:** 1) … · 2) …
-      - **Solución elegida y justificación:** 
-      - **Resultado tras la corrección:** 
-      
+
 #### 3.2. Caja Negra — Pruebas globales de aceptación con `CA` + `SMA-COMP` (10 ítems)
 
 - [ ] **PG-01 (`ENC-30`)** — Primer encendido (EEPROM borrada con PICkit): luz blanca `(255,255,255)` a brillo `16/31` y ventilador al `0 %`.
 
   - **Resultado:** PASA / FALLA
-  - **Evidencia:** ![PG-01](./evidencias/PG-01.png)
+  - **Evidencia:** 
   - **Observaciones:** 
   - *Solo si FALLA:*
       - **Defecto:** 
@@ -242,7 +237,7 @@ Leyenda de estado: `[ ]` Pendiente · `[x]` PASA · *(anotar fecha / incidencias
 - [ ] **PG-02 (`ENC-10`, `ENC-20`)** — Arrancar `SMA-LAMP` y después `SMA-COMP`: los sensores aparecen en menos de ~1 s y, durante el calentamiento del iAQ-Core, el CO₂ llega con el valor centinela `0xFFFF` (`PROTO_CO2_WARMUP_MODO = ENVIAR_CENTINELA`) hasta que entrega `PPM`. *(Confirmar cómo lo muestra `SMA-COMP`.)*
 
   - **Resultado:** PASA / FALLA
-  - **Evidencia:** ![PG-02](./evidencias/PG-02.png)
+  - **Evidencia:** 
   - **Observaciones:** 
   - *Solo si FALLA:*
       - **Defecto:** 
@@ -253,7 +248,7 @@ Leyenda de estado: `[ ]` Pendiente · `[x]` PASA · *(anotar fecha / incidencias
 - [ ] **PG-03 (`ENC-30`, `AC-10`, `AC-20`)** — Fijar color (ej. azul, brillo `20`) y ventilador al `60 %`, esperar `> 3 s`, apagar y reencender → arranca exactamente con esa configuración.
 
   - **Resultado:** PASA / FALLA
-  - **Evidencia:** ![PG-03](./evidencias/PG-03.png)
+  - **Evidencia:** 
   - **Observaciones:** 
   - *Solo si FALLA:*
       - **Defecto:** 
@@ -264,7 +259,7 @@ Leyenda de estado: `[ ]` Pendiente · `[x]` PASA · *(anotar fecha / incidencias
 - [ ] **PG-04 (`MO-10`, `MO-20`, `PC-20`, `PC-30`)** — Silencio (`0`) → palmada `< 100 ms` → categoría máxima (`1`/`2`) en ese segundo → `0` en el siguiente.
 
   - **Resultado:** PASA / FALLA
-  - **Evidencia:** ![PG-04](./evidencias/PG-04.png)
+  - **Evidencia:** 
   - **Observaciones:** 
   - *Solo si FALLA:*
       - **Defecto:** 
@@ -297,7 +292,7 @@ Leyenda de estado: `[ ]` Pendiente · `[x]` PASA · *(anotar fecha / incidencias
 - [ ] **PG-08 (`AP-10`)** — Cerrar `SMA-COMP` o desconectar el cable FTDI `1 min`: `SMA-LAMP` mantiene luz y ventilador y, al reconectar, `SMA-COMP` vuelve a recibir datos y a controlar los actuadores.
 
   - **Resultado:** PASA / FALLA
-  - **Evidencia:** ![PG-08](./evidencias/PG-08.png)
+  - **Evidencia:** 
   - **Observaciones:** 
   - *Solo si FALLA:*
       - **Defecto:** 
@@ -314,7 +309,7 @@ Leyenda de estado: `[ ]` Pendiente · `[x]` PASA · *(anotar fecha / incidencias
 - [ ] **PG-10 (Estabilidad / estrés)** — `15–30 min` continuos con ráfagas periódicas de órdenes: sin reinicios ni pérdida de sincronización UART y con periodos de `1 s` y `5 s` sostenidos.
 
   - **Resultado:** PASA / FALLA
-  - **Evidencia:** ![PG-10](./evidencias/PG-10.png)
+  - **Evidencia:** 
   - **Observaciones:** 
   - *Solo si FALLA:*
       - **Defecto:** 
